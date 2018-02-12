@@ -78,6 +78,13 @@
 - [x] Now works with all properties of the layers, including shapes and styles.
 - [x] Option to paste on all layers or only selected layers
 
+# CAMERA
+
+### 2D Camera
+
+- [x] Simplified (removed zeroes)
+- [x] Ability to add a layer (just duplicate any existing layer)
+
 # TOOLS
 
 - [x] *Rename* and *Search and Replace*: faster expressions update, performance improvements.
