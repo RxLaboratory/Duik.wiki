@@ -10,7 +10,8 @@ The simplest way is to download and include the latest full build at the beginni
 
 If you plan to make some modifications to the framework, you may prefer work with the libraries (feel free to submit pull requests here too!). In that case, you need to include _DuAEF.jsxinc_ and make the libs/ and bin/ folder available, keeping the same hierarchy. The libraries are available in the [/src/](https://github.com/Rainbox-dev/DuAEF_Duik/tree/master/src) folder.
 
-    #include DuAEF.jsxinc //must be in the same path than your script, with the /libs and /bin subfolders too.
+    //must be in the same path than your script, with the /libs and /bin subfolders too.
+    #include DuAEF.jsxinc
     
 After the inclusion, all objects and methods from DuAEF will be available.
 
