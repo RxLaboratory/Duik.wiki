@@ -1,1 +1,1 @@
-DuAEF ExtendScript libraries : [How to use](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to) - [Reference](https://rainbox-dev.github.io/DuAEF_Duik/) | [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) | 
+DuAEF ExtendScript libraries : [How to use](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to) - [Reference](https://rainbox-dev.github.io/DuAEF_Duik/) | [Duik] | 
