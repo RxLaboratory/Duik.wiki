@@ -1,0 +1,42 @@
+# 0.0-Alpha-4
+
+- Prepared Wonder Unit Storyboarder file import.
+
+# 0.0-Alpha-3
+
+### New
+
+- Animation *Kleaner* to clean the keyframes. Includes the *Smart interpolations* and *Spatial Interpolations* tools from previous Alpha versions.
+- *Connector* able to connect to "fake" layer sequences using layer opacities (very powerful tool)
+
+### Improvements
+
+- UX: (clicking on the tab buttons sets the default panel - closes the current tool - for the tab)
+- *Connector* UX/UI small improvements
+- UI: Improved animation panel (separated keyframe tools and animation tools)
+- Better naming conventions for controllers, bones, structures...
+
+### Bugfixes
+
+- *Effector* now works when re-using an existing controller layer.
+- *Randomize* for properties and keyframes
+- *Connector* when connecting a parent with an expression.
+- *Connector* when connecting shapes and other unusual properties.
+- *IK* when the root has a parent
+- *Bones* on shapes with CC2018
+
+# 0.0-Alpha-2
+
+### New
+
+- *Keyframe selection* tool (in the animation tab) to easily batch select keyframes by type or by layers.
+- Re-implemented tools from Duik 15: *Rename*, *Search and replace*, *Measure*.
+
+### Improvements
+
+- Simplification of the usage of the *slider*, *2D slider* and *angle* controllers: the effect on the layer has been simplified and some explanations added; a keyframe is automatically added on the right property.
+- Several UI adjustments
+
+# 0.0-Alpha-1
+
+Initial Release
