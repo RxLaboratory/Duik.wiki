@@ -7,7 +7,7 @@
 
 ### Improvements
 
-- Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data are stored internally to help Duik identify the layers and compute stuff.
+- Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data is stored internally to help Duik identify the layers and compute stuff.
 
 # 0.0-Alpha-4
 
