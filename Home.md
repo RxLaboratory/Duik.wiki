@@ -6,7 +6,7 @@ DuAEF is a toolset for After Effects which includes (most of) the tools Duduf & 
 
 ## Animation
 
-Duik - Comprehensive rigging and animation toolset.
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) - A comprehensive rigging and animation toolset.
 
 ## Development
 
