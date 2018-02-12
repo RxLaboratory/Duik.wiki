@@ -1,3 +1,14 @@
+# 0.0-Alpha-5
+
+### New
+
+- Implemented 2D Camera (renamed the 2D Multiplane from Duik 15)
+- 2D Camera: Ability to add a layer (just duplicate any existing layer)
+
+### Improvements
+
+- Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data are stored internaly to help Duik identify the layers and compute stuff.
+
 # 0.0-Alpha-4
 
 - Prepared Wonder Unit Storyboarder file import.
