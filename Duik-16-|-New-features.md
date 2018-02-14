@@ -8,6 +8,7 @@ This list is not complete yet, it will be updated regularly with the ongoing dev
 - [x] Brand new UI. Smaller, more beautiful. Work quickier.
 - [ ] Auto-Updater for Duik (automatically donwnloads and installs Duik)
 - [ ] Anchor points manager (move and align anchor points)
+- [x] Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data is stored internally to help Duik identify the layers and compute stuff.
 
 # RIGGING
 
