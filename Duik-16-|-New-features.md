@@ -22,7 +22,6 @@ Constraint layers and properties to other layers and properties
 - [x] *Orientation constraint*: the layer will rotate with other layer(s)
 - [x] *Path constraint* (*CC2018* only): the layer will follow a bezier path (which can be animated itself)
 - [x] *Parent link*: animate parent linking, with a percentage, link to as many layers as you wish, blend parent transformations
-- [x] *Attachment*: Attach a layer to several other layers, with a precentage. Works a bit like sinning in 3D softwares (and parent linking, except the weights can be normalized but not animated, and the effect is quickier to compute)
 - [x] *Bones*: Ability to create bones on puppet pins, but also any other spatial property, and on shapes too (*CC2018* only).
 - [x] *Connector*: Connect almost any type of property, using the value or the velocity, to control any other properties. This new tool replaces the *Morpher* tool from older versions of Duik.
 - [ ] Expression library. Easily save, edit and apply your expressions.
