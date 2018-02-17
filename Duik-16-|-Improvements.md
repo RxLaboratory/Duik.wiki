@@ -17,6 +17,7 @@
 - [x] No more "Zero" layer on IK with Shape layers
 - [x] The *Morpher* is removed, replaced by the new *Connector* tool
 - [ ] All rig tools can be scaled and flipped
+- [ ] The *Autorig* is more versatile than ever: rig all kind of characters.
 
 # AUTOMATIONS
 
