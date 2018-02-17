@@ -15,6 +15,7 @@
 ### Bugfixes
 
 - *Bezier IK* the "curve" controller is now a position controller.
+- Removed the *Attachment Constraint* which did not work as expected. Use the other constraints instead.
 
 # 0.0-Alpha-4
 
