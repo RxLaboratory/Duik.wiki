@@ -9,7 +9,7 @@
 
 ### Improvements
 
-- User Interface has been polished
+- User Interface has been polished | The Expert mode might still have some issues which will be fixed later
 - Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data is stored internally to help Duik identify the layers and compute stuff.
 
 
