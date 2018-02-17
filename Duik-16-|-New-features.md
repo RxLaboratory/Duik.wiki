@@ -79,4 +79,4 @@ Constraint layers and properties to other layers and properties
 
 - [ ] Import CSV from [Krita](https://krita.org) animation
 - [ ] Export and import rigs in JSON
-- [ ] Import storyboard and create animatic from [Wonder Unit Storyboarder](https://wonderunit.com/storyboarder/)
+- [x] Import storyboard and create animatic from [Wonder Unit Storyboarder](https://wonderunit.com/storyboarder/)
