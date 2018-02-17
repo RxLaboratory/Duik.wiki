@@ -2,12 +2,19 @@
 
 ### New
 
+- [WonderUnit Storyboarder](https://wonderunit.com/storyboarder/) file import
 - Implemented 2D Camera (renamed the 2D Multiplane from Duik 15)
 - 2D Camera: Ability to add a layer (just duplicate any existing layer)
+- Implemented the Autorig (legs, arms, spine but not tails or custom structures/layers yet)
 
 ### Improvements
 
 - Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data is stored internally to help Duik identify the layers and compute stuff.
+
+
+### Bugfixes
+
+- *Bezier IK* the "curve" controller is now a position controller.
 
 # 0.0-Alpha-4
 
