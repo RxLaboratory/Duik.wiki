@@ -14,5 +14,6 @@ DuAEF includes some [libraries for developpers](https://github.com/Rainbox-dev/D
 
 ## Contributing
 
-You know something with scripting for After Effects or JavaScript and want to contribute? You're welcome!
+Any help to develop DuAEF, Duik and all the tools is very welcome!
+We need feeadback, bug reports, translations, code contribution... Anything, really! Wether you're a developper or not, anyone can contribute!
 Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
