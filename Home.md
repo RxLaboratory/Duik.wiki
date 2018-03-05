@@ -11,3 +11,8 @@ DuAEF is a toolset for After Effects which includes (most of) the tools Duduf & 
 ## Development
 
 DuAEF includes some [libraries for developpers](https://github.com/Rainbox-dev/DuAEF_Duik/tree/master/src) with classes, methods and tools to ease the scripting process in After Effects, as long as adding features (like pngquant, ffmpeg, or json) not available in After Effects/ExtendScript. It is very easy to use and [documented](https://rainbox-dev.github.io/DuAEF_Duik/).
+
+## Contributing
+
+You know something with scripting for After Effects or JavaScript and want to contribute? You're welcome!
+Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
