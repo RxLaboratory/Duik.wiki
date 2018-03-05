@@ -16,6 +16,6 @@ DuAEF includes some [libraries for developpers](https://github.com/Rainbox-dev/D
 
 Any help to develop DuAEF, Duik and all the tools is very welcome!
 
-We need **feeadback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Wether you're a developper or not, anyone can contribute! 
+We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Wether you're a developper or not, anyone can contribute! 
 
 Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
