@@ -1,3 +1,9 @@
+# 0.0-Alpha-6
+
+### New
+
+- Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*
+
 # 0.0-Alpha-5
 
 ### New
