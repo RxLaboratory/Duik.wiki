@@ -27,7 +27,7 @@ We are using ExtendScript to develop DuAEF and Duik which is an [extension](http
 - **Source Files**:
     - 
 - **Indentation**:
-    - Tab size is 4, indent is 4 and tabs are composed of **spaces characters**
+    - Indentation is made with **Tab characters** and NOT spaces characters.
     - Curly braces on their own line:
        ```
        function Something()
