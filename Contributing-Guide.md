@@ -60,9 +60,9 @@ git remote add duik git@github.com:Rainbox-dev/DuAEF_Duik.git # link for later p
 
 **Symlinks for after effects/duik...**
 
-### Pick a ticker
+### Pick a ticket
 
-Generally, [all tickets labeled **Good First Issue**](https://github.com/Rainbox-dev/DuAEF_Duik/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) are a good place to start. Be feel free to implement whatever you want, and if you don't know, ask us.
+Generally, [all tickets labeled **Good First Issue**](https://github.com/Rainbox-dev/DuAEF_Duik/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) are a good place to start. But feel free to implement whatever you want, and if you don't know, ask us.
 
 ### Coding
 
