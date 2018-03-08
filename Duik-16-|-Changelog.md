@@ -4,6 +4,10 @@
 
 - Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*, *Import TVPaint Camera*
 
+### Improvements
+
+- *Controllers* scale locked on creation.
+
 # 0.0-Alpha-5
 
 ### New
