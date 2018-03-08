@@ -2,7 +2,7 @@
 
 ### New
 
-- Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*
+- Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*, *Import TVPaint Camera*
 
 # 0.0-Alpha-5
 
