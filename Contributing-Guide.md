@@ -25,14 +25,11 @@ You can help to improve Duik and DuAEF by
 
 ## Bug report / feature request
 
-You can create a ticket on the [issues page](https://github.com/Rainbox-dev/DuAEF_Duik/issues) to report a bug or asking for a feature. Please, give as much details as possible to help to tackle the issue :wink: 
+You can create a ticket on the [issues page](https://github.com/Rainbox-dev/DuAEF_Duik/issues) to [report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md) or [asking for a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md). Please, give as much details as possible to help to tackle the issue :wink: 
 
-For example, when reporting an issue, you can give the following details:
-- **Adobe application version**;
-- **version of the tool**;
-- **os your are using and its version**;
-- **error message, if any**;
-- **file and line of code, if any**.
+Use these templates to post your issue, but feel free to adjust it to your needs ;)
+- [Report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md)
+- [Request a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md)
 
 ## Translations
 
