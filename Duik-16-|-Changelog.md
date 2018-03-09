@@ -9,6 +9,7 @@
 
 - *Controllers* scale locked on creation
 - *Controllers* new shapes available
+- *Controllers*: _Slider_, _2D Slider_ and _Angle_ controllers now split in two layers: the actual control and a background. No more need to double click to animate them.
 - *Randomize* UI updated to new UI style
 - *Expert Mode* UI improvements
 
