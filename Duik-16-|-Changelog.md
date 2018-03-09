@@ -7,10 +7,14 @@
 ### Improvements
 
 - *Controllers* scale locked on creation.
+- *Randomize* UI updated to new UI style
+- *Expert Mode* UI improvements
 
 ### Bugfixes
 
 - *Bezier IK* not selecting the controller at the end of the creation.
+- *Bezier IK* handles now working even when guides are hidden
+- *Orientation Constraint* now working even if the constrained layer has a parent.
 
 # 0.0-Alpha-5
 
