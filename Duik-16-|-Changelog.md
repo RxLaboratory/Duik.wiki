@@ -3,10 +3,12 @@
 ### New
 
 - Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*, *Import TVPaint Camera*
+- *Autorig* now rigs tails.
 
 ### Improvements
 
-- *Controllers* scale locked on creation.
+- *Controllers* scale locked on creation
+- *Controllers* new shapes available
 - *Randomize* UI updated to new UI style
 - *Expert Mode* UI improvements
 
