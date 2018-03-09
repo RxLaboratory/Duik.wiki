@@ -10,7 +10,7 @@
 
 ### Bugfixes
 
-- *Bezier IK* bug at the end of the creation.
+- *Bezier IK* not selecting the controller at the end of the creation.
 
 # 0.0-Alpha-5
 
