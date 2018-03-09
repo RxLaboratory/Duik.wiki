@@ -8,6 +8,10 @@
 
 - *Controllers* scale locked on creation.
 
+### Bugfixes
+
+- *Bezier IK* bug at the end of the creation.
+
 # 0.0-Alpha-5
 
 ### New
