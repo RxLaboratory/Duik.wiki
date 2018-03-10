@@ -3,8 +3,9 @@
 ### New
 
 - Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*, *Import TVPaint Camera*
-- *Autorig* now rigs tails.
-- *Autorig* now rigs digitigrades.
+- The *Auto-rig* now rigs tails.
+- The *Auto-rig* now rigs digitigrades (cats and dogs...).
+- The *Auto-rig* now rigs ungulates (cattle, sheeps...).
 
 ### Improvements
 
