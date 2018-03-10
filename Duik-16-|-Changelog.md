@@ -12,6 +12,7 @@
 - *Controllers*: _Slider_, _2D Slider_ and _Angle_ controllers now split in two layers: the actual control and a background. No more need to double click to animate them.
 - *Randomize* UI updated to new UI style
 - *Expert Mode* UI improvements
+- *Structures* rotation and scale are now reset to 0 and 100% before applying IK/autorig
 
 ### Bugfixes
 
