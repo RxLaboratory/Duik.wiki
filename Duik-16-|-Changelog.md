@@ -4,6 +4,7 @@
 
 - Re-implemented tools from Duik15: *Camera Rig*, *Scale Z-Link*, *Import TVPaint Camera*
 - *Autorig* now rigs tails.
+- *Autorig* now rigs digitigrades.
 
 ### Improvements
 
