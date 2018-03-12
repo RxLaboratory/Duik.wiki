@@ -66,6 +66,19 @@ git checkout -b what-my-code-does # Create a new branch
 # Test again 
 git add [files_you_modified]
 git commit -m "What you do, with the id of the issue if possible (#1815)"
+```
+
+### Submit your code
+
+Once you have committed your code, you can upload your branch on your fork.
+```
 git push origin what-my-code-does  # Send your branch on your fork
 ```
 Then, you can [submit a pull request](https://github.com/Rainbox-dev/DuAEF_Duik/compare) with master/your-branch. We will then review your code and merge it or help you to improve it !
+
+### Getting help
+
+Here are some links that can help you:
+- Web documentation of DuAEF: [rainbox-dev.github.io/DuAEF_Duik/](https://rainbox-dev.github.io/DuAEF_Duik/)
+- JavaScript Tools Guide for Adobe CC: [estk.aenhancers.com](estk.aenhancers.com)
+- After Effects Scripting Guide: [docs.aenhancers.com](http://docs.aenhancers.com/)
