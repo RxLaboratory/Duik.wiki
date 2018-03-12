@@ -12,17 +12,6 @@ You can help to improve Duik and DuAEF by
 
 ***
 
-**Summary of this guide**
-1. Bug report / feature request
-2. Translation
-3. [Developers](#developers)
-    - Setup
-    - Coding 
-    - Getting help
-
-
-***
-
 ## Bug report / feature request
 
 You can create a ticket on the [issues page](https://github.com/Rainbox-dev/DuAEF_Duik/issues) to [report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md) or [asking for a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md). Please, give as much details as possible to help to tackle the issue :wink: 
