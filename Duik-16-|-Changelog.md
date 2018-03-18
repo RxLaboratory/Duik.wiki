@@ -2,7 +2,7 @@
 
 ### New
 
-- *FK Overlap* tool, very useful for tails and ropes!
+- *FK Overlap* tool, very useful for tails and ropes (or even arms)!
 
 # 0.0-Alpha-6
 
