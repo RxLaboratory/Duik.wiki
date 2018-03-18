@@ -13,7 +13,7 @@ This list is not complete yet, it will be updated regularly with the ongoing dev
 # RIGGING
 
 - [x] Structures, a whole new rigging process and improved user experience
-- [ ] Re-written Autorig, even more versatile and easy to use
+- [x] Re-written Autorig, even more versatile and easy to use
 
 ### Constraints
 Constraint layers and properties to other layers and properties
@@ -24,6 +24,7 @@ Constraint layers and properties to other layers and properties
 - [x] *Parent link*: animate parent linking, with a percentage, link to as many layers as you wish, blend parent transformations
 - [x] *Bones*: Ability to create bones on puppet pins, but also any other spatial property, and on shapes too (*CC2018* only).
 - [x] *Connector*: Connect almost any type of property, using the value or the velocity, to control any other properties. This new tool replaces the *Morpher* tool from older versions of Duik.
+- [x] FK Overlap tool, very useful for tails and ropes (or even arms)!
 - [ ] Expression library. Easily save, edit and apply your expressions.
 
 # AUTOMATIONS
