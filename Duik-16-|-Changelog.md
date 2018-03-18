@@ -1,3 +1,9 @@
+# 0.0-Alpha-7
+
+### New
+
+- *FK Overlap* tool, very useful for tails and ropes!
+
 # 0.0-Alpha-6
 
 ### New
