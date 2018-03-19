@@ -6,6 +6,7 @@ This list is not complete yet, it will be updated regularly with the ongoing dev
 - [x] Settings in a file (can be synced with any provider like Dropbox)
 - [x] Notes saved in a separate file (can be synced with any provider like Dropbox)
 - [x] Brand new UI. Smaller, more beautiful. Work quickier.
+- [x] Three UI modes: Rookie (easiest), Normal (full featured), Expert (smallest)
 - [ ] Auto-Updater for Duik (automatically donwnloads and installs Duik)
 - [ ] Anchor points manager (move and align anchor points)
 - [x] Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data is stored internally to help Duik identify the layers and compute stuff.
