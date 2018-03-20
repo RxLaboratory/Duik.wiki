@@ -44,7 +44,20 @@ We suggest you to directly create new remotes to not get confused. Remotes allow
 git remote add duik git@github.com:Rainbox-dev/DuAEF_Duik.git # link for later purpose
 ```
 
-**Symlinks for after effects/duik...**
+Now, you need to create links to the tools you want to use in the After Effects Scripts folder. You will use `mklink` for the Windows' command line or `ln -s` for Mac and git bash.
+
+For **DuAEF**:
+```
+mklink "C:\Program Files\Adobe\Adobe After Effects CC\Support Files\Scripts\ScriptUI Panels" "devFolder\DuAEF\src\DuAEF.jsxinc"
+
+# /J is for linking a folder
+mklink /J "C:\Program Files\Adobe\Adobe After Effects CC\Support Files\Scripts\ScriptUI Panels\libs" "devFolder\DuAEF\src\libs"
+
+mklink /J "C:\Program Files\Adobe\Adobe After Effects CC\Support Files\Scripts\ScriptUI Panels\bin" "devFolder\DuAEF\src\bin"
+```
+If you want to link Duik, you need to link every file of Duik.
+You will now be able to run your developement version inside After Effects.
+**Alternatively**, you could use [linkshellextension](http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) on Windows if you are not familiar with the command line.
 
 ### Pick a ticket
 
