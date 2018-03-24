@@ -3,6 +3,7 @@
 ### New
 
 - *Rookie Mode*: An easy-to-use interface for beginners. Note: Duik will automatically switch to this mode on first start, go to the settings to set it again to standard or expert mode.
+- Animation: *IK/FK* Snap and switch.
 
 ### Improvements
 
