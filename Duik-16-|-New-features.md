@@ -47,7 +47,7 @@ Constraint layers and properties to other layers and properties
 - [x] *Keyframe selection tool* to easily batch select keyframes by type or by layers.
 - [ ] *Copy/Paste animation*: Option to offset values when pasting.
 - [ ] *Copy/Paste animation*: Mirror keyframes when pasting
-- [ ] IK/FK snap and switch
+- [x] IK/FK snap and switch
 
 ### Kleaner (Keyframe cleaner)
 
