@@ -8,6 +8,8 @@
 ### Improvements
 
 - *IK* (2 and 3 layers): rotation values are improved to prevent a "jump" in some cases. The rotation value on the upper part of the limb will now have a 360° jump in the opposite direction than its orientation when the IK is created.
+- *Structures*: Use Alt+Click to assign a random color on creation.
+- *Bones*: Use Alt+Click to assign a random color on creation.
 - UI Tweaks. Lots of invisible tweaks.
 
 ### Bugfixes
