@@ -11,6 +11,7 @@
 - *Structures*: Use Alt+Click to assign a random color on creation.
 - *Bones*: Use Alt+Click to assign a random color on creation.
 - UI Tweaks. Lots of invisible tweaks.
+- Some performance improvements.
 
 ### Bugfixes
 
