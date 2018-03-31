@@ -13,7 +13,7 @@ Welcome to the Duik wiki!
 
 ## Bug report / feature request
 
-You can create a ticket on the [issues page](https://github.com/Rainbox-dev/DuAEF_Duik/issues) to [report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md) or [asking for a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md). Please, give as much details as possible to help to tackle the issue :wink: 
+You can create a ticket on the [issues page](https://github.com/Rainbox-dev/DuAEF_Duik/issues) to [report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md) or [ask for a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md). Please, give as much details as possible to help to tackle the issue :wink: 
 
 Use these templates to post your issue, but feel free to adjust it to your needs ;)
 - [Report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md)
