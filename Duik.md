@@ -1,5 +1,7 @@
 Welcome to the Duik wiki!
 
+## What's new?
+
 #### If you want to discover what's new between the previous versions of Duik and the current Duik 16, see:
 
 - [Duik 16 New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-New-features)
