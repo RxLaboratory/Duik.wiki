@@ -8,14 +8,17 @@
 ### Improvements
 
 - *IK* (2 and 3 layers): rotation values are improved to prevent a "jump" in some cases. The rotation value on the upper part of the limb will now have a 360° jump in the opposite direction than its orientation when the IK is created.
+- *IK* (2 and 3 layers): the "reverse" option in the effec of the controller have been moved unearthed to be more accessible.
 - *Structures*: Use Alt+Click to assign a random color on creation.
 - *Bones*: Use Alt+Click to assign a random color on creation.
+- *Bones*: Use Ctrl+Click to create bones for vertices only, and not tangents (Quicker in case the shape does not use tangents).
 - UI Tweaks. Lots of invisible tweaks.
-- Some performance improvements.
+- Some performance improvements (especially with some expressions in the Structures).
 
 ### Bugfixes
 
 - *List*: no more error when applying on a spatial property (but spatial tangents will be lost)
+- *FK Overlap* now works better even when the root has a parent.
 
 # 0.0-Alpha-7
 
