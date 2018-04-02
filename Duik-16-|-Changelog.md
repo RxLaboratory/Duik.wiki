@@ -1,3 +1,9 @@
+# 0.0-Alpha-9
+
+### New
+
+- *Walk Cycle*: the first comprehensive procedural animation is available.
+
 # 0.0-Alpha-8
 
 ### New
