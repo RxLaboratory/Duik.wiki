@@ -4,6 +4,10 @@
 
 - *Walk Cycle*: the first comprehensive procedural animation is available.
 
+### Improvements
+
+- Huge performance improvement. A lot of work have been made to make Duik run faster (especially the Structure creation and Autorig).
+
 # 0.0-Alpha-8
 
 ### New
