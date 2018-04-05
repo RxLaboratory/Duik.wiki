@@ -39,7 +39,7 @@ Constraint layers and properties to other layers and properties
 
 ### Procedural animation
 
-- [ ] Animate without keyframes, with easy parameters! The first one will be a walk cycle, followed by run cycles, and other animations.
+- [x] Animate without keyframes, with easy parameters! The first one will be a walk cycle, followed by run cycles, and other animations.
 
 # ANIMATION
 
