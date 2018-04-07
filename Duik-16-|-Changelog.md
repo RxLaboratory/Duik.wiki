@@ -12,7 +12,7 @@
 
 ### Bugfixes
 
-- *BFK Overlap* now working correctly with a parent.
+- *FK Overlap* now working correctly with a parent.
 
 # 0.0-Alpha-8
 
