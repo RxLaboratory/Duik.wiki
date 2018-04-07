@@ -14,6 +14,7 @@
 ### Bugfixes
 
 - *FK Overlap* now working correctly with a parent.
+- *Bezier IK* curve controller now displayed at a correct size, depending on the settings of the controllers.
 
 # 0.0-Alpha-8
 
