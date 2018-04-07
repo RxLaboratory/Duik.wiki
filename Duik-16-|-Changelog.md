@@ -9,6 +9,7 @@
 - Huge performance improvement. A lot of work have been made to make Duik run faster (especially the Structure creation and Autorig).
 - *FK Overlap* now has individual controls for layers.
 - *FK Overlap* option to (not)inherit the rotation of the parent layer.
+- *FK Overlap* over IK. When an IK is created, the checkbox to deactivate IK activates individual IK controls as well as a Follow-Through & Overlap control.
 - Added a checkbox to show/hide handles for the curvation of *Bezier IK*. They are now hidden by default.
 - Added an individual control for the toes rotation in the *Foot roll*
 
