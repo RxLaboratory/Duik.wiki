@@ -25,7 +25,7 @@ Constraint layers and properties to other layers and properties
 - [x] *Parent link*: animate parent linking, with a percentage, link to as many layers as you wish, blend parent transformations
 - [x] *Bones*: Ability to create bones on puppet pins, but also any other spatial property, and on shapes too (*CC2018* only).
 - [x] *Connector*: Connect almost any type of property, using the value or the velocity, to control any other properties. This new tool replaces the *Morpher* tool from older versions of Duik.
-- [x] *FK Overlap tool*, very useful for tails and ropes (or even arms)!
+- [x] *FK Overlap tool*, very useful for tails and ropes (or even arms)! The *Follow through/Overlap algorithm* is also on FK over IK.
 - [ ] Expression library. Easily save, edit and apply your expressions.
 
 # AUTOMATIONS
