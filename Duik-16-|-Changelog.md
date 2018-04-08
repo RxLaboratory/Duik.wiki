@@ -3,6 +3,7 @@
 ### New
 
 - *Walk Cycle*: the first comprehensive procedural animation is available.
+- The keyframe types button in the *Animation* panel can now be used to create keyframes on all animated properties.
 
 ### Improvements
 
