@@ -48,6 +48,7 @@ Constraint layers and properties to other layers and properties
 - [ ] *Copy/Paste animation*: Option to offset values when pasting.
 - [ ] *Copy/Paste animation*: Mirror keyframes when pasting
 - [x] *IK/FK* snap and switch
+- [x] *Extract controllers* automatically from a precomp to your main composition, and animate outside of the precomposed character. Scale, flip, flop the character as you need. With After Effects > 15.1, extracted controllers will use Master Properties to be able to animate several instances of the same rig, in the same project.
 
 ### Kleaner (Keyframe cleaner)
 
