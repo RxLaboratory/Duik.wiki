@@ -14,12 +14,13 @@
 - *FK Overlap* over IK. When an IK is created, the checkbox to deactivate IK activates individual IK controls as well as a Follow-Through & Overlap control.
 - Added a checkbox to show/hide handles for the curvation of *Bezier IK*. They are now hidden by default.
 - Added an individual control for the toes rotation in the *Foot roll*
-- Several UI adjustments and improvements
+- A lot UI adjustments and improvements
 
 ### Bugfixes
 
 - *FK Overlap* now working correctly with a parent.
 - *Bezier IK* curve controller now created at a correct size, depending on the settings of the controllers.
+- *Walk Cycle* now works better when there's no layer selected.
 
 # 0.0-Alpha-8
 
