@@ -4,7 +4,7 @@
 
 - *Walk Cycle*: the first comprehensive procedural animation is available.
 - The keyframe types button in the *Animation* panel can now be used to create keyframes on all animated properties.
-- *Extract controllers* automatically from a precomp to your main composition, and animate outside of the precomposed character. Scale, flip, flop the character as you need. With After Effects > 15.1, extracted controllers will use Master Properties to be able to animate several instances of the same rig, in the same project.
+- *Extract controllers* automatically from a precomp to your main composition, and animate outside of the precomposed character. Scale, flip, flop the character as you need. With After Effects > 15.1, extracted controllers can use Master Properties to be able to animate several instances of the same rig, in the same project.
 
 ### Improvements
 
