@@ -9,6 +9,7 @@
 ### Improvements
 
 - Huge performance improvement. A lot of work have been made to make Duik run faster (especially the Structure creation and Autorig).
+- *Structures*, *Bones*, and *Controllers* are now created with their quality set to "Draft" to improve performance in After Effects.
 - *FK Overlap* now has individual controls for layers.
 - *FK Overlap* option to (not)inherit the rotation of the parent layer.
 - *FK Overlap* over IK. When an IK is created, the checkbox to deactivate IK activates individual IK controls as well as a Follow-Through & Overlap control.
@@ -21,6 +22,7 @@
 - *FK Overlap* now working correctly with a parent.
 - *Bezier IK* curve controller now created at a correct size, depending on the settings of the controllers.
 - *Walk Cycle* now works better when there's no layer selected.
+- The *Auto-Rig* for legs with foot roll now works when the structures have been rotated before running the *Auto-Rig*.
 
 # 0.0-Alpha-8
 
