@@ -12,7 +12,7 @@
 - *Structures*, *Bones*, and *Controllers* are now created with their quality set to "Draft" to improve performance in After Effects.
 - *FK Overlap* now has individual controls for layers.
 - *FK Overlap* option to (not)inherit the rotation of the parent layer.
-- *FK Overlap* over IK. When an IK is created, the checkbox to deactivate IK activates individual IK controls as well as a Follow-Through & Overlap control.
+- *FK Overlap* over IK. When an IK is created, the checkbox to deactivate IK activates individual FK controls as well as a Follow-Through & Overlap control.
 - Added a checkbox to show/hide handles for the curvation of *Bezier IK*. They are now hidden by default.
 - Added an individual control for the toes rotation in the *Foot roll*
 - *Add Bones* is smarter: it will search for properties (with a priority for puppet pins) if there are no property selected.
