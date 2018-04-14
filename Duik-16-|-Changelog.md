@@ -18,6 +18,7 @@
 - *Add Bones* is smarter: it will search for properties (with a priority for puppet pins) if there are no property selected.
 - You can use an *Orientation Constraint* to create what was called the *IK Goal* in Duik 15, with much more possibilities.
 - You can now link dimensions when using the *Random* tool on values.
+- The data displayed in the *IK* effects is improved. The IK length is now computed in FK too, to be able to use it with the connector more reliably than using the *Structure* roration.
 - A lot UI adjustments and improvements
 
 ### Bugfixes
