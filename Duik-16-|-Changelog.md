@@ -17,6 +17,7 @@
 - Added an individual control for the toes rotation in the *Foot roll*
 - *Add Bones* is smarter: it will search for properties (with a priority for puppet pins) if there are no property selected.
 - You can use an *Orientation Constraint* to create what was called the *IK Goal* in Duik 15, with much more possibilities.
+- You can now link dimensions when using the *Random* tool on values.
 - A lot UI adjustments and improvements
 
 ### Bugfixes
