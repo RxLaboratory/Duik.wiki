@@ -16,6 +16,7 @@
 - Added a checkbox to show/hide handles for the curvation of *Bezier IK*. They are now hidden by default.
 - Added an individual control for the toes rotation in the *Foot roll*
 - *Add Bones* is smarter: it will search for properties (with a priority for puppet pins) if there are no property selected.
+- You can use an *Orientation Constraint* to create what was called the *IK Goal* in Duik 15, with much more possibilities.
 - A lot UI adjustments and improvements
 
 ### Bugfixes
