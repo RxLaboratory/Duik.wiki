@@ -28,6 +28,7 @@
 - *Bezier IK* curve controller now created at a correct size, depending on the settings of the controllers.
 - *Walk Cycle* now works better when there's no layer selected.
 - The *Auto-Rig* for legs with foot roll now works when the structures have been rotated before running the *Auto-Rig*.
+- The *Search and Replace* tool has been fixed.
 
 # 0.0-Alpha-8
 
