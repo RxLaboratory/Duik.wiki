@@ -69,7 +69,9 @@ The first lines of the functions must take care of optionnal arguments. Here is 
    {   
        ...
    }
-   //Or the variable can be assigned directly inside the `for` statement:
+   ```  
+   Or the variable can be assigned directly inside the `for` statement:  
+   ```
    for (var i = 0, num = theArray.length; i < num; i++)
    {   
        ...
