@@ -4,6 +4,14 @@ We try to follow as closely as possible following conventions, this make our cod
 
 We develop DuAEF and Duik with the [Adobe ExtendScript](https://en.wikipedia.org/wiki/ExtendScript) language, which is based on the [ECMAScript](https://fr.wikipedia.org/wiki/ECMAScript) standard, and very close to [JavaScript](https://fr.wikipedia.org/wiki/JavaScript) (and in a lesser way to [ActionScript](https://fr.wikipedia.org/wiki/ActionScript)).
 
+## Documentation
+
+We use [JSDoc](http://usejsdoc.org/) to write all the code documentation. The html docs are generated from the JSDoc found in DuAEF and all its inclusions.
+
+- All Namespaces, Classes, and Functions must be clearly documented as soon as they are added. We do not have a documentation writing step, and ask all contributors to document what they add to the framework.
+
+- In very rare cases, we might choose to *not* document some functions, if we think it's better they remain hidden from the documentation, mostly because we think they're too low-level. In this case, a simple comment beginning with `//` must be added just before the declaration of the function to explain briefly what it does, and that it is voluntarily not fully documented.
+
 ## Naming Conventions
 
 - **Class names** and **Namespace names**: 
@@ -16,18 +24,8 @@ We develop DuAEF and Duik with the [Adobe ExtendScript](https://en.wikipedia.org
     - Example: `var layerProperties;`, `function doSomething(fisrtArg, secondArg)`
     - This applies also for object members: `this.isReadOnly`
 
-## Documentation
-
-We use [JSDoc](http://usejsdoc.org/) to write all the code documentation. The html docs are generated from the JSDoc found in DuAEF and all its inclusions.
-
-- All Namespaces, Classes, and Functions must be clearly documented as soon as they are added. We do not have a documentation writing step, and ask all contributors to document what they add to the framework.
-
-- In very rare cases, we might choose to *not* document some functions, if we think it's better they remain hidden from the documentation, mostly because we think they're too low-level. In this case, a simple comment beginning with `//` must be added just before the declaration of the function to explain briefly what it does, and that it is voluntarily not fully documented.
-
 ## Formatting
 
-- **Source Files**:
-    - 
 - **Indentation**:
     - Indentation is made with **Tab characters** and **not** spaces characters.
     - Curly braces on their own line:
