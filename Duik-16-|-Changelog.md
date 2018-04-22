@@ -6,7 +6,7 @@
 - The keyframe types button in the *Animation* panel can now be used to create keyframes on all animated properties.
 - *Extract controllers* automatically from a precomp to your main composition, and animate outside of the precomposed character. Scale, flip, flop the character as you need. With After Effects > 15.1, extracted controllers can use Master Properties to be able to animate several instances of the same rig, in the same project.
 - The *Auto-rig* is now smart enough to detect what you need if you're applying it to something else than predefined *Structures*. The *IK* and *FK* buttons have been removed from the *Rookie* UI mode, and moved into the *Auto-rig* options in the *Standard* and *Expert* modes.
-- A new automation, the *Looper* allows to add both a loopIn and a loopOut on several properties at once, and control them with an animatable effect. The loops can be of the standard three types: "Cycle", "Offsete, "Ping Pong", and "Continue".
+- A new automation, the *Looper* allows to add both a loopIn and a loopOut on several properties at once, and control them with an animatable effect. The loops can be of the standard three types: "Cycle", "Offset, "Ping Pong", and "Continue".
 
 ### Improvements
 
