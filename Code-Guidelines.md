@@ -29,14 +29,14 @@ We use [JSDoc](http://usejsdoc.org/) to write all the code documentation. The ht
 - **Indentation**:
     - Indentation is made with **Tab characters** and **not** spaces characters.
     - Curly braces on their own line:
-       ```
+       ```js
        function Something()
        {
        ...
        }
        ```
        And not:
-        ```
+        ```js
        function Something() {
        ...
        }
@@ -52,7 +52,7 @@ The implementation of [ExtendScript](https://en.wikipedia.org/wiki/ExtendScript)
 
 - Declaring **optionnal arguments** and their default values for the functions:
 The first lines of the functions must take care of optionnal arguments. Here is the best way to handle them:  
-   ```
+   ```js
    function doSomething(boolArgument, intArgument)
    {
        //Set default to true
@@ -63,7 +63,7 @@ The first lines of the functions must take care of optionnal arguments. Here is 
    ```
 
 - Loops count must be assigned to a variable before the loop, in order to improve performance. There are two ways to do this:
-   ```
+   ```js
    var num = theArray.length;
    for (var i = 0; i < num; i++)
    {   
@@ -71,7 +71,7 @@ The first lines of the functions must take care of optionnal arguments. Here is 
    }
    ```  
    Or the variable can be assigned directly inside the `for` statement:  
-   ```
+   ```js
    for (var i = 0, num = theArray.length; i < num; i++)
    {   
        ...
