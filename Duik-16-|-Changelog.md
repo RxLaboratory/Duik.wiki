@@ -18,6 +18,7 @@
 - Added a checkbox to show/hide handles for the curvation of *Bezier IK*. They are now hidden by default.
 - Added an individual control for the toes rotation in the *Foot roll*
 - *Add Bones* is smarter: it will search for properties (with a priority for puppet pins) if there are no property selected.
+- *Add Bones* adds nice effects when used on shapes, to allow the deletion of unneeded control layers afterwards.
 - You can use an *Orientation Constraint* to create what was called the *IK Goal* in Duik 15, with much more possibilities.
 - You can now link dimensions when using the *Random* tool on values.
 - The data displayed in the *IK* effects is improved. The IK length is now computed in FK too, to be able to use it with the connector more reliably than using the *Structure* rotation.
