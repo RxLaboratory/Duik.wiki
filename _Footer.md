@@ -1,1 +1,1 @@
-Duduf After Effects Framework : [Developpers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to) - [ExtendScript Reference](https://rainbox-dev.github.io/DuAEF_Duik/) | [Duik](Duik) | [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
+Duduf After Effects Framework: [Developpers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to) - [ExtendScript Reference](https://rainbox-dev.github.io/DuAEF_Duik/) | [Duik](Duik) | [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
