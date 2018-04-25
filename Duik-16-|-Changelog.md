@@ -21,6 +21,7 @@
 - You can use an *Orientation Constraint* to create what was called the *IK Goal* in Duik 15, with much more possibilities.
 - You can now link dimensions when using the *Random* tool on values.
 - The data displayed in the *IK* effects is improved. The IK length is now computed in FK too, to be able to use it with the connector more reliably than using the *Structure* rotation.
+- The *Connector* now automatically populates the "min" and "max" values based on the actual animation of the master property.
 - A lot UI adjustments and improvements
 
 ### Bugfixes
