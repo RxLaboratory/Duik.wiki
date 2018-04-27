@@ -8,7 +8,7 @@
 - The *Auto-rig* is now smart enough to detect what you need if you're applying it to something else than predefined *Structures*. The *IK* and *FK* buttons have been removed from the *Rookie* UI mode, and moved into the *Auto-rig* options in the *Standard* and *Expert* modes.
 - A new automation, the *Looper* allows to add both a loopIn and a loopOut on several properties at once, and control them with an animatable effect. The loops can be of the standard three types: "Cycle", "Offset, "Ping Pong", and "Continue".
 - The *Effector* now has two modes: *Circle* or *Infinite line*.
-- You can now import your traditionnal animations from [Krita](http://krita.org), just export them as CSV in from Krita!
+- You can now import your traditionnal animations from [Krita](http://krita.org), just export them as CSV!
 
 ### Improvements
 
