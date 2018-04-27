@@ -80,6 +80,6 @@ Constraint layers and properties to other layers and properties
 
 # I/O
 
-- [ ] Import CSV from [Krita](https://krita.org) animation
+- [x] Import CSV from [Krita](https://krita.org) animation
 - [ ] Export and import rigs in JSON
 - [x] Import storyboard and create animatic from [Wonder Unit Storyboarder](https://wonderunit.com/storyboarder/)
