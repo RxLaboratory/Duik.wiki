@@ -3,9 +3,10 @@
 ## End User Tools
 
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
-  - Duik Bassel:  
+  - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
+  - Duik Bassel:
   [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features)
-  - Duik Bassel:  
+  - Duik Bassel:
   [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements)
   - Duik 16 [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
   - [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
@@ -18,7 +19,7 @@
 ## [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
 
 - [Contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
-  - [Bug Report](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)  
+  - [Bug Report](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)
   [Feature Request](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)
   - [Translation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation)
   - [Documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)

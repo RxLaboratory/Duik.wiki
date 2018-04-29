@@ -11,6 +11,10 @@ Welcome to the Duik wiki!
 
 - [Duik 16 Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
 
+## Comprehensive User Guide
+
+A [comprehensite user guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) is currently being written for Duik. You can read it [here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide), any [help to write it is greatly appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation).
+
 ## Contribution
 
 Don't be afraid to contribute and to make mistakes, you won't break anything nor lead to the end of the world. Any help is appreciated, even the smallest one.
