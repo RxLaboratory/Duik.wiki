@@ -11,10 +11,11 @@ Welcome to the Duik wiki!
 
 - [Duik 16 Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Changelog)
 
-## Bug report / feature request
+## Contribution
 
-You can create a ticket on the [issues page](https://github.com/Rainbox-dev/DuAEF_Duik/issues) to [report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md) or [ask for a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md). Please, give as much details as possible to help to tackle the issue :wink: 
+Don't be afraid to contribute and to make mistakes, you won't break anything nor lead to the end of the world. Any help is appreciated, even the smallest one.
 
-Use these templates to post your issue, but feel free to adjust it to your needs ;)
-- [Report a bug](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=bug.md)
-- [Request a feature](https://github.com/Rainbox-dev/DuAEF_Duik/issues/new?template=feature_request.md)
+Duik is free and lives only thanks to the contributions. There is always some [documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation) to write, some stuff to [translate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation) in your own language, some [bugs](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request) to report, some [code](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines) to write...
+
+- [Contributing Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
+- [Bug report and feature request](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request)
