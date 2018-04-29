@@ -4,9 +4,10 @@ Welcome to the DuAEF & Duik wiki!
 
 DuAEF is a toolset for After Effects which includes (most of) the tools Duduf & Rainbox develop for their productions.
 
-## Animation
+## End User Tools included in DuAEF
 
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) - A comprehensive rigging and animation toolset.
+- [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) - A comprehensive rigging and animation toolset.
+- Dugr - A tool to manage and group layers in After Effects, which works hand in hand with Duik or as a stand alone tool.
 
 ## Development
 
