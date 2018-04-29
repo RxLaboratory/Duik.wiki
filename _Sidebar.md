@@ -1,6 +1,6 @@
 ## [Home](https://github.com/Rainbox-dev/DuAEF_Duik/wiki)
 
-## Tools
+## End User Tools
 
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
 
