@@ -12,4 +12,5 @@
 ## [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
 
 - [Contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
+  - [Coding](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Coding)
   - [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines)
