@@ -1,4 +1,4 @@
-## Documenting Duik
+## Writing the help for Duik
 
 **[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) now includes a contextual help, which can be shown by *Shift+Clicking* on any tool** (if the tool has been documented).  
 Writing all this help takes a long time, your help is very welcome!
