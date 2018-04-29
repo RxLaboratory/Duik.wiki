@@ -16,5 +16,7 @@ You can help to improve Duik and DuAEF by
 
 #### [Translations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation)
 
+#### [Documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)
+
 #### [Code](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Coding)
 - [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines)
