@@ -4,18 +4,18 @@ Welcome to the Duik wiki!
 
 #### If you want to discover what's new between the previous versions of Duik and the current Duik 16, see:
 
-- [Duik 16 New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-New-features)
-- [Duik 16 Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Improvements)
+- [Duik 16 New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features)
+- [Duik 16 Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements)
 
 #### If you're already testing/using Duik 16 and want to know what's been added and changed in the latest version, see:
 
-- [Duik 16 Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Changelog)
+- [Duik 16 Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
 
 ## Contribution
 
 Don't be afraid to contribute and to make mistakes, you won't break anything nor lead to the end of the world. Any help is appreciated, even the smallest one.
 
-Duik is free and lives only thanks to the contributions. There is always some [documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation) to write, some stuff to [translate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation) in your own language, some [bugs](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request) to report, some [code](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines) to write...
+Duik is free and lives only thanks to the contributions. There is always some [documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation) to write, some stuff to [translate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation) in your own language, some [bugs](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request) to report, some [code](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines) to write...
 
 - [Contributing Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
-- [Bug report and feature request](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request)
+- [Bug report and feature request](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)
