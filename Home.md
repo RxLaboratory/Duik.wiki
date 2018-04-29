@@ -1,4 +1,4 @@
-Welcome to the DuAEF_Duik wiki!
+Welcome to the DuAEF & Duik wiki!
 
 # DuAEF - Duduf After Effects Framework
 
