@@ -4,22 +4,22 @@
 
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
   - Duik Bassel:  
-  [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-New-features)
+  [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features)
   - Duik Bassel:  
-  [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Improvements)
-  - Duik 16 [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Changelog)
+  [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements)
+  - Duik 16 [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
   - [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
 
-## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to)
+## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to)
 
-- [How to use](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to) DuAEF to develop your own scripts.
+- [How to use](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to) DuAEF to develop your own scripts.
 - [The framework reference](https://rainbox-dev.github.io/DuAEF_Duik/).
 
 ## [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
 
 - [Contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
-  - [Bug Report](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request)  
-  [Feature Request](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request)
+  - [Bug Report](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)  
+  [Feature Request](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)
   - [Translation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation)
   - [Documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)
   - [Coding](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Coding)
