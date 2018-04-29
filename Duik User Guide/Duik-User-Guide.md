@@ -55,7 +55,7 @@ Not all chapters are available yet, this user guide is still being written.
 - First look
 - The rigging process in Duik Bassel
   - [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)
-    - [Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoids)
+    - [Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoid)
 	- [Arm](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Arm)
 	- Leg
 	- Spine / Neck / Head
