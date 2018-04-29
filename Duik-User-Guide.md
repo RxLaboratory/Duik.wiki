@@ -32,11 +32,11 @@ Nevertheless, as Duik has a whole lot of tools, not only for rigging but for ani
 ### User license
 
 Duik is free software released under the GNU-General Public License v3. This license guarantees you four freedoms:
-• The freedom to run the program as you wish, for any purpose,
-• The freedom to study how the program works, and change it so it does your
+- The freedom to run the program as you wish, for any purpose,
+- The freedom to study how the program works, and change it so it does your
 computing as you wish,
-• The freedom to redistribute copies so you can help your fellow animator
-• The freedom to distribute copies of your modified versions to others.
+- The freedom to redistribute copies so you can help your fellow animator
+- The freedom to distribute copies of your modified versions to others.
 
 The complete source code of Duik is freely [available on Github](https://github.com/Rainbox-dev/DuAEF_Duik)
 
