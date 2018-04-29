@@ -17,12 +17,12 @@ Duik’s comprehensiveness and ease of use have made it a script used in numerou
 
 ### Should I use Duik?
 
-Rigging - no matter what software you use - is a complicated subject that requires advanced knowledge of both character animation, the software you are using to do the rigging, and, ideally a good undersanding of anatomy.
+**Rigging - no matter what software you use - is a complicated subject** that requires advanced knowledge of both character animation, the software you are using to do the rigging, and, ideally a good undersanding of anatomy.
 
 Before using Duik to create character rigs, you should master:
-- General basics of animation, especially character animation (props animation, walk cycles, etc.), and basic anatomy.
-- After Effects animation tools: keyframe types, interpolations, curves…
-- After Effects rigging tools: parenting, expressions…
+- **General basics of animation**, especially character animation (props animation, walk cycles, etc.), and basic anatomy.
+- **After Effects animation tools**: keyframe types, interpolations, curves…
+- **After Effects rigging tools**: parenting, expressions…
 
 > A complete book about all these subjects is being written by Duduf and will be available... One day or another.
 
