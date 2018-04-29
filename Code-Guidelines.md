@@ -58,7 +58,7 @@ The first lines of the functions must take care of optionnal arguments. Here is 
        //Set default to true
        if (typeof boolArgument === 'undefined') boolArgument = true;
        //Set default to 10
-       if (typeof intArgument === 'undefined') intArgument = true;
+       if (typeof intArgument === 'undefined') intArgument = 12;
    }
    ```
 
