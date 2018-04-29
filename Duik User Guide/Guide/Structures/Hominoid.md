@@ -1,3 +1,7 @@
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures) > [Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoid)
+
+![Icon](https://github.com/Rainbox-dev/DuAEF_Duik/raw/master/media/wiki/icons/w32_human_r.png)
+
 Hominoids (Hominoidea) are a branch of tailless anthropoid primates native to Africa and Southeast Asia.
 They are distinguished from other primates by a wider degree of freedom of motion at the shoulder joint.
 There are two extant branches of the superfamily Hominoidea: the gibbons, or lesser apes; and the hominids, or great apes (orangutans, gorillas, chimpanzees, humans).
