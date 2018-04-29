@@ -1,3 +1,9 @@
+# 0.0-Alpha-10
+
+### New
+
+- *Contextual Help*: Shift+Click on any tool to get some help.
+
 # 0.0-Alpha-9
 
 ### New
