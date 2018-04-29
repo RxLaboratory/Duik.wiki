@@ -1,3 +1,5 @@
+Don't be afraid to contribute and to make mistakes, you won't break anything nor lead to the end of the world. Any help is appreciated, even the smallest one.
+
 **You can help to improve *Duik* and the whole *Duduf After Effects Framework* by:**
 
 - **[documenting](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)** the code and/or the tools;
