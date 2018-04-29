@@ -4,8 +4,8 @@ Don't be afraid to contribute and to make mistakes, you won't break anything nor
 
 - **[documenting](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)** the code and/or the tools;
 - **[translating](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation)** the tools;
-- **[reporting](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request)** issues;
-- **[proposing](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-%7C-Feature-Request)** new features;
+- **[reporting](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)** issues;
+- **[proposing](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bug-Report-&-Feature-Request)** new features;
 - **[fixing](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Coding)** issues;
   - Read the [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines)
 - **[implementing](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Coding)** new features.
