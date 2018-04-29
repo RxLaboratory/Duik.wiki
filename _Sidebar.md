@@ -3,6 +3,10 @@
 ## End User Tools
 
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
+  - Duik Bassel: [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-New-features)
+  - Duik Bassel: [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Improvements)
+  - Duik 16 [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-%7C-Changelog)
+  - [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
 
 ## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/DuAEF-%7C-How-to)
 
