@@ -6,17 +6,27 @@
 
 This way, the rig you create is independant from the design. This means it’s easier to adjust the design even after the rig has been made, or even to re-use the same rig with other designs. Also, this rigging process is easier to fix or change if ever you need to adjust it even when you’re already in the process of animation.
 
-# Screenshots
-
 This is the *Structures* panel as shown in the *Normal* mode:
 
 ![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_normal.PNG)
 
-This is the *Structures* panel as shown in the *Rookie* mode:
+# Tools
 
-![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_rookie.PNG)
+#### Basic
 
-And this is the *Structures* panel as shown in the *Expert* mode:
+- ![Icon](https://github.com/Rainbox-dev/DuAEF_Duik/raw/master/docs/media/wiki/icons/w32_human_r.png) **[Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoid)**: creates a standard biped 'Structure'.
+- **[Arm](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Arm)**: creates an arm 'Structure'.
+- **Leg**: creates a leg 'Structure'.
+- **Spine**: creates a 'Structure' for hips, spine parts, neck parts and head.
+- **Custom**: creates a custom 'Structures'.
 
-![Structures panel (expert)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_expert.PNG)
+#### Other
+
+- **Toggle edit mode** *(Normal and Expert modes only)*: disables the parenting of all the children of the selected 'Structure' element to be able to move it without affecting the other elements.
+- *Select structures*: selects all 'Structures' found in the composition.
+- *Show/hide*: Shows or hides all (or selected) 'Structures' found in the composition.
+
+#### Advanced
+
+- Edit... *(Normal and Expert modes only)*: opens the edition panel for 'Structures'.
 
