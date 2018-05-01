@@ -23,10 +23,10 @@ This is the *Structures* panel as shown in the *Normal* mode:
 #### Other
 
 - **Toggle edit mode** *(Normal and Expert modes only)*: disables the parenting of all the children of the selected 'Structure' element to be able to move it without affecting the other elements.
-- *Select structures*: selects all 'Structures' found in the composition.
-- *Show/hide*: Shows or hides all (or selected) 'Structures' found in the composition.
+- **Select structures**: selects all 'Structures' found in the composition.
+- **Show/hide**: Shows or hides all (or selected) 'Structures' found in the composition.
 
 #### Advanced
 
-- Edit... *(Normal and Expert modes only)*: opens the edition panel for 'Structures'.
+- **Edit...** *(Normal and Expert modes only)*: opens the edition panel for 'Structures'.
 
