@@ -10,6 +10,7 @@ This list is not complete yet, it will be updated regularly with the ongoing dev
 - [ ] Auto-Updater for Duik (automatically donwnloads and installs Duik)
 - [ ] Anchor points manager (move and align anchor points)
 - [x] Layers created by Duik are now tagged with a marker. The marker can be renamed by the user, but cannot be removed: some data is stored internally to help Duik identify the layers and compute stuff.
+- [x] Contextual Help: [Shift+Click] on any tool to get instant help!
 
 # RIGGING
 
@@ -73,6 +74,10 @@ Constraint layers and properties to other layers and properties
 ### Animation blender
 
 - [ ] Loop and blend several animations using events (markers)
+
+# CAMERAS
+
+- [x] *Framing Guides*: create handy guides in the composition to help your framing and image composition (safe frames, thirds, fibonnacci, isometric perspective...)
 
 # TOOLS
 
