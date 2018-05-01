@@ -17,7 +17,7 @@
 - [x] No more "Zero" layer on IK with Shape layers
 - [x] The *Morpher* is removed, replaced by the new *Connector* tool
 - [ ] All rig tools can be scaled and flipped
-- [ ] The *Autorig* is more versatile than ever: rig all kind of characters.
+- [x] The *Autorig* is more versatile than ever: rig all kind of characters.
 - [x] Duik no longer supports rigging in 3D (the IK won't work in 3D). This is too complicated, and not what Duik is meant for, not to mention that *After Effects* is **not** a 3D Software and may have performance issue with 3D Rigging. We strongly advise users who want to work with 3D Rigging to use a 3D Software like *[Blender](https://www.blender.org/)*.
 
 # AUTOMATIONS
