@@ -8,6 +8,8 @@ Welcome to the DuAEF & Duik wiki!
 
 - *[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)* - A comprehensive rigging and animation toolset.
 - *Dugr* - A tool to manage and group layers in After Effects, which works hand in hand with Duik or as a stand alone tool.
+- *WUStoryboarder* - A simple script to import [Storyboarder](https://wonderunit.com/storyboarder/) files into After Effects and create a composition.
+- *Krita* - A simple script to import [Krita](https://krita.org) animations into After Effects.
 
 ## Development
 
