@@ -51,6 +51,7 @@ All the contributors of Duik, friends, and all the people who helped the creatio
 
 Not all chapters are available yet, this user guide is still being written.
 
+- Getting Help
 - Installation
 - First look
 - The rigging process in Duik Bassel
