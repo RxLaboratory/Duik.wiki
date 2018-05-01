@@ -17,6 +17,10 @@ The documentation has to be written in English first, which is the language used
 Don't be afraid to contribute and to make mistakes, you won't break anything nor lead to the end of the world.
 Any help is appreciated, even the smallest one.
 
+## Duik User Guide
+
+The [comprehensive user guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) for Duik is available here on Github. If you notice any mistake, or want to contribute more by adding missing pages, images, etc. just sign-up and you will be able to edit the pages very easily!
+
 ## Code Documentation
 
 As the [coding guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines) state so, we try to document the code at the same time it is written. But there may be some older code which is not documented, or mistakes. If you find any piece of code which is not documented, or mistakes in [the framework reference](https://rainbox-dev.github.io/DuAEF_Duik/), you can help us improve the documentation.
