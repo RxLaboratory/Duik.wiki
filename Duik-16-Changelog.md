@@ -5,6 +5,10 @@
 - *Contextual Help*: Shift+Click on any tool to get some help.
 - *Framing Guides* in the *Camera* panel: creates handy guides in the composition to help your framing and image composition (safe frames, thirds, fibonnacci, isometric perspective...)
 
+### Bugfixes
+
+- *Effector* set to infinite line is no longer reversed.
+
 # 0.0-Alpha-9
 
 ### New
