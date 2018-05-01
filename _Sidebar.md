@@ -10,6 +10,8 @@
   [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements)
   - Duik 16 [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
   - [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
+  - [Forums](https://forum.rainboxprod.coop/viewforum.php?f=11)
+  - [Donate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation)
 
 ## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to)
 
@@ -25,3 +27,5 @@
   - [Documentation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)
   - [Coding](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Coding)
     - [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines)
+- [Forums](https://forum.rainboxprod.coop)
+- [Donate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation)
