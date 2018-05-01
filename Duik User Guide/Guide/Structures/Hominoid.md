@@ -7,7 +7,7 @@ They are distinguished from other primates by a wider degree of freedom of motio
 There are two extant branches of the superfamily Hominoidea: the gibbons, or lesser apes; and the hominids, or great apes (orangutans, gorillas, chimpanzees, humans).
 
 
-This tool will create a *[Structure](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)* for a complete hominoid with a spine, two legs and two arms, using the settings of the individual limbs in the *[Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)* panel.
+This tool will create *[Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)* for a complete hominoid with a spine, two legs and two arms, using the settings of the individual limbs in the *[Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)* panel.
 
 
 [Alt+Click] on the button for a demo of what Duik can do!
