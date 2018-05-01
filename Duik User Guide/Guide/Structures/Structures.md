@@ -1,4 +1,22 @@
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > Structures
+
+# Introduction
+
 *Structures* are layers you can add in your composition which will drive the animations, like the rig of a real puppet. The process is very simple: create or import your design in After Effects, add *Structures* and move them to the right spots (the pivots of each limb). Then you can rig those *Structures*, instead of the design itself like in previous versions of Duik, and finally parent the design layers to the corresponding Structure layers.
 
-
 This way, the rig you create is independant from the design. This means it’s easier to adjust the design even after the rig has been made, or even to re-use the same rig with other designs. Also, this rigging process is easier to fix or change if ever you need to adjust it even when you’re already in the process of animation.
+
+# Screenshots
+
+This is the *Structures* panel as shown in the *Normal* mode:
+
+![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_normal.PNG)
+
+This is the *Structures* panel as shown in the *Rookie* mode:
+
+![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_rookie.PNG)
+
+And this is the *Structures* panel as shown in the *Expert* mode:
+
+![Structures panel (expert)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_expert.PNG)
+
