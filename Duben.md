@@ -17,8 +17,8 @@ Not implemented yet, but could be useful:
 
 ### How it works
 
-Duben creates compositions and layers, or does some heavy computations within After Effects, and measures the time spent for each step. This duration is compared to arbitrary reference values, and converted to a percentage. This allows an accurate and easy comparison against other installations.
-A higher value means a better performance.
+Duben creates compositions and layers, or does some heavy computations within After Effects, and **measures the time spent for each step**. This duration is compared to arbitrary reference values, and converted to a percentage. This allows **an accurate and easy comparison against other installations**.  
+**A higher value means a better performance**. If, when comparing two values from the same test, the measured value is twice the reference value, it means it's twice faster to compute.
 
 ****Note***: the values alone do not mean anything, they are completely arbitrary. All the meaning comes from comparison between different installations of After Effects, different OS's, versions, hardware.
 But running Duben on a single installation of After Effects still can be useful, as different methods of drawing shapes or computing effects will be compared, letting you know what would be the best choice for these specific cases.*
