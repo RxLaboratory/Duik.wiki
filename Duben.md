@@ -22,4 +22,5 @@ Not implemented yet, but could be useful:
 3. [Shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes).
 4. [Effects](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Effects).
 5. [Script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script).
-6. [User Interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-ui).
+6. [User Interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-UI).
+7. [Total](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Total).
