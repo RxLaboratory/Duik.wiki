@@ -8,7 +8,7 @@ It measures:
 - [x] The the performance when drawing [shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes)
 - [x] The performance when computing [effects](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Effects)
 - [x] The performance of the [script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script) evaluation and running  
-- [x] The performance of the user interface of After Effects
+- [x] The performance of the [user interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-ui) of After Effects
 
 Not implemented yet, but could be useful:
 
@@ -19,3 +19,6 @@ Not implemented yet, but could be useful:
 
 1. [How Duben works, how to use it](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-How-to).
 2. [Expressions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Expressions).
+3. [Shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes).
+4. [Script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script).
+5. [User Interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-ui).
