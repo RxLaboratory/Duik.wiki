@@ -6,7 +6,7 @@ It measures:
 
 - [x] The performance of the [expressions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Expressions) evaluation
 - [x] The the performance when drawing [shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes)
-- [x] The performance when computing effects  
+- [x] The performance when computing [effects](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Effects)
 - [x] The performance of the script evaluation and running  
 - [x] The performance of the user interface of After Effects
 
