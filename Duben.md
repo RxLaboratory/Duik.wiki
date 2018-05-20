@@ -20,5 +20,6 @@ Not implemented yet, but could be useful:
 1. [How Duben works, how to use it](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-How-to).
 2. [Expressions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Expressions).
 3. [Shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes).
-4. [Script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script).
-5. [User Interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-ui).
+4. [Effects](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Effects).
+5. [Script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script).
+6. [User Interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-ui).
