@@ -1,6 +1,6 @@
 [Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben) > Expressions
 
-Duben will create a composition with a layer which contains an expression written specifically to test the performance of its evaluation. It then renders the last frame of the composition and measures how long it takes.
+To test expressions, Duben will create a composition with a layer which contains an expression written specifically to test the performance of its evaluation. **It then renders the last frame of the composition and measures how long it takes**.
 
 This is the expression used:
 
