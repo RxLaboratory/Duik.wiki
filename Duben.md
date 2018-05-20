@@ -25,7 +25,7 @@ Duben creates compositions and layers, or does some heavy computations within Af
 ****Note***: the values alone do not mean anything, they are completely arbitrary. All the meaning comes from comparison between different installations of After Effects, different OS's, versions, hardware.
 But running Duben on a single installation of After Effects still can be useful, as different methods of drawing shapes or computing effects will be compared, letting you know what would be the best choice for these specific cases.*
 
-In addition to the detailed results, the data are combined to a total score, a renderer score, and a user experience score.
+In addition to the detailed results, the data are combined to a **total score**, a **renderer score**, and a **user experience score**.
 
 #### Usage
 
