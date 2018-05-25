@@ -4,7 +4,7 @@ Welcome to the DuAEF & Duik wiki!
 
 *DuAEF* is a toolset for After Effects which includes (most of) the tools [Duduf](http://duduf.com) & [Rainbox](https://rainboxprod.coop) develop for their productions.
 
-## End User Tools included in DuAEF
+## End User Tools included in *DuAEF*
 
 *Alphabetical order*
 
