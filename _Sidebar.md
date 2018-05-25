@@ -5,6 +5,7 @@
 - [Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben)
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
   - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
+  - [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ)
   - Duik Bassel:
   [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features)
   - Duik Bassel:
