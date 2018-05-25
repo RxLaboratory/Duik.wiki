@@ -15,7 +15,7 @@ Welcome to the Duik wiki!
 
 A [comprehensite user guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) is currently being written for Duik. You can read it [here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide), any [help to write it is greatly appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation).
 
-If you run into a specific issue, read the [FAQ](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ) to see if a solution already exists.
+If you run into a specific issue, read the [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ) to see if a solution already exists.
 
 ## Contribution
 
