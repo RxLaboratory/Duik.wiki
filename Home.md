@@ -14,7 +14,7 @@ Welcome to the DuAEF & Duik wiki!
 - ***Krita*** - A simple script to import [Krita](https://krita.org) animations into After Effects.
 - ***WUStoryboarder*** - A simple script to import [Storyboarder](https://wonderunit.com/storyboarder/) files into After Effects and create a composition.
 
-## Development
+## Develop your own scripts
 
 *DuAEF* includes some [libraries for developpers](https://github.com/Rainbox-dev/DuAEF_Duik/tree/master/src) with classes, methods and tools to ease the scripting process in After Effects, as long as adding features (like pngquant, ffmpeg, or json) not available in After Effects/ExtendScript. It is very easy to use and [documented](https://rainbox-dev.github.io/DuAEF_Duik/).
 
