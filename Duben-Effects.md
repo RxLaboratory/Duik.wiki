@@ -1,6 +1,6 @@
 [Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben) > Effects
 
-Several effects are tested, several times to take into account caching, which makes a great difference between versions of After Effects, especially for effects which are very long to compute.
+Several effects are tested, several times to take caching into account, which makes a great difference between versions of After Effects, especially for effects which are very long to compute.
 
 Six effects are tested (if available on the version of After Effects where the script is run):
 
