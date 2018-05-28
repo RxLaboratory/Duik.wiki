@@ -1,4 +1,4 @@
-## Duben - Duduf Benchmark: compare performances of After Effects.
+# Duben - Duduf Benchmark: compare performances of After Effects.
 
 > With recent projects we worked on at [Rainbox](https://rainboxprod.coop), we had a lot of performance issues with After Effects, as the projects we've built were very heavy, both for animation with complex character rigs, and for compositing with lots of effects, and a extensive use of expressions, big resolutions, and theater quality...
 > We've made a lot of research to be sure to improve the performance the best we could, with questions like "what version of After Effects is the best for animation, and for rendering?", "is it better to draw a solid with masks, or shape layers?"...
@@ -21,7 +21,7 @@ Not implemented yet, but could be useful:
 - [ ] 3D Performance  
 - [ ] The performance when rendering specific file formats, especially EXR and PNG
 
-### Results
+## Results
 
 Running a lot of times the script on different versions of After Effects, and different hardwares, will help us know what is the best version we can use and how the hardware influences the performance of After Effects. These results can help choose a new hardware or which version of After Effects will be the best for a specific project.
 
@@ -31,15 +31,27 @@ We will be compiling all the results you send us, and post the details in an *.o
 
 Here's an abstract of the results we've got so far:
 
-#### Versions of After Effects:
+### Versions of After Effects:
 
-**Best Total Score**:  
-**Best Renderer Score**:  
-**Best UX/UI Score**:  
+Main scores:
+
+* **Best Total Score**:  
+* **Best Renderer Score**:  
+* **Best UX/UI Score**:     
+
+Details:
+
+* Best Expressions score:   
+* Best Effects score:
+* Best Shapes score: 
+* Best Scripts score: 
+* Best UI Score: 
+
+### Hardware notes:
 
 
 
-### Documentation
+## Documentation
 
 1. [How Duben works, how to use it](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-How-to).
 2. [Expressions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Expressions).
