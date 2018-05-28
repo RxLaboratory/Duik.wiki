@@ -15,6 +15,8 @@
   - [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
   - [Forums](https://forum.rainboxprod.coop/viewforum.php?f=11)
   - [Donate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation)
+- [Krita Import](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita)
+- [WUStoryboarder Import](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/WUStoryboarder)
 
 ## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to)
 
