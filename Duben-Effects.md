@@ -16,4 +16,4 @@ And three effects known for their heaviness, but which are used a lot:
 - Median
 - Lens blur
 
-For these three last effects, caching and new methods in latest versions of After Effects have greatly improved their performance, and they have a big impact on the results. But if you don't use them much, performance between different versions of After Effects do not change much.
+For these two last effects, caching in latest versions of After Effects have greatly improved their performance, and it has a big impact on the results. But if you don't use them much, performance between different versions of After Effects do not change much.
