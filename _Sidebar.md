@@ -3,6 +3,7 @@
 ## End User Tools
 
 - [Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben)
+- [Dugr](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Dugr)
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
   - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
   - [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ)
