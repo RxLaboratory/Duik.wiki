@@ -6,6 +6,10 @@
 - *Framing Guides* in the *Camera* panel: creates handy guides in the composition to help your framing and image composition (safe frames, thirds, fibonnacci, isometric perspective...)
 - Re-implemented the translation framework, and added French translation. It now possible to add new translations to Duik. More details about this will be available on the [wiki](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) soon.
 
+### Improvements
+
+- *Wiggle*: you can now control the complexity of the wiggle (octaves and mutliplier) and manually set a *Random Seed* to keep the same wiggle accross layers.
+
 ### Bugfixes
 
 - *Effector* set to infinite line is no longer reversed.
