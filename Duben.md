@@ -29,14 +29,16 @@ We will be compiling all the results you send us, and post the details in an *.o
 
 > ***Important Notice***: Although having a look at the results of the community may help you in your decision for buying new hardware or choosing which version of After Effects to use, these results may vary on your own system, they are not to be taken as an absolute reality. Also, this script do not test each and every little thing After Effects can do, your experience with the software has to be taken into account too! The most important thing you have to know is that *the latest version of a software is not necessarily the best for you*, and the "best" hardware sometimes makes only very little difference, if not no difference at all. Choose carefully, and the choice is personnal.
 
+> You may also take into account the features you need or not (and how they impact performance). Amongst a few important things, *Mercury Transmit* has been added in CC2014. Controlling shapes with expressions seems interesting in CC2018, but be aware that it has a very, very bad performance. *Master Properties* were added in CC2018 too.
+
 Here's an abstract of the results we've got so far:
 
 ### Versions of After Effects:
 
 From all our tests so far, there are two choices that seems better than the others:
 * If you do a lot of animation and motion design without a lot of effects, if you're looking for a very responsive software, the best choice is After Effects CC (12.2) which has by far the most responsive UI along with CC2014. It also draws shapes and masks faster than any other versions.
-* If you're more into compositing or VFX and using a lot of effects, CC2018 (15.1) seems to be the best choice, as it is the fastest when rendering effects and is not too bad with other features, except for its laggy User Interface. Try to avoid having too many layers in a composition if you're working with it, or hide the layer controls (in the *View* menu).
-* Note that a good compromise if you don't what is best for you is using CC2015.3 (13.8) which is just a little bit slower than CC2018 with rendering effects, but seems to have a way better User Interface responsiveness. It has indeed the best overall score.
+* If you're more into compositing or VFX and using a lot of effects, CC2018 (15.1) seems to be the best choice, as it is the fastest when rendering effects and is not too bad with other features, except for its (very) laggy User Interface. Try to avoid having too many layers in a composition if you're working with it, or hide the layer controls (in the *View* menu).
+* Note that a good compromise if you don't know what is best for you is using CC2015.3 (13.8) which is just a little bit slower than CC2018 with rendering effects, but seems to have a way better User Interface responsiveness. It has indeed the best overall score.
 
 Best Main scores:
 
