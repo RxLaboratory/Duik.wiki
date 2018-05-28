@@ -6,7 +6,7 @@
 > In order to answer those questions, we've run some tests, and built some tools. Duben is one of them.
 
 Duben is a simple tool to benchmark the performance of an installation of After Effects against other versions and hardware.
-Duben has been tested with all versions of After Effects since CS6. It may not be compatible with earlier versions.
+Duben has been tested with all versions of After Effects since CS6. Under CS6, it might work too, but the UI results won't be accurate due to script limitations on those older versions.
 
 It measures:
 
