@@ -16,5 +16,5 @@ Usage is very simple, you just have to click the benchmark button to run the sel
 
 The results will be more accurate if layer controls are shown (the option is in the "View" menu of After Effects) and if the *Caps Lock* option is disabled on your keyboard, although you can try to change this to compare the results and see how these affect the performance of After Effects.
 
-It usually takes just a few minutes to run all the tests, up to 10 minutes, during which After Effects may seem crashed. Just let it continue, unless it lasts more than 10 minutes which may mean something went wrong. In this case, just force it to quit.  
+It usually takes just a few minutes to run all the tests, up to 10 minutes, during which After Effects may seem frozen. Just let it continue, unless it lasts more than 10 minutes which may mean something went wrong. In this case, just force it to quit.  
 Don't worry, this script cannot break anything.
