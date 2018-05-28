@@ -9,6 +9,7 @@
 ### Bugfixes
 
 - *Effector* set to infinite line is no longer reversed.
+- Changing colors of controllers with Duik no longer freezes Duik.
 
 # 0.0-Alpha-9
 
