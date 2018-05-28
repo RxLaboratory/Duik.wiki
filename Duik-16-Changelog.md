@@ -10,6 +10,7 @@
 
 - *Effector* set to infinite line is no longer reversed.
 - Changing colors of controllers with Duik no longer freezes Duik.
+- Locking *In* and *Out* ease in the animation panel now automatically adjust values according to the latest modification (on *In* or *Out* ease).
 
 # 0.0-Alpha-9
 
