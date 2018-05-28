@@ -33,19 +33,30 @@ Here's an abstract of the results we've got so far:
 
 ### Versions of After Effects:
 
-Main scores:
+From all our tests so far, there are two choices that seems better than the others:
+* If you do a lot of animation and motion design without a lot of effects, if you're looking for a very responsive software, the best choice is After Effects CC (12.2) which has by far the most responsive UI along with CC2014. It also draws shapes and masks faster than any other versions.
+* If you're more into compositing or VFX and using a lot of effects, CC2018 (15.1) seems to be the best choice, as it is the fastest when rendering effects and is not too bad with other features, except for its laggy User Interface. Try to avoid having too many layers in a composition if you're working with it, or hide the layer controls (in the *View* menu).
+* Note that a good compromise if you don't what is best for you is using CC2015.3 (13.8) which is just a little bit slower than CC2018 with rendering effects, but seems to have a way better User Interface responsiveness. It has indeed the best overall score.
 
-* **Best Total Score**:  
-* **Best Renderer Score**:  
-* **Best UX/UI Score**:     
+Best Main scores:
+
+* **Best Total Score**: CC / **CC2015.3**
+* **Best Renderer Score**: CC 2017 / **CC2018**
+* **Best UX/UI Score**: **CC** / CC2014
+
+Worst Main scores:
+
+* **Worst Total Score**: CS6 / CC2017
+* **Worst Renderer Score**: CS4 / CS6 / CC2014
+* **Worst UX/UI Score**: CC2017 / CC2018
 
 Details:
 
-* Best Expressions score:   
-* Best Effects score:
-* Best Shapes score: 
-* Best Scripts score: 
-* Best UI Score: 
+* Best Expressions score: **CS4** / CC2017
+* Best Effects score: CC2017 / **CC2018**
+* Best Shapes score: **CC** / CC2017
+* Best Scripts score: **CC2018**
+* Best UI Score: **CC** / CC2014
 
 ### Hardware notes:
 
