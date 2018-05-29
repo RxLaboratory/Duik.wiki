@@ -29,24 +29,6 @@ Before using Duik to create character rigs, you should master:
 This user guide aims to help beginners learn animation and rigging in general, using the example of After Effects.
 Nevertheless, as Duik has a whole lot of tools, not only for rigging but for animation too, it can be useful for a beginner to install it and have the opportunity to use the numerous animation tools which could make one’s first steps in animation easier.
 
-### User license
-
-Duik is free software released under the GNU-General Public License v3. This license guarantees you four freedoms:
-- The freedom to run the program as you wish, for any purpose,
-- The freedom to study how the program works, and change it so it does your
-computing as you wish,
-- The freedom to redistribute copies so you can help your fellow animator
-- The freedom to distribute copies of your modified versions to others.
-
-The complete source code of Duik is freely [available on Github](https://github.com/Rainbox-dev/DuAEF_Duik)
-
-As Duik is a simple script not compiled nor obfuscated, you can open the files of Duik to edit them with any text editor.
-You’ll find the documentation and other useful tools there too.
-
-The only condition is to always credit the authors and share the software under another free software license, compatible with GNU-GPL v3.
-More info is available at the [Free Software Foundation](http://www.fsf.org).
-All the contributors of Duik, friends, and all the people who helped the creation of Duik are listed at the end of this document. You may thank all of them for their commitment to greatly improving animation for everyone for free.
-
 ## Table of Contents
 
 Not all chapters are available yet, this user guide is still being written.
