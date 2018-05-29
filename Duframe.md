@@ -45,6 +45,12 @@ There are a lot of different grids, and if you need another type, just [ask for 
 * **Real Fibonacci** draws the true Fibonacci spiral, with its accurate proportions.
 * **Isometric** draws an isometric guide very helpful when designing... isometric perspectives.
 
+![Isometric Grid](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/duframe/example2.PNG)  
+Isometric Grid
+
+![Golden rectangle and Golden Fibonacci](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/duframe/example3.PNG)  
+Golden rectangle and Golden Fibonacci guides
+
 # Credits
 
 Many thanks to all who contributed to the making of DuFrame!
