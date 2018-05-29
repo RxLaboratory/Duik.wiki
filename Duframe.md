@@ -53,7 +53,7 @@ Golden rectangle and Golden Fibonacci guides
 
 # Credits
 
-Many thanks to all who contributed to the making of DuFrame!
+Many thanks to all those who contributed to the making of DuFrame!
 
 - **Lead Developper**: Nicolas Dufresne @[Rainbox](https://rainboxprod.coop)
 - **Many thanks to**: Ana Arce, Mickaël Carton, [Motion Café](https://www.motion-cafe.com/)
