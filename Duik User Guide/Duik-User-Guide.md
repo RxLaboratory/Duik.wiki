@@ -66,4 +66,5 @@ Not all chapters are available yet, this user guide is still being written.
     - Autorig
     - IK
     - ..
+- [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
 ...
