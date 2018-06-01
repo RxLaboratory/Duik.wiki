@@ -16,6 +16,7 @@
 - *Effector* set to infinite line is no longer reversed.
 - Changing colors of controllers with Duik no longer freezes Duik.
 - Locking *In* and *Out* ease in the animation panel now automatically adjust values according to the latest modification (on *In* or *Out* ease).
+- Fixed the bad issue where sometimes After Effects dialog windows would freeze Duik (and all the other scripts), and then displays the _"Can not run a script while a modal dialog is waiting for response"_ error when trying to launch any script again.
 
 # 0.0-Alpha-9
 
