@@ -4,6 +4,7 @@
 
 - *Contextual Help*: Shift+Click on any tool to get some help.
 - *Framing Guides* in the *Camera* panel: creates handy guides in the composition to help your framing and image composition (safe frames, thirds, fibonnacci, isometric perspective...)
+- *Parent accross comps* is a simple way to parent a layer to another one in a parent composition, or in a precomposition, using locators and expressions.
 - *2D Camera*: new controls for predefined behaviours. Easily simulate a shoulder mount, a camera hold by hand, or on a tripod, with shake controls.
 - Re-implemented the translation framework, and added French translation. It is now possible to add new translations to Duik. More details about this will be available on the [wiki](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) soon.
 
