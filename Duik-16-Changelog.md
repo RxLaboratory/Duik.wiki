@@ -2,13 +2,13 @@
 
 ### New
 
-- *Contextual Help*: Shift+Click on any tool to get some help.
-- *Animation blender* is a new tool to animate using markers to trigger animations. Setup a composition with some animations and the *Animation Blender*, and then you just have to add some markers on the controller to trigger the animations, with an optionnal nice blending between each animation and the ability to loop them.
-- *Framing Guides* in the *Camera* panel: creates handy guides in the composition to help your framing and image composition (safe frames, thirds, fibonnacci, isometric perspective...)
-- *Parent accross comps* is a simple way to parent a layer to another one in a parent composition, or in a precomposition, using locators and expressions.
-- *2D Camera*: new controls for predefined behaviours. Easily simulate a shoulder mount, a camera hold by hand, or on a tripod, with shake controls.
+- ***Contextual Help***: Shift+Click on any tool to get some help.
+- ***Animation blender*** is a new tool to animate using markers to trigger animations. Setup a composition with some animations and the *Animation Blender*, and then you just have to add some markers on the controller to trigger the animations, with an optionnal nice blending between each animation and the ability to loop them.
+- ***Framing Guides*** in the *Camera* panel: creates handy guides in the composition to help your framing and image composition (safe frames, thirds, fibonnacci, isometric perspective...)
+- ***Parent accross comps*** is a simple way to parent a layer to another one in a parent composition, or in a precomposition, using locators and expressions.
+- ***2D Camera***: new controls for predefined behaviours. Easily simulate a shoulder mount, a camera hold by hand, or on a tripod, with shake controls.
 - Re-implemented the translation framework, and added French translation. It is now possible to add new translations to Duik. More details about this will be available on the [wiki](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) soon.
-- Re-implemented *Export to Audition* from Duik 15.
+- Re-implemented ***Export to Audition*** from Duik 15.
 
 ### Improvements
 
@@ -26,13 +26,13 @@
 
 ### New
 
-- *Walk Cycle*: the first procedural animation is available.
-- The keyframe types button in the *Animation* panel can now be used to create keyframes on all animated properties.
-- *Extract controllers* automatically from a precomp to your main composition, and animate outside of the precomposed character. Scale, flip, flop the character as you need. With After Effects > 15.1, extracted controllers can use Master Properties to be able to animate several instances of the same rig, in the same project.
-- The *Auto-rig* is now smart enough to detect what you need if you're applying it to something else than predefined *Structures*. The *IK* and *FK* buttons have been removed from the *Rookie* UI mode, and moved into the *Auto-rig* options in the *Standard* and *Expert* modes.
-- A new automation, the *Looper* allows to add both a loopIn and a loopOut on several properties at once, and control them with an animatable effect. The loops can be of the standard three types: "Cycle", "Offset, "Ping Pong", and "Continue".
-- The *Effector* now has two modes: *Circle* or *Infinite line*.
-- You can now import your traditionnal animations from [Krita](http://krita.org), just export them as CSV!
+- ***Walk Cycle***: the first procedural animation is available.
+- The keyframe types button in the ***Animation*** panel can now be used to create keyframes on all animated properties.
+- ***Extract controllers*** automatically from a precomp to your main composition, and animate outside of the precomposed character. Scale, flip, flop the character as you need. With After Effects > 15.1, extracted controllers can use Master Properties to be able to animate several instances of the same rig, in the same project.
+- The ***Auto-rig*** is now smart enough to detect what you need if you're applying it to something else than predefined *Structures*. The *IK* and *FK* buttons have been removed from the *Rookie* UI mode, and moved into the *Auto-rig* options in the *Standard* and *Expert* modes.
+- A new automation, the ***Looper*** allows to add both a loopIn and a loopOut on several properties at once, and control them with an animatable effect. The loops can be of the standard three types: "Cycle", "Offset, "Ping Pong", and "Continue".
+- The ***Effector*** now has two modes: *Circle* or *Infinite line*.
+- You can now import your traditionnal animations from ***[Krita](http://krita.org)***, just export them as CSV!
 
 ### Improvements
 
