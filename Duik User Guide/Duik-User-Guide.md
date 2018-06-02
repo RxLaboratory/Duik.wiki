@@ -46,12 +46,12 @@ Not all chapters are available yet, this user guide is still being written.
 	- ...
   - [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints)
     - [Autorig & IK](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/autorig)
-    - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/AnimationBlenderSetup)
+    - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender-Setup)
     - [Bones](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bones)
     - ...
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
   - The Animation Panel
-  - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/AnimationTools)
-    - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/AnimationBlender)
+  - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools)
+    - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
 ...
