@@ -44,9 +44,14 @@ Not all chapters are available yet, this user guide is still being written.
 	- Spine / Neck / Head
 	- Custom
 	- ...
-  - Constraints
-    - Autorig
-    - IK
-    - ..
+  - [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints)
+    - [Autorig & IK](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/autorig)
+    - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/AnimationBlenderSetup)
+    - [Bones](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bones)
+    - ...
+- [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
+  - The Animation Panel
+  - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/AnimationTools)
+    - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/AnimationBlender)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
 ...
