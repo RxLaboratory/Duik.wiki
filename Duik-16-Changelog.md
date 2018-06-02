@@ -10,6 +10,7 @@
 ### Improvements
 
 - *Wiggle*: you can now control the complexity of the wiggle (octaves and mutliplier) and manually set a *Random Seed* to keep the same wiggle accross layers.
+- UX/UI tweaks and improvements, stability improved.
 
 ### Bugfixes
 
