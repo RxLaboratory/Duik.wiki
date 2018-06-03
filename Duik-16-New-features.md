@@ -77,7 +77,7 @@ Constraint layers and properties to other layers and properties
 
 ### Animation blender
 
-- [x] Loop and blend several animations using events (markers)
+- [x] Loop and blend several animations using triggers (markers)
 
 # CAMERAS
 
