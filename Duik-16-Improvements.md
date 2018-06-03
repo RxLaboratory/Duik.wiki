@@ -1,3 +1,5 @@
+### This is the list of all features already in Duik 15 which have been improved in Duik 16
+
 *The box is checked when the feature has already been implemented. This list is not complete yet, it will be updated regularly with the ongoing development of Duik 16.*
 
 # GENERAL
