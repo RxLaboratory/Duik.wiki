@@ -1,3 +1,6 @@
+### This is the list of all the features completely new in Duik 16
+You can [read here the list](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements) of improvements of the already existing features.
+
 *The box is checked when the feature has already been implemented.
 This list is not complete yet, it will be updated regularly with the ongoing development of Duik 16.*
 
