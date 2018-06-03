@@ -36,6 +36,7 @@
 - [x] Link dimensions together to have the same values (very useful with scale properties)
 - [x] Better organization of the effect (grouped by axis)
 - [x] Add wiggle on several properties at once
+- [x] You can now control the complexity of the wiggle (octaves and mutliplier) and manually set a Random Seed to keep the same wiggle accross layers.
 
 ### Swing
 
@@ -86,6 +87,7 @@
 
 - [x] Simplified (removed zeroes)
 - [x] Ability to add a layer (just duplicate any existing layer)
+- [x] New controls for predefined behaviours. Easily simulate a shoulder mount, a camera hold by hand, or on a tripod, with shake controls.
 
 # TOOLS
 
@@ -93,4 +95,4 @@
 
 # I/O
 
-- [ ] Export to Audition: handles audio levels (and maybe other audio effects)
+- [x] Export to Audition: handles audio levels
