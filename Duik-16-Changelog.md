@@ -1,3 +1,7 @@
+### This is the list of what has changed since the first Alpha version of Duik 16
+
+If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
+
 # 0.0-Alpha-10
 
 ### New
