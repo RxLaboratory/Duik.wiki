@@ -8,7 +8,7 @@
 - ***Parent accross comps*** is a simple way to parent a layer to another one in a parent composition, or in a precomposition, using locators and expressions.
 - ***2D Camera***: new controls for predefined behaviours. Easily simulate a shoulder mount, a camera hold by hand, or on a tripod, with shake controls.
 - Re-implemented the translation framework, and added French translation. It is now possible to add new translations to Duik. More details about this will be available on the [wiki](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik) soon.
-- Re-implemented ***Export to Audition*** from Duik 15.
+- Re-implemented ***Export to Audition*** from Duik 15. Export to Audition now transfers audio levels keyframes too!
 
 ### Improvements
 
