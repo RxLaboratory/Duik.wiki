@@ -8,6 +8,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 - *Wonder Unit Storyboarder* now handles PSD boards.
 - *Looper* now has a parameter to set the number of keyframes to loop.
+- Legs rigged with the *Autorig* and a foot roll can now be switched to FK. This is a huge improvement for walk cycle animations: as soon as the foot leaves the ground, you can swith to FK and animate very simply the rotations of the leg.
 
 ### Bugfixes
 
