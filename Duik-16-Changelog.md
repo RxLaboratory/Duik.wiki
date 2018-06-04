@@ -8,6 +8,11 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 - *Wonder Unit Storyboarder* now handles PSD boards.
 
+### Bugfixes
+
+- Fixed the keyboard shortcuts for the *Bones* button in the options panel.
+- *Bones*: tangents width for the bones created on shapes (CC2018) is now adjusted with the size parameter of the bone.
+
 # 16.0.0-Alpha-10
 
 ### New
