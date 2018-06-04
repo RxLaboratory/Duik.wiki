@@ -7,6 +7,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### Improvements
 
 - *Wonder Unit Storyboarder* now handles PSD boards.
+- *Looper* now has a parameter to set the number of keyframes to loop.
 
 ### Bugfixes
 
