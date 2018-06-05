@@ -10,12 +10,14 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *Looper* now has a parameter to set the number of keyframes to loop.
 - Several *FK Over IK* improvements (A checkbox to disable Automatic Follow Through, animate the *goal* in the individual controls...)
 - Legs rigged with the *Autorig* and a foot roll can now be switched to FK. This is a huge improvement for walk cycle animations: as soon as the foot leaves the ground, you can swith to FK and animate very simply the rotations of the leg.
+- *Position Constraint*: default weight to 0% to prevent layers from "jumping" away when setting the constraint
 
 ### Bugfixes
 
 - Fixed the keyboard shortcuts for the *Bones* button in the options panel.
 - *Bones*: tangents width for the bones created on shapes (CC2018) is now adjusted with the size parameter of the bone.
 - *Bones* have better names when the name is too long.
+- Fixed locator names in the *Parent Accross Comps* tool
 
 # 16.0.0-Alpha-10
 
