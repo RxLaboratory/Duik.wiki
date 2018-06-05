@@ -4,6 +4,10 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 # 16.0.0-Beta-1 (Bassel Annecy PreRelease)
 
+### New
+
+- ***Duplicate Structures*** easily with a single button.
+
 ### Improvements
 
 - *Wonder Unit Storyboarder* now handles PSD boards.
