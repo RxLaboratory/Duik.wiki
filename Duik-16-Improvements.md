@@ -100,3 +100,4 @@ You can [read here the list](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik
 # I/O
 
 - [x] Export to Audition: handles audio levels
+- [x] Import animation: more useful options to control how imported animations are handled.
