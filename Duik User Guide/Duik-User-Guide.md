@@ -56,6 +56,7 @@ Not all chapters are available yet, this user guide is still being written.
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
 - [Input/Output](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
   - Import
+    - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/import-animation)
     - ...
   - Export
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/export-animation)
