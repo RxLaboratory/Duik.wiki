@@ -20,6 +20,6 @@ This is the *Import* panel shown in *Normal* mode:
 This is the *Export* panel shown in *Normal* mode:  
 ![Export Panel](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/export_normal.PNG)
 
-- **Animation** Exports animations to a JSON file, which is an open format very easy to work with. You can then re-import this animation in After Effects using Duik, or develop your own tools quite easily to parse them in any other software. XML format may be added in a future version.
+- **[Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Export-Animation)** Exports animations to a JSON file, which is an open format very easy to work with. You can then re-import this animation in After Effects using Duik, or develop your own tools quite easily to parse them in any other software. XML format may be added in a future version.
 - **Rig** (still in development) Exports rig descriptions to a JSON file, which is an open format very easy to work with. You can then re-import these rigs in After Effects using Duik, or develop your own tools quite easily to parse them in any other software. XML format may be added in a future version.
 - **[Audition](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Audition)** Exports compositions with layers with audio to an Adobe Audition multi-track session.
