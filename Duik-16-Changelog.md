@@ -7,6 +7,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### New
 
 - ***Duplicate Structures*** easily with a single button.
+- ***Export and Import Animations*** re-implemented from Duik 15.
 
 ### Improvements
 
