@@ -6,6 +6,7 @@
 - [Duframe](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe)
 - [Dugr](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Dugr)
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
+  - [Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bassel)
   - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
   - [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ)
   - Duik Bassel:
