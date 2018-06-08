@@ -2,7 +2,7 @@ Welcome to the Duik wiki!
 
 ## Bassel
 
-[Learn why this version of Duik is called Bassel](https://rainboxprod.coop/en/duik-16-will-be-called-bassel/).
+[Learn why this version of Duik is called Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bassel).
 
 ## What's new?
 
