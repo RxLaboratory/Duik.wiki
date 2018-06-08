@@ -15,10 +15,14 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *Looper* now has a parameter to set the number of keyframes to loop.
 - Several *FK Over IK* improvements (A checkbox to disable Automatic Follow Through, animate the *goal* in the individual controls...)
 - Legs rigged with the *Autorig* and a foot roll can now be switched to FK. This is a huge improvement for walk cycle animations: as soon as the foot leaves the ground, you can swith to FK and animate very simply the rotations of the leg.
-- *Position Constraint*: default weight to 0% to prevent layers from "jumping" away when setting the constraint
+- *Position Constraint*: default weight to 0% to prevent layers from "jumping" away when setting the constraint.
+- *Import Animation*: option to offset the values from the current ones.
 - *Import Animation*: option to import all property values, or only the properties with keyframes.
 - *Import Animation*: filters on property types: import only the position, or rotation, or shapes, or everything...
 - *Import Animation*: option to replace existing animation or just add the new keyframes
+- *Copy/Paste Animation*: option to offset the values from the current ones.
+- *Copy/Paste Animation*: option to replace existing animation or just add the new keyframes
+- *Copy/Paste Animation*: option to reverse keyframes
 
 ### Bugfixes
 
