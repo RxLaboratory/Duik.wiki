@@ -31,6 +31,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *Bones* have better names when the name is too long.
 - Fixed locator names in the *Parent Accross Comps* tool
 - Fixed the character encoding issue in the contextual help on Macintosh
+- Several *Walk Cycle* fixes
 
 # 16.0.0-Alpha-10
 
