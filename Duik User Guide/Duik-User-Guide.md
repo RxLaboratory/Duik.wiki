@@ -78,6 +78,9 @@ Not all chapters are available yet, this user guide is still being written.
     - ...
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
   - [Keyframe Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Keyframe-Tools)
+    - [Select keyframes]https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Select-Keyframes)
+    - [Kleaner](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Kleaner)
+    - [Copy / Paste animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Copy-Paste-Animation)
   - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools)
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
