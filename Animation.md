@@ -1,4 +1,4 @@
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) > Structures
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > Animation
 
 Duik Bassel provides a lot of tools very useful for character (and other) animation.
 
