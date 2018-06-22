@@ -2,6 +2,8 @@
 
 There are a few settings you can change in Duik Bassel to better set it up for your taste.
 
+![](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/settings.PNG)
+
 - You can set a specific file to store the settings, which will be shared by all instances of Duik (all After Effects versions), and which you can store in a synchronized folder between several computers, to have the same settings everywhere. You can also simply copy this file to any other computer to transfer the settings.
 
 - You can change the language of Duik to one of the available ones, or you can [contribute with your own translation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Translation).
