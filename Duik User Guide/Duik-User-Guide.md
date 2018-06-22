@@ -77,7 +77,7 @@ Not all chapters are available yet, this user guide is still being written.
     - [Bones](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bones)
     - ...
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
-  - The Animation Panel
+  - [Keyframe Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Keyframe-Tools)
   - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools)
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
