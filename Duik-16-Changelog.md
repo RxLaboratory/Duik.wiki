@@ -10,6 +10,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Duik can now be launched without the "File and network access" preference (but with limited features and without icons).
 - All dialogs at first start have been removed to be included in the main panel of Duik itself.
 - Duik now checks for updates at startup (like previous versions)
+- The help panel now includes "*news*" and "*about*" tabs to know more about Duik and Rainbox
 
 ### Bugfixes
 
