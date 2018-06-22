@@ -30,7 +30,7 @@ To use the blender, you just have to add markers on the controller layer. Each m
  
 > Their name have to be exactly the same, and it is case sensitive.
 
-[A simple tool](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender) in the Animation panel (Tools tab) of Duik can be used to easily set these markers, but you can also do it directly inside After Effects (the the shorcuts below).
+[A simple tool](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender) in the Animation panel (Tools tab) of Duik can be used to easily set these markers, but you can also do it directly inside After Effects (see the shorcuts below).
 
 There are a few options in the effects of the controller, to loop the animation, and to control how they may blend during transitions. You can control if they have to blend, the duration of the transition (in seconds), and how it is interpolated.
 
