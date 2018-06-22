@@ -12,6 +12,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Duik now checks for updates at startup (like previous versions)
 - The help panel now includes "*news*" and "*about*" tabs to know more about Duik and Rainbox
 - The *Calculator* has been removed.
+- Lots of UI tweaks and improvements
 
 ### Bugfixes
 
