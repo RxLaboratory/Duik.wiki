@@ -2,6 +2,19 @@
 
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
+
+# 16.0.0-RC1
+
+### Improvements
+
+- Duik can now be launched without the "File and network access" preference (but with limited features and without icons).
+- All dialogs at first start have been removed to be included in the main panel of Duik itself.
+- Duik now checks for updates at startup (like previous versions)
+
+### Bugfixes
+
+- *Animation Panel*: the ease slider now automatically change linear keyframes to bezier with velocity set to 0.
+
 # 16.0.0-Beta-1 (Bassel Annecy PreRelease)
 
 ### New
