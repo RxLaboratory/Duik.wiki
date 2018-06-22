@@ -5,7 +5,7 @@
 Duik Bassel includes some powerful tools you may need from time to time during the animation process.
 
 - **[IK/FK Switch](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/IK-FK-Switch)** is an easy way to switch between IK and FK during the animation, if the layers have been rigged by Duik Bassel.
-- **[Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)** is a nice shortcut to list and animation with markers on compositions previously rigged by the Animation Blender.
+- **[Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)** is a nice shortcut to list and animate with markers on compositions previously rigged by the *[Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender-Setup)*.
 - **[Motion Trail](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Motion-Trail)** displays the trajectory of any layer using a shape layer, and can make trails behind them.
 - **[X-Sheet](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/X-Sheet)** is a simple way to adjust the animation exposure of the properties, the layers or the whole composition.
 - **[Time Remap](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Time-Remap)** is a quick way to activate time remapping on the layers while adding some useful expressions, like looping.
