@@ -1,6 +1,6 @@
 [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) > Camera Rig
 
-If you need to use 3D cameras, you can add a very simple rig to them using Duik's "Camera Rig".
+If you need to use 3D cameras, you can rig them in a simple way using Duik's "Camera Rig".
 
 This is a simple way to manipulate a two-node camera with the advantages of both a two-node and a one-node camera.
 
