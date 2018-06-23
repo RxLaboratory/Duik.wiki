@@ -18,11 +18,6 @@
 - [Krita Import](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita)
 - [WUStoryboarder Import](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/WUStoryboarder)
 
-## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to)
-
-- [How to use](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to) DuAEF to develop your own scripts.
-- [The framework reference](https://rainbox-dev.github.io/DuAEF_Duik/).
-
 ## [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
 
 - [Contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
@@ -34,3 +29,8 @@
     - [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines)
 - [Forums](https://forum.rainboxprod.coop)
 - [Donate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation)
+
+## [Script Development](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to)
+
+- [How to use](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/How-to) DuAEF to develop your own scripts.
+- [The framework reference](https://rainbox-dev.github.io/DuAEF_Duik/).
