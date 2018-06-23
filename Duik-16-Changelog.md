@@ -18,6 +18,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### Bugfixes
 
 - *Animation Panel*: the ease slider now automatically change linear keyframes to bezier with velocity set to 0.
+- Clicking the *Autorig & IK* button no longer crashes Duik when there are no active composition.
 
 # 16.0.0-Beta-1 (Bassel Annecy PreRelease)
 
