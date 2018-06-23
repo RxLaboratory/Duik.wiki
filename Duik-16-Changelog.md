@@ -7,6 +7,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 ### Improvements
 
+- *Extract Controllers* now able to extract all controllers, including the ones which are parented to any other layer, thanks to the new *Parent Accross Comps* tool.
 - Duik can now be launched without the "File and network access" preference (but with limited features and without icons).
 - All dialogs at first start have been removed to be included in the main panel of Duik itself.
 - Duik now checks for updates at startup (like previous versions)
