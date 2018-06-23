@@ -9,11 +9,9 @@
   - [Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bassel)
   - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
   - [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ)
-  - Duik Bassel:
-  [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features)
-  - Duik Bassel:
-  [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements)
-  - Duik 16 [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
+  - [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features)
+  - [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements)
+  - [Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
   - [Contribution](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide)
   - [Forums](https://forum.rainboxprod.coop/viewforum.php?f=11)
   - [Donate](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation)
