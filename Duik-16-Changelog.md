@@ -3,7 +3,7 @@
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
 
-# 16.0.0-RC1
+# 16.0.0-RC1 (Bassel Release Candidate)
 
 ### Improvements
 
