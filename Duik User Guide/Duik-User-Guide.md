@@ -89,6 +89,7 @@ Not all chapters are available yet, this user guide is still being written.
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)
     - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
+  - [Camera Rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-Rig)
 - [Input/Output](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
   - Import
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/import-animation)
