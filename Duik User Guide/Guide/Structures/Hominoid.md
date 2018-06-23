@@ -1,4 +1,4 @@
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures) > Hominoid
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures) > Hominoid
 
 ### ![Icon](https://github.com/Rainbox-dev/DuAEF_Duik/raw/master/docs/media/wiki/icons/w32_human_r.png) Hominoid
 
