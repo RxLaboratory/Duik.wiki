@@ -78,6 +78,8 @@ Not all chapters are available yet, this user guide is still being written.
     - [Parent Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Link)
     - [Parent Accross Comps](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Accross-Compositions)
     - ...
+  - [Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)
+    - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
   - [Keyframe Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Keyframe-Tools)
     - [Select keyframes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Select-Keyframes)
@@ -85,6 +87,7 @@ Not all chapters are available yet, this user guide is still being written.
     - [Copy / Paste animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Copy-Paste-Animation)
   - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools)
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)
+    - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
 - [Input/Output](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
   - Import
