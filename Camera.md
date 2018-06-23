@@ -10,7 +10,7 @@ This is the *Camera* panel shown in *Normal* mode:
 
 # Tools
 
-- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_camerarig_r.png)**Camera rig**: Rigs a 3D camera with useful controllers.
+- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_camerarig_r.png)**[Camera rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-Rig)**: Rigs a 3D camera with useful controllers.
 - ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_zlink_r.png)**Scale Z-Link**: a tool to move layers on the Z axis without changing their apparent size.
 - ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_2dcamera_r.png)**2D Camera**: Creates a 2D camera to control 2D layers with a parallax effect.
 - ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_frame_r.png)**Framing Guides**: Grids and guides to help the composition of the image. See [DuFrame](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe).
