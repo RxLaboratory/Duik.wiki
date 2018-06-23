@@ -75,6 +75,8 @@ Not all chapters are available yet, this user guide is still being written.
     - [Autorig & IK](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/autorig)
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender-Setup)
     - [Bones](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bones)
+    - [Parent Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Link)
+    - [Parent Accross Comps](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Accross-Compositions)
     - ...
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
   - [Keyframe Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Keyframe-Tools)
