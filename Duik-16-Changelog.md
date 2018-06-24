@@ -24,6 +24,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Duik should now work properly in Mac OS with network sessions (?). Please confirm if it's your case ;)
 - Fixed startup in Mac OS.
 - Fixed file extensions with exports in Mac OS
+- Exporting to Audition with transcoding now works in Mac OS
 
 # 16.0.0-Beta-1 (Bassel Annecy PreRelease)
 
