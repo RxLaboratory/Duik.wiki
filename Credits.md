@@ -11,7 +11,7 @@ Nicolas Dufresne
 
 ### Developpers
 
-Nicolas Dufresne
+Nicolas Dufresne  
 Kevin Masson
 
 ### Translations
