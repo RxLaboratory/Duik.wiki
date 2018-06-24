@@ -32,4 +32,6 @@ Duik is free and lives only thanks to the contributions. There is always some [d
 
 ## Credits
 
-*Duik Bassel*, which is and stays free, could not exist without [your support](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation) and [contributions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide). **[Many thanks to all people who made this possible](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)**.
+*Duik Bassel*, which is and stays free, could not exist without [your support](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation) and [contributions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide).
+
+**[Many thanks to all people who made this possible](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)**.
