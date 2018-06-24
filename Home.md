@@ -43,3 +43,5 @@ Any help to develop *DuAEF*, *Duik* and all the tools is very appreciated!
 We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Wether you're a developper or not, anyone can contribute! 
 
 Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
+
+## [Credits](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)
