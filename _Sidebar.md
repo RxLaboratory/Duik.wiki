@@ -1,5 +1,7 @@
 ## [Home](https://github.com/Rainbox-dev/DuAEF_Duik/wiki)
 
+## [Thanks and credits](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)
+
 ## End User Tools
 
 - [Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben)
