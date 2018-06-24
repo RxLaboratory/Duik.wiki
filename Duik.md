@@ -32,6 +32,8 @@ Duik is free and lives only thanks to the contributions. There is always some [d
 
 # Credits
 
+*Duik Bassel*, which is and stays free, could not exist without [your support](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Donation) and [contributions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide). **Many thanks to all people who made this possible**.
+
 Copyright (c) 2008 - 2018 Nicolas Dufresne, Rainbox Productions. All Rights Reserved
 https://rainboxprod.coop
 
@@ -84,6 +86,10 @@ All [Duduf's supporters on Patreon](https://patreon.com/duduf).
 ### Duik Friends
 
 afxben, Ahmed Gabbani, Alexandre Parenteau, Alexis Fradier, Anastacia Tohill, asm , brandy1970, Chris Leonard, Daniel Juarez Gregor, Daniel Sánchez Burgos, Émeric Guémas, Erich Hentschel, Frank-Edouard Wozniak, Frédé Rieke, Gaël Carmont, Games Finder, Gary Voelker, Germain Cauvy, JASON WILLMANN, Julie Lemagny, kim, Lokman Mouatamid, Machart Thomas, Marco Brütsch, Matteo Goi, Meltz Sylvain, Michael Szalapski, Robach Clémentine, Sebastien Perier, Tran Tu Anh, VEYSSIERE Eléonore, Wolf Berger, Zack Lovatt, Zack Millican.
+
+### Patreon
+
+Adam Buritsch, Adam Pope, Adrien de grivel, Alex MEAUX, Alexandre Bruno, Alice Four, Ana Vicente, Andrea Schmitz, Andrey Stifeev, Angelrebirth, Anne Balança, Antoine Bieber, Antoine Masson, Aurélien malagoli, AUTRET Claude, Benjamin Nelan, BIGNOZ, blackaligator, Brendan Cox, Brian Earl V. Paje, Brian MacDonald, BruceChen, Bruno Quintin, Cédric Daudon, Cédric Villain, Chadley Muller, Charles Moniere, chebah, chris, Chris, Clémentine Courcelle, Constantinos Kilaris, Crolinde, D. Israel Peralta, Damien Bracciotti, Daniel Arce, Dave green, David Baril, Domenico Lombardo, Doodles, DOPE WONG, Dou Cheng, Eder Pesina, Eduardo De la Mano, Erich J. Reimers, Fabio, Fiona, Florentin Joannes, Franck Dion, Franck HAEGELI, French School of CG, fuchs & bär, gael roda, guillaume Viemont, Gwénaël Sérieys, harold hernandez, Hasan Wajahat Jafri, Hervé Dumont, Jacques Dupont, Jaime Martinez, Jake Bartlett, Jane English, Jared Mark Graham, Jean Legault, Jens Willads Ullerup, Jeremy Andrus, Jesse Kerman, Jonas Hummelstrand, Jonathan Trueblood, Julian Pinzon, Julien Pilipczuk, Juliette Ray, Justin Lawrence, Keely mills, Keri Rainock, Kezia Paigee Tee, kharon, Killian, kim gersony, Koen Rollé, Konstantin Sinitsin, laurent quero, Lionel Richerand, Maimiti Chave, Mair Perkins, maral, Mark Fish, Matias Poggini, Matthew Creed, Matthieu Fremeaux, Max Armax, Maxime Baridon, Meliha Cicak, Meriau louis, Michael Szalapski, Mikhail Terentev, MIKIMO Studio, MONNET, MotionZ, Mysteropodes Drouin, natan moura, Nathanael brun, Nico Troti, nicolas matelot, Nigurath, Noodle, Olivier Beaugrand, Orangewedge, Painn Liao, Pascal Fuerst, Paul Biller, Paul Delissen, Paul, Peter Kmeť, Philippe, Pierre Gelas, Pierre Lhuillery, Pierre-Yves Mansour, Refracted Color, René Andritsch, Ricardo Arce, Rich Seemueller, Rodrigo Dominguez, Rogerio Stravino, Ronny Khalil, Ruben, Rusty Hein, Ryan Grevatt, Ryan Thurber, RyanBear, Sabrina Chaney, Salih, Sean Dunn, Sean Kimber, Sébastien Périer, Shawn Encarnacion, Shin Ooi, Shing Yuan, Skan Triki, sofatutor.com, Suzanne Hemphill, Tamas Leisz, Tang huijing, Taylor Cox, Thor Guldager, Traci Brinling, Tran Tien Tho, Veronica Tolentino, Vitaliy Movsha, Vivian Demaurex, Vladislav Yastrebov, Warren Meurisse, XN Yang, Yan-K, Yevgeniy Astrakhantsev, Yves Paradis, Zeeshan Parwez, Игорь Махотин, 景賀 張
 
 ### Duik Bassel (16) backers
 
