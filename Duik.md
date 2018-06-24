@@ -35,10 +35,14 @@ Duik is free and lives only thanks to the contributions. There is always some [d
 Copyright (c) 2008 - 2018 Nicolas Dufresne, Rainbox Productions. All Rights Reserved
 https://rainboxprod.coop
 
-### Contributors
+### Author
 
-Nicolas Dufresne - Lead developer  
-Kevin Masson - Developer
+Nicolas Dufresne
+
+### Developpers
+
+Nicolas Dufresne
+Kevin Masson
 
 ### Translations
 
@@ -55,9 +59,9 @@ Quentin Saint-Georges
 
 #### Ideas and Feedback
 
-[Motion Cafe](http://www.motion-cafe.com)
-[Fous d’anim](http://www.fousdanim.org)
-Morgan F Williams
+[Motion Cafe](http://www.motion-cafe.com)  
+[Fous d’anim](http://www.fousdanim.org)  
+Morgan F Williams  
 René Andritsch
 
 #### Development
@@ -71,8 +75,8 @@ Eric Epstein - Making the IK work with 3D Layers
 
 #### Funding
 
-[aescripts + aeplugins](https://aescripts.com/)
-[School of Motion](https://www.schoolofmotion.com/)
+[aescripts + aeplugins](https://aescripts.com/)  
+[School of Motion](https://www.schoolofmotion.com/)  
 All 258 [Duik 15 indiegogo backers](https://www.indiegogo.com/projects/duik-15--2#/)!  
 All 261 [Duik 16 indiegogo backers](https://www.indiegogo.com/projects/duik-16-a-free-animation-software-film#/)!  
 All [Duduf's supporters on Patreon](https://patreon.com/duduf).
