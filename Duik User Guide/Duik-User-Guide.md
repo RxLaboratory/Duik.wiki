@@ -99,5 +99,6 @@ Not all chapters are available yet, this user guide is still being written.
     - [Audition](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/audition)
     - ...
 - [Settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings)
+- [Credits](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)
 
 ...
