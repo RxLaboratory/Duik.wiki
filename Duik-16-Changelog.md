@@ -2,12 +2,12 @@
 
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
-# 16.0.0
+## 16.0.0
 
 ### Improvements
 
 
-# 16.0.0-RC1 (Bassel Release Candidate)
+## 16.0.0-RC1 (Bassel Release Candidate)
 **_June, 24th 2018_**
 
 ### Improvements
@@ -31,7 +31,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Fixed file extensions with exports in Mac OS
 - Exporting to Audition with transcoding now works in Mac OS
 
-# 16.0.0-Beta-1 (Bassel Annecy PreRelease)
+## 16.0.0-Beta-1 (Bassel Annecy PreRelease)
 
 ### New
 
@@ -62,7 +62,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Fixed the character encoding issue in the contextual help on Macintosh
 - Several *Walk Cycle* fixes
 
-# 16.0.0-Alpha-10
+## 16.0.0-Alpha-10
 
 ### New
 
@@ -86,7 +86,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Locking *In* and *Out* ease in the animation panel now automatically adjust values according to the latest modification (on *In* or *Out* ease).
 - Fixed the bad issue where sometimes the After Effects dialog windows would freeze Duik (and all the other scripts), and then display the _"Can not run a script while a modal dialog is waiting for response"_ error when trying to launch any script again (based on an idea by _[Lars Jandel](http://www.larsjandel.de)_).
 
-# 16.0.0-Alpha-9
+## 16.0.0-Alpha-9
 
 ### New
 
@@ -123,7 +123,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - The *Auto-Rig* for legs with foot roll now works when the structures have been rotated before running the *Auto-Rig*.
 - The *Search and Replace* tool has been fixed.
 
-# 16.0.0-Alpha-8
+## 16.0.0-Alpha-8
 
 ### New
 
@@ -145,7 +145,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *List*: no more error when applying on a spatial property (but spatial tangents will be lost)
 - *FK Overlap* now works better even when the root has a parent.
 
-# 16.0.0-Alpha-7
+## 16.0.0-Alpha-7
 
 ### New
 
@@ -175,7 +175,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *Bezier IK* handles now working even when guides are hidden
 - *Orientation Constraint* now working even if the constrained layer has a parent.
 
-# 16.0.0-Alpha-5
+## 16.0.0-Alpha-5
 
 ### New
 
@@ -195,11 +195,11 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *Bezier IK* the "curve" controller is now a position controller.
 - Removed the *Attachment Constraint* which did not work as expected. Use the other constraints instead.
 
-# 16.0.0-Alpha-4
+## 16.0.0-Alpha-4
 
 - Prepared Wonder Unit Storyboarder file import.
 
-# 16.0.0-Alpha-3
+## 16.0.0-Alpha-3
 
 ### New
 
@@ -222,7 +222,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *IK* when the root has a parent
 - *Bones* on shapes with CC2018
 
-# 16.0.0-Alpha-2
+## 16.0.0-Alpha-2
 
 ### New
 
@@ -234,6 +234,6 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Simplification of the usage of the *slider*, *2D slider* and *angle* controllers: the effect on the layer has been simplified and some explanations added; a keyframe is automatically added on the right property.
 - Several UI adjustments
 
-# 16.0.0-Alpha-1
+## 16.0.0-Alpha-1
 
 Initial Release
