@@ -13,11 +13,12 @@ This is the *Structures* panel as shown in the *Normal* mode:
 
 #### Basic
 
-- ![Icon](https://github.com/Rainbox-dev/DuAEF_Duik/raw/master/docs/media/wiki/icons/w32_human_r.png) **[Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoid)**: creates a standard biped 'Structure'.
-- **[Arm](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Arm)**: creates an arm 'Structure'.
-- **Leg**: creates a leg 'Structure'.
-- **Spine**: creates a 'Structure' for hips, spine parts, neck parts and head.
-- **Custom**: creates a custom 'Structures'.
+- ![Icon](https://github.com/Rainbox-dev/DuAEF_Duik/raw/master/docs/media/wiki/icons/w32_human_r.png) ***[Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoid)***: creates a standard biped 'Structure'.
+- ***[Arm](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Arm)***: creates an arm 'Structure' for bipeds or quadrupeds.
+- ***[Leg](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Leg)*** creates a leg 'Structure' for bipeds or quadrupeds.
+- ***[Spine](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Spine)*** creates a 'Structure' for hips, spine parts, neck parts and head of any vertebrate.
+- ***[Tail](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Tail)*** creates a 'Structure' for the tail of any animal.
+- ***[Custom](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Custom-Structure)*** creates a custom 'Structure'.
 
 #### Other
 
