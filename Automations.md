@@ -7,7 +7,7 @@ Automations, automatic animations, dynamics, physics, procedural animation.
 Duik includes a lot of tools to help animators deal with simple or common animations, to make them quicker and focus more on complex character animation.
 
 - The ***[List](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-List)*** divides a property into several same properties, which can be mixed using a weight. This is a simple way to add several automations to the same property, or use some kind of "Animation Layer".
-- The ***[Effector](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Effector)***is a way to control properties depending on a spatial effector.
+- The ***[Effector](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Effector)*** is a way to control properties depending on a spatial effector.
 - The ***[Wiggle](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Wiggle)*** makes the properties... wiggle.
 - The ***[Spring](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Spring)*** will add "follow through"/"overlap"/"overshot" to your animations and it is able to animate automatic bounces.
 - The ***[Swing](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Swing)*** can be used to animate a regular swing. For example, the regular blinking of a light or a pendulum.
