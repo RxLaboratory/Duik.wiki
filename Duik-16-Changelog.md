@@ -6,7 +6,6 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 ### Improvements
 
-- All JSON files exported by Duik (settings, animation...) are now pretty-printed.
 
 # 16.0.0-RC1 (Bassel Release Candidate)
 
