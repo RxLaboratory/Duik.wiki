@@ -45,9 +45,9 @@ Eric Epstein - Making the IK work with 3D Layers
 
 [aescripts + aeplugins](https://aescripts.com/)  
 [School of Motion](https://www.schoolofmotion.com/)  
-All 258 [Duik 15 indiegogo backers](https://www.indiegogo.com/projects/duik-15--2#/)!  
-All 261 [Duik 16 indiegogo backers](https://www.indiegogo.com/projects/duik-16-a-free-animation-software-film#/)!  
-All [Duduf's supporters on Patreon](https://patreon.com/duduf).
+258 [Duik 15 indiegogo backers](https://www.indiegogo.com/projects/duik-15--2#/)!  
+261 [Duik 16 indiegogo backers](https://www.indiegogo.com/projects/duik-16-a-free-animation-software-film#/)!  
+[Duduf's supporters on Patreon](https://patreon.com/duduf).
 
 ### Duik Friends
 
