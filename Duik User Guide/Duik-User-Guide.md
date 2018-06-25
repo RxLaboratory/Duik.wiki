@@ -93,6 +93,10 @@ Not all chapters are available yet, this user guide is still being written.
     - [Looper](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Looper)
   - [Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)
     - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
+  - [Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging-Tools)
+    - [Rename](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rename)
+    - [Search and Replace](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Search-and-Replace)
+    - [Measure Distance](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Measure-Distance)
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
   - [Keyframe Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Keyframe-Tools)
     - [Select keyframes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Select-Keyframes)
