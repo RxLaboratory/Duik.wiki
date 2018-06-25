@@ -30,7 +30,7 @@ Quentin Saint-Georges
 [Motion Cafe](http://www.motion-cafe.com)  
 [Fous d’anim](http://www.fousdanim.org)  
 Morgan F Williams  
-René Andritsch
+[René Andritsch](https://reneandritsch.com/)
 
 ### Development
 
