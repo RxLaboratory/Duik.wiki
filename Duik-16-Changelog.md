@@ -6,6 +6,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 ### Improvements
 
+- Huge performance improvement at startup, with help from [Lars Jandel](http://www.larsjandel.de/) (again).
 
 ## 16.0.0-RC1 (Bassel Release Candidate)
 **_June, 24th 2018_**
