@@ -7,7 +7,8 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### Improvements
 
 
-# 16.0.0-RC1 (Bassel Release Candidate)
+# 16.0.0-RC1 (Bassel Release Candidate)  
+June, 24th 2018
 
 ### Improvements
 
