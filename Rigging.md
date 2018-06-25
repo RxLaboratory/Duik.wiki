@@ -28,4 +28,4 @@ The rigging panel is divided into categories corresponding to this rigging proce
 - ***[Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints)*** (auto-)rig the structures, with IKs, the connector, parent links, bones, constraints...
 - ***[Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)*** add some automatic motion to properties (wiggle, spring...)
 - ***[Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)*** create and edit nice and easy-to-use controllers.
-- ***[Miscellaneous tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Rigging-Tools)*** renaming items, searching and replacing texts... is no longer a pain in After Effects.
+- ***[Miscellaneous tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging-Tools)*** renaming items, searching and replacing texts... is no longer a pain in After Effects.
