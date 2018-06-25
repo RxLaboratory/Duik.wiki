@@ -79,6 +79,18 @@ Not all chapters are available yet, this user guide is still being written.
     - [Parent Accross Comps](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Accross-Compositions)
     - ...
   - [Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)
+    - [List](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-List)
+    - [Effector](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Effector)
+    - [Wiggle](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Wiggle)
+    - [Spring](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Spring)
+    - [Swing](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Swing)
+    - [Blink](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Blink)
+    - [Wheel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Wheel)
+    - [Move Away](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Move-Away)
+    - [Random](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Random)
+    - [Paint Rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Paint-Rig)
+    - [Walk Cycle](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Walk-Cycle)
+    - [Looper](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Looper)
   - [Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)
     - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
