@@ -24,8 +24,8 @@ There is also a whole new set of constraints to automate even more movements and
 
 The rigging panel is divided into categories corresponding to this rigging process:
 
-- ***[Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)***: create and edit structures.
-- ***[Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints)***: (auto-)rig the structures, with IKs, the connector, parent links, bones, constraints...
-- ***[Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)***: add some automatic motion to properties (wiggle, spring...)
-- ***[Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)***: create and edit nice and easy-to-use controllers.
-- ***[Miscellaneous tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Rigging-Tools)***: renaming items, searching and replacing texts... is no longer a pain in After Effects.
+- ***[Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)*** create and edit structures.
+- ***[Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints)*** (auto-)rig the structures, with IKs, the connector, parent links, bones, constraints...
+- ***[Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)*** add some automatic motion to properties (wiggle, spring...)
+- ***[Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)*** create and edit nice and easy-to-use controllers.
+- ***[Miscellaneous tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Rigging-Tools)*** renaming items, searching and replacing texts... is no longer a pain in After Effects.
