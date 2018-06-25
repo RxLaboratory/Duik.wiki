@@ -17,4 +17,4 @@ Duik includes a lot of tools to help animators deal with simple or common animat
 - The ***[Random](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Random)*** tool is able to randomize all kind of things (property values, keyframe times, layer times...)
 - Use the ***[Paint Rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Paint-Rig)*** to rig brush strokes in the paint effect and adjust and animate them as if they were a single stroke.
 - The ***[Walk Cycle](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Walk-Cycle)*** is the first comprehensive procedural animation available in Duik.
-- Use the Looper to add in and out loops to the animations.
+- Use the ***[Looper](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Looper)*** to add in and out loops to the animations.
