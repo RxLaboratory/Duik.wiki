@@ -78,6 +78,7 @@ Not all chapters are available yet, this user guide is still being written.
     - [Parent Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Link)
     - [Parent Accross Comps](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Accross-Compositions)
     - ...
+  - [Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)
   - [Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers)
     - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
 - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) with Duik Bassel
