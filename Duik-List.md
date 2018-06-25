@@ -8,5 +8,5 @@ If an expression was already assigned to the property, it is automatically copie
 
 The list is added in the layer effects. You can combine up to five animations and expressions.
 
-> The result of the mix is calculated in the following way:
+> The result of the mix is calculated in the following way:  
 > `value1 * weight1 + value2 * weight2 + value3 * weight3 + value4 * weight4 + value5 * weight5`
