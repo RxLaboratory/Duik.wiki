@@ -1,3 +1,5 @@
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures) > Arm
+
 Create a 'Structure' for the arm or the front leg of a quadruped.
 
 Click the '+' button to adjust the settings for the arm.
