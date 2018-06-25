@@ -27,10 +27,10 @@ Quentin Saint-Georges
 
 ### Ideas and Feedback
 
-[Motion Cafe](http://www.motion-cafe.com)  
+[Morgan Williams](https://clubcocoanut.com/)  
+[René Andritsch](https://reneandritsch.com/)  
 [Fous d’anim](http://www.fousdanim.org)  
-Morgan F Williams  
-[René Andritsch](https://reneandritsch.com/)
+[Motion Cafe](http://www.motion-cafe.com)
 
 ### Development
 
