@@ -34,7 +34,7 @@ Quentin Saint-Georges
 
 ### Development
 
-Lars Jandel - Helping fix the "modal dialog" bug  
+Lars Jandel - ScriptUI & performance improvements  
 Dan Ebberts - Writing the first IK Expressions  
 Eric Epstein - making the IK's work with 3D Layers  
 Kevin Schires – Including images in the script  
