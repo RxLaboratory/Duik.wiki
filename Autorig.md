@@ -24,10 +24,33 @@ As a smart tool, it will guess what you are trying to do, depending on the layer
 
 - If the selection is made of standard layers, the Auto-rig will add IKs to rig them, trying to guess how they need to be rigged using their parenting and the location of their anchor points. If the layers are not parented yet, the Auto-rig is able to parent them automatically, but it's better in this case to select the layers in the right order: from the tip to the root of the limb (from hand to shoulder, or from foot to hip...).
 
+## IK and FK
+
+The most important constraints used by the Auto-rig to rig characters are IK and FK.
+
+### Inverse Kinematics (IK)
+
+IK is a way to animate limbs by translating a controller located at the tip of the limb (i.e. at the hand or at the foot).  
+This means that animating with IK uses positions, which are interpreted into the rotation of each part of the limb. This seems very natural when one manipulates it, but it is actually an advanced process. It is invaluable when the hand, or the foot, have interactions with anything else (like the foot interacting with the ground when the character walks).  
+IK are the only way to animate the position of the hips while keeping the feet stuck on the ground, or the hand against a wall.  
+But as animating with IK means animating positions, it is actually **not the easiest nor the smartest way to animate limbs**. It's needed when there are interactions, but in any other case (most of the cases for arms), you should prefer  animating with FK.
+
+### Forward Kinematics (FK)
+
+FK is the most simple way to animate limbs: all parts are parented together, and you just have to animate the rotations of each parts. Rotation is way easier to animate than position: there's only one value, one axis, and you don't have to adjust trajectories, you can concentrate on the speed and eases only.
+Ususally, when animating with FK, the animator wants to add *follow-through* and *overlap*. As these are very common in animation, FK controls created with Duik include an automatic *follow-through* and *overlap* tool.
+
+### IK / FK
+
+As both IK and FK can be useful, all IK created with Duik also include FK controls, and the animator can switch between FK and IK whenever he wants. The FK controls included in the IK effects even include an automatic *follow-through* and *overlap*.  
+To make this process the easiest possible, an [IK/FK Switch](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/IK-FK-Switch) tool is provided with the [animation tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools).
+
 ## Controllers
 
 As opposed to previous versions of Duik, the Auto-rig in Duik Bassel is able to create any needed controllers to rig the selected layers, you do not necessarily have to create them yourself first.  
 This being said, if you need or want to add and use a specific controller, you just have to include it in the layer selection before running the Auto-rig. It will automatically detect and use it. This is especially useful if, for example, you want to control two different IKs with the same controller.
+
+Always have a look in the effects of the Controllers after having run the Auto-rig! Depending on what has been rigged, there may be a lot of options there.
 
 ## Additionnal panel
 
