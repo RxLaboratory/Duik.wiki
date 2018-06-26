@@ -4,7 +4,6 @@ The Auto-rig in Duik Bassel is a versatile and smart tool which adapts to a lot 
 
 1. Create Structures
 2. Auto-rig
-3. Link layers
 4. Animate
 
 As a smart tool, it will guess what you are trying to do, depending on the layers you have selected. It is able to add some "simple" IK or to rig a complete character in a single click.
