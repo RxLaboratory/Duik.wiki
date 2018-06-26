@@ -2,7 +2,7 @@
 
 The Animation blender is a tool to animate using markers to trigger animations.
 
-In a composition, there are several animations, one after each other.  
+In a composition, you can have several animations, one after each other.  
 The animation blender is a simple controller (a layer) where you add markers which will trigger these animations.  
 The animation blender is able to blend the animations together during transitions right after a marker, and it's also able to loop the animations after they have been triggered, if you need.
 
