@@ -2,6 +2,10 @@
 
 The Animation blender is a tool to animate using markers to trigger animations.
 
+In a composition, there are several animations, one after each other.  
+The animation blender is a simple controller (a layer) where you add markers which will trigger these animations.  
+The animation blender is able to blend the animations together during transitions right after a marker, and it's also able to loop the animations after they have been triggered, if you need.
+
 > To use it, the animated properties or composition which you want to trigger with markers have to be set up.
 > Once they are ready, [a simple tool](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender) in the Animation panel (Tools tab) of Duik can be used to easily set the markers to trigger animations.
 
