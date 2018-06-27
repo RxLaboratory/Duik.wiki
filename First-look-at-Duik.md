@@ -21,3 +21,6 @@ The other buttons display the available panels:
 # Help
 
 If you need help, click on the top right button to open the [contextual help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help), or hold the [Shift] button on your keyboard while clicking on any button to get some [help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help).
+
+# How Duik works
+
