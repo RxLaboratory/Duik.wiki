@@ -87,6 +87,8 @@ Not all chapters are available yet, this user guide is still being written.
     - [Path Constraint](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Path-Constraint)
     - [Position Constraint](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Position-Constraint)
     - [Orientation Constraint](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Orientation-Constraint)
+    - [List](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-List)
+    - [Zero](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Zero)
   - [Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)
     - [List](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-List)
     - [Effector](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Effector)
