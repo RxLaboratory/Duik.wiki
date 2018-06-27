@@ -11,12 +11,12 @@ The first button, on the left, opens a very simple yet useful [***notes editor**
 
 The other buttons display the available panels:
 
-- [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging)
-- [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation)
-- [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera)
-- [Import and Export tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
-- [Settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Settings)
-- [Help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help)
+- [***Rigging***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging)
+- [***Animation***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation)
+- [***Camera***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera)
+- [***Import and Export tools***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
+- [***Settings***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Settings)
+- [***Help***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help)
 
 # Help
 
