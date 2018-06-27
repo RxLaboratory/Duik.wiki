@@ -1,6 +1,6 @@
 [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints) > Position Constraint
 
-_Standard_ and _Expert_ modes
+_Standard_ and _Expert_ modes  
 The Position Constraint links the position of a layer to the positions of other layers.
 
 Select a layer and click on the "Position Constraint" button.
