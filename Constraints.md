@@ -7,7 +7,7 @@ This is the *Constraints* panel as shown in the *Normal* mode:
 ![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/constraints_normal.PNG)
 
 - ***[Autorig & IK](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Autorig)*** are (automated) tools mostly used to rig humans and animals.
-- The ***Connector*** is a way to control almost any property in After Effects with any other property, a bit like parenting between layers.
+- The ***[Connector](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Connector)*** is a way to control almost any property in After Effects with any other property, a bit like parenting between layers.
 - The ***[Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender-Setup)*** is a tool to animate using markers to trigger animations.
 - The ***Bones*** are layers used to control spatial properties of effects (including the puppet tool pins, but not only them), or Bézier shapes since After Effects CC2018, allowing to use parenting, expressions and the other rigging tools with them, from Duik or any other script.
 - The ***Parent Link*** tool replaces the native parenting of After Effects and allows to animate those links.
