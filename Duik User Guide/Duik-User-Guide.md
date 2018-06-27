@@ -79,6 +79,7 @@ Not all chapters are available yet, this user guide is still being written.
       - [Editor](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Edit-Structures)
   - [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints)
     - [Autorig & IK](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/autorig)
+    - [Connector](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Connector)
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender-Setup)
     - [Bones](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bones)
     - [Parent Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Link)
