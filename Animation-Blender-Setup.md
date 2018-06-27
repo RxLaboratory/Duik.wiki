@@ -42,7 +42,7 @@ To temporarily disable the Blender, you can disable the effect on the controller
 
 # Shortcuts for markers in After Effects
 
-Note that some of these shortcuts were not available in all versions of After Effects, but were added in the latest versions.
+> Some of these shortcuts were not available in all versions of After Effects, but were added in the latest versions.
 
 - [*] adds a new marker on the selected layer, or on the composition without any selected layer.
 - [Alt + *] opens the marker editor window before adding the marker, where you can set a comment.
