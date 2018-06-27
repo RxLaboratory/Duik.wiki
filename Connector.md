@@ -1,3 +1,5 @@
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints) > Connector
+
 The Connector is a way to control almost any property in After Effects with any other property, a bit like parenting between layers, but with properties.
 
 With the connector, a "master property" will drive one or several "slave properties" and automate their animation depending on the master property value.
