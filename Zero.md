@@ -1,5 +1,7 @@
 [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints) > Zero
 
+_Standard_ and _Expert_ modes
+
 In After Effects, as in any animation software using parenting between objects, the coordinates of the layers are always given in relation to their parents; this makes the values change when changing parent links.
 
 The Zero makes use of this behaviour to ease linking with expressions between layer transforms, even from a composition to another.
