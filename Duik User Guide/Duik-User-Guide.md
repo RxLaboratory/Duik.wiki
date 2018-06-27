@@ -84,6 +84,7 @@ Not all chapters are available yet, this user guide is still being written.
     - [Bones](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bones)
     - [Parent Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Link)
     - [Parent Accross Comps](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Parent-Accross-Compositions)
+    - [Path Constraint](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Path-Constraint)
     - ...
   - [Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)
     - [List](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-List)
