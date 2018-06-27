@@ -1,4 +1,4 @@
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints) > Animation Blender
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints) > Animation Blender
 
 The Animation blender is a tool to animate using markers to trigger animations.
 
