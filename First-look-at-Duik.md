@@ -29,22 +29,6 @@ With very rare exceptions, everything Duik needs to display will be displayed in
 3. Keep the UI as small as possible  
 What is important when working with graphics is the viewport. Duik is as small as it can be so it won't interfere with your workspace.
 
-### User Experience (UX)
-
-For every feature in Duik, the goal is to have a consistent workflow, the fastest possible, the easiest possible.
-
-Most of the tools work this way:  
-1. Select layers, properties or keyframes in the timeline of After Effects
-2. a. Click on the button of the tool you need
-    b. For some tools, a secondary panel is displayed to ask some other needed information
-3. Watch Duik work  
-(Actually, you won't, as for performance reasons most of the work remains hidden from the user, sorry ;) )
-
-To be able to work in a single click, the tools need to be smart enough to take some decisions depending on what you're doing.  
-Of course, Duik does not want you to be or feel limited to what you can do. Although most of the tools work in a single click, some of them are accompanied with a little "circle" button. This means there are options you can change for the future use of the tool, which you can access by clicking on the circle.
-
-Duik can also be personnalized through some [settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings) so you can adadpt it to your tastes, even if you have very bad tastes.
-
 ### Categorization
 
 Duik is a comprehensive tool set for rigging and animation. This means there are a **lot** of tools available, but they are categorized in some useful panels, depending on what you're doing (animating, rigging, using cameras...)
@@ -62,6 +46,22 @@ The other buttons display the available panels:
 - [***Import and Export tools***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
 - [***Settings***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Settings)
 - [***Help***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help)
+
+### User Experience (UX)
+
+For every feature in Duik, the goal is to have a consistent workflow, the fastest possible, the easiest possible.
+
+Most of the tools work this way:  
+1. Select layers, properties or keyframes in the timeline of After Effects
+2. a. Click on the button of the tool you need
+    b. For some tools, a secondary panel is displayed to ask some other needed information
+3. Watch Duik work  
+(Actually, you won't, as for performance reasons most of the work remains hidden from the user, sorry ;) )
+
+To be able to work in a single click, the tools need to be smart enough to take some decisions depending on what you're doing.  
+Of course, Duik does not want you to be or feel limited to what you can do. Although most of the tools work in a single click, some of them are accompanied with a little "circle" button. This means there are options you can change for the future use of the tool, which you can access by clicking on the circle.
+
+Duik can also be personnalized through some [settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings) so you can adadpt it to your tastes, even if you have very bad tastes.
 
 ## What Duik does in After Effects
 
