@@ -7,7 +7,7 @@ Duik is a comprehensive tool set for rigging and animation. This means there are
 ![](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/topBar.PNG)
 
 Each panel can be displayed by clicking on one of the top buttons.  
-The first button, on the left, opens a very simple yet useful ***[notes editor](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Notes-Editor)***.  
+The first button, on the left, opens a very simple yet useful [***[notes editor***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Notes-Editor).  
 
 The other buttons display the available panels:
 
