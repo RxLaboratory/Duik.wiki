@@ -17,7 +17,7 @@ Duik’s comprehensiveness and ease of use have made it a script used in numerou
 
 ### Duik is called Bassel
 
-16 is the version number of Duik, but, at [Rainbox}(https://rainboxprod.coop), we wanted to drop this number and give it a name, because this is not just an incrementation of Duik, it’s been a complete re-writing of the code, everything has been re-thought and re-built for this version.
+16 is the version number of Duik, but, at [Rainbox](https://rainboxprod.coop), we wanted to drop this number and give it a name, because this is not just an incrementation of Duik, it’s been a complete re-writing of the code, everything has been re-thought and re-built for this version.
 
 So we’re going to show this by giving it a name.
 
