@@ -7,6 +7,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### Improvements
 
 - Huge performance improvement at startup, with help from [Lars Jandel](http://www.larsjandel.de/) (again).
+- The *Auto-rig* is smarter: it can rig a mix between predefined limbs and custom structures
 - Small UI tweaks
 
 ## 16.0.0-RC1 (Bassel Release Candidate)
