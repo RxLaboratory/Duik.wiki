@@ -15,5 +15,5 @@ This is the *Constraints* panel as shown in the *Normal* mode:
 - The [***Path Constraint***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Path-Constraint) constraints the position of a layer to any Bézier path (CC2018 and up only)
 - The [***Position Constraint***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Position-Constraint) links the position of a layer to the positions of other layers.
 - The [***Orientation Constraint***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Orientation-Constraint) links the rotation of a layer to the orientations of other layers.
-- The ***List*** tool is a nice way to combine animations or expressions on the same property.
+- The [***List***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/List) tool is a nice way to combine animations or expressions on the same property.
 - The ***Zero*** is a layer used to zero out transformations of another layer.
