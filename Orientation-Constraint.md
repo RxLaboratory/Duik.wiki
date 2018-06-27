@@ -1,6 +1,6 @@
 [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Constraints](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Constraints) > Orientation Constraint
 
-_Standard_ and _Expert_ modes
+_Standard_ and _Expert_ modes  
 The Orientation Constraints links the rotation of a layer to the orientations of other layers.
 
 This is a very useful tool when you need a layer to stay always aligned with another layer, without translating with it.
