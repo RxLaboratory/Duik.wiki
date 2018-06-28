@@ -4,9 +4,9 @@ The "Walk Cycle" is the first comprehensive procedural animation available in Du
 
 To use the walk cycle, you must have a rigged character.
 
-NOTE: In the Structures panel, [Alt + Click] on the "Hominoid" button will create a complete biped with a demo walk cycle.
+> In the Structures panel, [Alt + Click] on the "Hominoid" button will create a complete biped with a demo walk cycle.
 
-NOTE: This walk cycle was made for bipeds, but you can achieve a quadruped walkcycle using two walk cycles: one for the front legs, shoulders, neck and head, and another one for the back legs and hips. You only have to animate the tail by yourself.
+>This walk cycle was made for bipeds, but you can achieve a quadruped walkcycle using two walk cycles: one for the front legs, shoulders, neck and head, and another one for the back legs and hips. You only have to animate the tail by yourself.
 
 ## Setup
 
