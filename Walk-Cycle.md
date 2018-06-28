@@ -24,7 +24,7 @@ If the character was rigged using custom Structures in Duik, or any other tool (
 1. Select all the controllers of the character (the layers used to animate it, or which contain the effects needed to animate it)
 2. Open the additionnal panel for the Walk cycle
 3. Assign the layers to their corresponding limbs. The eyedropper will set the currently selected layer in the composition.
-4. a. Click on the "Create" button
+4. a. Click on the "Create" button  
     b. Duik will try to link the properties of the controllers to the walk cycle, but if you are using custom rigs, it may not find them all, in this case, read the effect description below to see how you can connect them manually.
 
 The Walk Cycle can be adjusted in the effects of the walk cycle controller which has been created in the composition.
