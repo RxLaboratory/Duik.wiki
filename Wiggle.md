@@ -2,7 +2,7 @@
 
 The "Wiggle" makes the properties... wiggle.
 
-## Description
+## Setup
 
 This automation works like the standard wiggle available via the expressions of After Effects, but with more options and abilities: it can loop and has options to control several axis.
 
