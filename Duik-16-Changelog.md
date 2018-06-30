@@ -10,6 +10,10 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - The *Auto-rig* is smarter: it can rig a mix between predefined limbs and custom structures
 - Small UI tweaks
 
+### Bugfixes
+
+- Fixed Bezier IK and Spine Auto-rig strange behavior
+
 ## 16.0.0-RC1 (Bassel Release Candidate)
 **_June, 24th 2018_**
 
