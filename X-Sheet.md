@@ -15,8 +15,9 @@ To use it as an adjustment layer, just click on the "X-Sheet" button. To add it 
 
 There are four ways to adjust the exposure of the animations / the compostion.
 
-- By Frame Duration: This way, you just have to set the exposure with the "Frame Duration" value. For example, setting this value to 2 in a 24fps comp will run the animation at 12fps, setting in to 3 in the same comp will run it at 8fps.
-  This value can be animated to change the exposure at any time.
+- By Frame Duration: This way, you just have to set the exposure with the "Frame Duration" value.  
+For example, setting this value to 2 in a 24fps comp will run the animation at 12fps, setting in to 3 in the same comp will run it at 8fps.  
+This value can be animated to change the exposure at any time.
 
 The three other methods do not use an exposure / framerate value, but keyframes or markers to set the times when the frame must change. This allows a very precise control on the exposure, and works like a X-Sheet in traditionnal animation.
 
