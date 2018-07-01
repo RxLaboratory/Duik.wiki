@@ -139,4 +139,5 @@ Not all chapters are available yet, this user guide is still being written.
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/export-animation)
     - [Audition](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/audition)
 - [Settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings)
+- [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ)
 - [Credits](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)
