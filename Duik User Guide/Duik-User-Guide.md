@@ -117,8 +117,13 @@ Not all chapters are available yet, this user guide is still being written.
     - [Kleaner](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Kleaner)
     - [Copy / Paste animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Copy-Paste-Animation)
   - [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools)
+    - [IK / FK Switch](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/IK-FK-Switch)
     - [Animation Blender](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Blender)
+    - [Motion Trail](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Motion-Trail)
+    - [X-Sheet](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/X-Sheet)
+    - [Time Remap](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Time-Remap)
     - [Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)
+    - [Cel Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Cel-Animation)
 - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera) tools
   - [Camera Rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-Rig)
 - [Input/Output](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
