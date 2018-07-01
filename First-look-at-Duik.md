@@ -2,7 +2,7 @@
 
 # Help
 
-If you need help, click on the top right button to open the [contextual help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help), or hold the [Shift] button on your keyboard while clicking on any button to get some [help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help).
+If you need help, click on the top right button in Duik to open the [contextual help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help), or hold the [Shift] button on your keyboard while clicking on any button to get some [help](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Help).
 
 Take a look at the [frequently asked questions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ) if you don't find a solution to your issue in this user guide.
 
