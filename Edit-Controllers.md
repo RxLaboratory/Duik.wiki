@@ -1,4 +1,4 @@
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers) > Extract Controllers
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > [Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Controllers) > Edit Controllers
 
 In the edition panel, you can adjust the appearance of the Controllers (Normal and Expert mode).
 
