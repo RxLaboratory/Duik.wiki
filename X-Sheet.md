@@ -1,4 +1,4 @@
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) > [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools) > IK/FK Switch
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) > [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools) > X-Sheet
 
 *X-Sheet* is a simple way to adjust the animation exposure of the properties, the layers or the whole composition.
 
