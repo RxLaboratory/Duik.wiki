@@ -10,8 +10,14 @@ This is the *Camera* panel shown in *Normal* mode:
 
 # Tools
 
-- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_camerarig_r.png)**[Camera rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-Rig)**: Rigs a 3D camera with useful controllers.
-- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_zlink_r.png)**Scale Z-Link**: a tool to move layers on the Z axis without changing their apparent size.
-- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_2dcamera_r.png)**2D Camera**: Creates a 2D camera to control 2D layers with a parallax effect.
-- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_frame_r.png)**Framing Guides**: Grids and guides to help the composition of the image. See [DuFrame](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe).
-- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_tvpcam_r.png)**Import TVPaint cam**: Imports a 2D camera from TVPaint.
+  - [Camera Rig](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-Rig)
+  - [Scale Z-Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Scale-Z-Link)
+  - [2D Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-2D)
+  - [Framing guides](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe)
+  - [Import TVPaint Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Import-TVPaint-Camera)
+
+- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_camerarig_r.png)[***Camera rig***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-Rig): Rigs a 3D camera with useful controllers.
+- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_zlink_r.png)[***Scale Z-Link***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Scale-Z-Link)(https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Scale-Z-Link): a tool to move layers on the Z axis without changing their apparent size.
+- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_2dcamera_r.png)[***2D Camera***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-2D): Creates a 2D camera to control 2D layers with a parallax effect.
+- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_frame_r.png)***Framing Guides***: Grids and guides to help the composition of the image. See [DuFrame](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe).
+- ![Icon](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/icons/w32_tvpcam_r.png)[***Import TVPaint cam***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Import-TVPaint-Camera): Imports a 2D camera from TVPaint.
