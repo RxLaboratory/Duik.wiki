@@ -1,6 +1,6 @@
 This is the Duik Online User Guide.
 
-It is not finished yet and is still being written, [any help is appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)!
+There's always stuff to explain better, or tools which are not yet documented, [any help is appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)!
 
 ## Introduction
 
@@ -140,5 +140,3 @@ Not all chapters are available yet, this user guide is still being written.
     - [Audition](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/audition)
 - [Settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings)
 - [Credits](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)
-
-...
