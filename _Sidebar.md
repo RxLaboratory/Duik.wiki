@@ -10,6 +10,12 @@
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
   - [Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bassel)
   - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
+    - [First look](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/First-look-at-Duik)
+    - [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging)
+    - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation)
+    - [Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera)
+    - [Input/Output](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
+    - [Settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings)
   - [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ)
   - [New Features](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features) in Bassel
   - [Improvements](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements) in Bassel
