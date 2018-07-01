@@ -2,13 +2,13 @@
 
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
-## 16.0.0
+## 16.0.0-RC2
 
 ### Improvements
 
 - Huge performance improvement at startup, with help from [Lars Jandel](http://www.larsjandel.de/) (again).
 - The *Auto-rig* is smarter: it can rig a mix between predefined limbs and custom structures
-- Small UI tweaks
+- UI tweaks
 
 ### Bugfixes
 
