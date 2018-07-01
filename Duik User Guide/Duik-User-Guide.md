@@ -129,7 +129,7 @@ Not all chapters are available yet, this user guide is still being written.
   - [Scale Z-Link](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Scale-Z-Link)
   - [2D Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Camera-2D)
   - [Framing guides](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe)
-  - [Import TVPaint Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Import TVPaint Camera)
+  - [Import TVPaint Camera](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Import-TVPaint-Camera)
 - [Input/Output](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/i-o)
   - Import
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/import-animation)
