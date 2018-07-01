@@ -11,4 +11,4 @@ There are 3 special shapes: the slider, the 2D slider and the angle controllers.
 - Click the [***Select controllers***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Select-Controllers) button to select all controllers in the active composition.
 - The [***Show / Hide***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Show-Hide-Controllers) button shows or hides the controllers in the active composition.
 - ***[Extract Controllers](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Extract-Controllers)*** is a tool to get the controllers inside a precomposition and copy them in the current composition.
-- In the *Standard* and *Expert* mode only, you have access to the [***Edit**](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Edit-Controllers) section to adjust several controllers parameters and appearance at once.
+- In the *Standard* and *Expert* mode only, you have access to the [***Edit***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Edit-Controllers) section to adjust several controllers parameters and appearance at once.
