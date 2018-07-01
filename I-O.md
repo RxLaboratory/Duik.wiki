@@ -13,7 +13,7 @@ This is the *Import* panel shown in *Normal* mode:
 - ***Rig***: (still in development) Imports a rig previously exported in a JSON format (XML may be added too).
 - ***TVP Clip***: Imports clips made in TVPaint. Layers and animation exposure will be kept, exactly as it is in TVPaint.
 - [***Krita Animation***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita): Imports a traditionnal animation made with Krita and previously saved as CSV.
-- [***Storyboarder***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Storyboarder): Imports storyboard files made with Wonderunit Storyboarder.
+- [***Storyboarder***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/WUStoryboarder): Imports storyboard files made with Wonderunit Storyboarder.
 
 # Export
 
