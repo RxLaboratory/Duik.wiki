@@ -1,6 +1,6 @@
 [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) > [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools) > Motion Trail
 
-> After Effects CC2018 and newer only.
+> After Effects CC2018 and above only.
 
 The *Motion Trail* tool draws the trajectory of any layer in a shape layer, and can make trails behind (or in front of) them.
 
