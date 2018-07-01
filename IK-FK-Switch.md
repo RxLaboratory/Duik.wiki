@@ -1,4 +1,4 @@
-[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) > [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools)
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation) > [Animation Tools](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation-Tools) > IK/FK Switch
 
 *IK/FK Switch* is an easy way to switch between IK and FK during the animation, if the layers have been rigged by Duik Bassel.
 
