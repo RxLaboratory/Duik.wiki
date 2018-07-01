@@ -9,7 +9,7 @@ There is a great variety of things you can do with these interchange tools, and 
 This is the *Import* panel shown in *Normal* mode:  
 ![Import Panel](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/import_normal.PNG)
 
-- [***Animation***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Import-Animation)**: Imports animations previously exported in a JSON format (XML may be added in future versions).
+- [***Animation***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Import-Animation): Imports animations previously exported in a JSON format (XML may be added in future versions).
 - ***Rig***: (still in development) Imports a rig previously exported in a JSON format (XML may be added too).
 - ***TVP Clip***: Imports clips made in TVPaint. Layers and animation exposure will be kept, exactly as it is in TVPaint.
 - [***Krita Animation***](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita): Imports a traditionnal animation made with Krita and previously saved as CSV.
