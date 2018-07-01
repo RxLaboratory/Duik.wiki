@@ -134,7 +134,7 @@ Not all chapters are available yet, this user guide is still being written.
   - Import
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/import-animation)
     - [Krita](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita)
-    - [Storyboarder](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Storyboarder)
+    - [Storyboarder](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/WUStoryboarder)
   - Export
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/export-animation)
     - [Audition](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/audition)
