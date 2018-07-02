@@ -8,6 +8,10 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 - The "Select Keyframes" now works like other tools, in a single click with an additionnal panel for the settings
 
+### Bugfixes
+
+- Fixed performance issue with the Copy/paste anim (when reversed keyframes is checked)
+
 ## 16.0.0-RC2
 
 ### Improvements
