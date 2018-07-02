@@ -10,7 +10,8 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 ### Bugfixes
 
-- Fixed performance issue with the Copy/paste anim (when reversed keyframes is checked)
+- Fixed performance issue with the Copy/paste anim (when reversed keyframes is checked).
+- Fixed *Select Keyframes* tool with properties with separated dimensions.
 
 ## 16.0.0-RC2
 
