@@ -6,12 +6,21 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 ### Improvements
 
-- The "Select Keyframes" now works like other tools, in a single click with an additionnal panel for the settings
+- The *Select Keyframes* now works like other tools, in a single click with an additionnal panel for the settings
+- *Parent Accross Comps* now locks and hides the locators
+- Completed French translation
 
 ### Bugfixes
 
 - Fixed performance issue with the Copy/paste anim (when reversed keyframes is checked).
 - Fixed *Select Keyframes* tool with properties with separated dimensions.
+- Fixed translations loading
+- Fixed the Arm *Autorig* without shoulder
+- Fixed *Autorig* on previously duplicated Strucutures
+- Fixed the *list* not getting the initial value of the property
+- Fixed the *Autorig* not detecting the side of the legs
+- Fixed *Add Bones* freezing when selecting non spatial properties or groups
+- Removed debug alert when using the *Wiggle* on single dimensionnal properties
 
 ## 16.0.0-RC2
 
