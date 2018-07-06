@@ -41,6 +41,13 @@ Kevin Schires – Including images in the script
 Matias Poggini – Bezier IK feature  
 Eric Epstein - Making the IK work with 3D Layers
 
+### Special Thanks
+
+[Carpe Media(http://www.carpemedia.fr/) / Odile Lepercq
+- Bastien Aufrere
+- Mehdi Laurent
+- Pierre Lhuillery
+
 ### Funding
 
 [aescripts + aeplugins](https://aescripts.com/)  
