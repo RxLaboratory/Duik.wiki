@@ -9,6 +9,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - The *Select Keyframes* now works like other tools, in a single click with an additionnal panel for the settings
 - *Parent Accross Comps* now locks and hides the locators
 - Completed French translation
+- Changed controllers' label
 
 ### Bugfixes
 
