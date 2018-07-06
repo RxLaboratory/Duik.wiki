@@ -10,6 +10,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - *Parent Accross Comps* now locks and hides the locators
 - Completed French translation
 - Changed controllers' label
+- Changed structures' label
 
 ### Bugfixes
 
