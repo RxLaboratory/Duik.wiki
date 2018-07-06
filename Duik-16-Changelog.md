@@ -2,7 +2,7 @@
 
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
-## 16.0.0
+## 16.0.0 (Bassel public release)
 
 ### Improvements
 
@@ -25,6 +25,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Fixed *Position Constraint* which now works correctly even with parenting on the constrained layer.
 - Fixed the automatic position of shoulders with the *Autorig*
 - Fixed the neck and shoulder rotating away from their original orientation with the *Autorig*
+- Fixed the *Autorig* run on duplicated structures
 - Removed debug alert when using the *Wiggle* on single dimensionnal properties
 
 ## 16.0.0-RC2
