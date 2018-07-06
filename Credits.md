@@ -43,10 +43,10 @@ Eric Epstein - Making the IK work with 3D Layers
 
 ### Special Thanks
 
-[Carpe Media(http://www.carpemedia.fr/) / Odile Lepercq
-- Bastien Aufrere
-- Mehdi Laurent
-- Pierre Lhuillery
+[Carpe Media](http://www.carpemedia.fr/) / Odile Lepercq
+Bastien Aufrere
+Mehdi Laurent
+Pierre Lhuillery
 
 ### Funding
 
