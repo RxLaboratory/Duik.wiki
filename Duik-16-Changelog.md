@@ -24,6 +24,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Fixed *Add Bones* freezing when selecting non spatial properties or groups
 - Fixed *Position Constraint* which now works correctly even with parenting on the constrained layer.
 - Fixed the automatic position of shoulders with the *Autorig*
+- Fixed the neck and shoulder rotating away from their original orientation with the *Autorig*
 - Removed debug alert when using the *Wiggle* on single dimensionnal properties
 
 ## 16.0.0-RC2
