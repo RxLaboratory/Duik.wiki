@@ -12,6 +12,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Changed structures' label
 - Structures are selected after duplication
 - The *Connector* now detects the same pre-existing effects and uses them instead of creating new ones
+- *Parent Accross Comps* now creates a single locator instead of one locator per child.
 - Completed French translation
 - Completed Documentation (but without screenshots, and still needs more details)
 
