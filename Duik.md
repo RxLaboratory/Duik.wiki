@@ -4,6 +4,12 @@ Welcome to the Duik wiki!
 
 [Learn why this version of Duik is called Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bassel).
 
+## Comprehensive User Guide
+
+A [comprehensite user guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) is currently being written for Duik. You can read it [here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide), any [help to write it is greatly appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation).
+
+If you run into a specific issue, read the [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ) to see if a solution already exists.
+
 ## What's new?
 
 #### If you want to discover what's new between the previous versions of Duik and the current Duik 16, see:
@@ -14,12 +20,6 @@ Welcome to the Duik wiki!
 #### If you're already testing/using Duik 16 and want to know what's been added and changed in the latest version, see:
 
 - [Duik 16 Changelog](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Changelog)
-
-## Comprehensive User Guide
-
-A [comprehensite user guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) is currently being written for Duik. You can read it [here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide), any [help to write it is greatly appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation).
-
-If you run into a specific issue, read the [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ) to see if a solution already exists.
 
 ## Contribution
 
