@@ -20,6 +20,19 @@ This has two important meanings:
 
 ## The User Interface of Duik
 
+The goal of a tool like Duik is to make the life of animators (and riggers) easier. **The priority was to make Duik as easy to learn as possible**, while keeping it **very quick to use**. The other important goal was to make the interface as small as possible, so it won’t take much place in the After Effects interface; we think it’s very important to be able to focus on the timeline and the viewport of the application, without any other tools interfering when you’re animating.
+
+To achieve this, we’ve made Duik smarter. **Almost all tools can be used in a single click**, without any configuration step before, **letting Duik make the best choice** depending on what you’re doing, what are the selected layers, etc.
+
+Most of the rigging process can be reduced to two clicks in Duik Bassel!
+
+1. First click: create a complete humanoïd Structure.  
+2. Second click: Auto-rig the whole Structure.  
+And this is done without any configuration step or other click in Duik.
+3. If you feel this is not enough, a nice procedural walk cycle is just another click away…
+
+![Duik Demo GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/smart-ux-2.gif)
+
 ### User Interface (UI)
 
 As any modern script in After Effects, Duik has the form of a panel which can be docked with other native After Effects panels and third party tools (provided it was [correctly installed](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Installation) and launched from the "Window" menu of After Effects).
