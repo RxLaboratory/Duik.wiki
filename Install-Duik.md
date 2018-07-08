@@ -11,3 +11,5 @@
 2. This method works only on the most recent versions of After Effects:  
   a. Open After Effects  
   b. Holding the [Alt] and [Shift] keys, drag and drop the file `Duik Bassel.jsx` on the project panel.
+
+#### Restart After Effects and Duik will be available in the "Windows" menu.
