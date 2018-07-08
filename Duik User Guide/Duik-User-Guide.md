@@ -2,6 +2,9 @@ This is the Duik Online User Guide.
 
 There's always stuff to explain better, or tools which are not yet documented, [any help is appreciated](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Documentation)!
 
+![White Hair](https://rainboxprod.coop/rainbox/wp-content/uploads/white-hair-setup.gif)  
+One of the first characters rigged with Duik Bassel
+
 ## Introduction
 
 Duik is a comprehensive animation and rigging tollset for Adobe After Effects.
@@ -17,6 +20,8 @@ Duik’s comprehensiveness and ease of use have made it a script used in numerou
 
 ### Duik is called Bassel
 
+![Bassel's signature](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Signed-by-Bassel.svg/320px-Signed-by-Bassel.svg.png)
+
 16 is the version number of Duik, but, at [Rainbox](https://rainboxprod.coop), we wanted to drop this number and give it a name, because this is not just an incrementation of Duik, it’s been a complete re-writing of the code, everything has been re-thought and re-built for this version.
 
 So we’re going to show this by giving it a name.
@@ -24,6 +29,9 @@ So we’re going to show this by giving it a name.
 Duik 16 will be called Duik Bassel.
 
 #### Why Bassel?
+
+![Bassel Khartabil Safadi](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bassel_Khartabil_%28Safadi%29.jpg/387px-Bassel_Khartabil_%28Safadi%29.jpg)  
+Bassel Khartabil Safadi, by [Joi Ito](https://www.flickr.com/photos/joi/4670781482) [[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)], via Wikimedia Commons
 
 Bassel has been chosen after Bassel Khartabil Safadi.
 
