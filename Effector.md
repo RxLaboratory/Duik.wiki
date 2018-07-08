@@ -2,6 +2,8 @@
 
 The "Effector" is a way to control properties depending on a spatial effector.
 
+![Effector GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/effector-1.gif)
+
 ## Setup
 
 Like the connector, the effector needs keyframes on the controlled property to work.
