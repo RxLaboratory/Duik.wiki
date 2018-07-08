@@ -1,8 +1,10 @@
 #### First, download Duik from the [official website](https://rainboxprod.coop/en/tools/duik/).
 
+#### Then, unzip the files you have downloaded.
+
 #### There are two ways to install Duik very simply:
 
-1. Unzip the files you have downloaded from the [official site](https://rainboxprod.coop/en/tools/duik/), and copy them to: 
+1. Copy all the files to: 
     - Windows: `C:\Program Files\Adobe\Adobe After Effects CC\Support Files\Scripts\ScriptUI Panels\`  
     - Mac OS: `/Applications/Adobe After Effects CC/Scripts/ScriptUI Panels`  
   You may need administrator privileges to install Duik this way. If you don't have them, see the second way below.
