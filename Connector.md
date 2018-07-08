@@ -11,6 +11,8 @@ It is very useful in two cases:
 The child property has to be prepared with keyframes, and the master property will drive this animation a bit like if you were using time remapping on the slave property, in a similar way to the "set driven keys" in Autodesk Maya.
 When the master property value is at the predefined minimum, the child property value is the one at the start of its animation, and when the master property value is at the predefined maximum, the child property value is at the end of its animation.
 
+![Connector GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/connector.gif)
+
 ## Property types handled by the connector
 
 As the connector uses the same principle as time remapping, it is able to connect almost any type of property to any other type of property, which makes it a very powerul tool, even on older versions of After Effects.
