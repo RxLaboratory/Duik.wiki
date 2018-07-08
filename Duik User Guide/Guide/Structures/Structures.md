@@ -8,10 +8,10 @@ This way, **the rig you create is independant from the design**. This means itâ€
 
 ![Structures](https://rainboxprod.coop/rainbox/wp-content/uploads/structures-12.gif)
 
-This is the *Structures* panel as shown in the *Normal* mode:  
-![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_normal.PNG)
-
 # Tools
+
+![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/structures_normal.PNG)  
+This is the *Structures* panel as shown in the *Normal* mode.
 
 #### Basic
 
