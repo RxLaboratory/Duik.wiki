@@ -2,7 +2,7 @@
 
 Bones are a very simple yet extremely useful tool. They are layers used to control any spatial property or bezier shape.
 
-Creation
+## Creation
 
 1. Select the properties
 2. - Click on the "Bones" button
@@ -15,7 +15,7 @@ Bones can be used to control puppet pins, but alos for example the emitter of a 
 
 When the property is controlled by a bone, you can rig the bone itself, parent it to other layers (and Structures of Duik), etc. which make rigging effects very easy. This is the easiest way to rig a character with the puppet tool of After Effects, or even a way to rig directly the shapes used to draw the character.
 
-#### Edit Bones
+## Edit Bones
 
 In the additionnal panel of the Bones (Standard and Expert modes), you can adjust their appearance.
 All changes made in this panel will affect all selected Bones and the creation of all other Bones.
