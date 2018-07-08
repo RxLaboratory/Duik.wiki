@@ -4,6 +4,8 @@ The Parent Link tool replaces the native parenting of After Effects and allows t
 
 Its use is very simple: just select a layer and click on the "Parent Link" button.
 
+![Parent GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/Parent-link-ctrl.gif)
+
 In the effects of the layer, you can set its parent, and animate a weight if needed. You can duplicate the effect to link the layer to other layers as well.
 
 > You won't see the effect of the parent link unless there already are some keyframes, the tool needs animation to compute the linking.
