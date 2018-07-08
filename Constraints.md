@@ -1,7 +1,13 @@
 [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) > Constraints
 
+## Introduction
+
 The ***Constraints*** panel contains all necessary tools to rig characters, props, animations in After Effects.  
 These are the tools you can use after you have created some Structures, to make them move as you wish, and manipulate them with handy controllers.
+
+![Constraints GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/Parent-link-ctrl-2.gif)
+
+## Panel
 
 ![Constraints panel](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/constraints_all.png)  
 The constraints panel.
