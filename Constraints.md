@@ -3,7 +3,7 @@
 The ***Constraints*** panel contains all necessary tools to rig characters, props, animations in After Effects.  
 These are the tools you can use after you have created some Structures, to make them move as you wish, and manipulate them with handy controllers.
 
-![Structures panel (normal)](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/constraints_all.PNG)
+![Constraints panel](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/constraints_all.png)
 The constraints panel.
 
 - ***[Autorig & IK](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Autorig)*** are (automated) tools mostly used to rig humans and animals.
