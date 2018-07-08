@@ -8,6 +8,9 @@ Duik 16 will be called Duik Bassel.
 
 ## Why Bassel?
 
+![Bassel Khartabil Safadi](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bassel_Khartabil_%28Safadi%29.jpg/387px-Bassel_Khartabil_%28Safadi%29.jpg)  
+Bassel Khartabil Safadi, by [Joi Ito](https://www.flickr.com/photos/joi/4670781482) [[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)], via Wikimedia Commons
+
 Bassel has been chosen after Bassel Khartabil Safadi.
 
 We wanted to use this opportunity to say something, to choose a name with an important meaning.
