@@ -32,6 +32,10 @@ The interaction between the controllers and the Structures, and between the Stru
 
 There is also a whole new set of constraints to automate even more movements and make the animator’s life very easier: it’s now possible to animate parenting with the new Parent Link constraint, or to constrain a layer to a bezier path, to attach a layer to other layers using weights, etc.
 
+## [Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)
+
+As soon as your character is rigged, you can begin the animation, being helped by a lot of *Automations*. **[_Automations _](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations) are procedural animations** and dynamics to quickly set the most common animations up and then focus on the characterization of your character. You can automate wiggles, springs, wheels, etc. with customizable and advanced controls for example to loop the effects, and access each and every detail quickly and easily.
+
 # The rigging panel
 
 The rigging panel is divided into categories corresponding to this rigging process:
