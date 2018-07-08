@@ -2,6 +2,8 @@
 
 The "Walk Cycle" is the first comprehensive procedural animation available in Duik Bassel.
 
+It’s a very quick and simple way to get started with walk animations. A nice walk cycle is just a click away, but you can go into details and adjust the character height and weight, but also every individual limb parameter and precisely set how it walks…
+
 To use the walk cycle, you must have a rigged character.
 
 > In the Structures panel, [Alt + Click] on the "Hominoid" button will create a complete biped with a demo walk cycle.
