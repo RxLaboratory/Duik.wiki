@@ -14,6 +14,8 @@ The process can be summarized in just a few words:
     2. Constraints
 3. **Animation**
 
+![Rigging](https://rainboxprod.coop/rainbox/wp-content/uploads/smart-ux-2.gif)
+
 ## [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)
 
 [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures) are layers you can add in your composition which will drive the animations, like the rig of a real puppet. The process is very simple: create or import your design in After Effects, add Structures and move them to the right spots (the pivots of each limb). Then you can rig those Structures, instead of the design itself like in previous versions of Duik, and finally link the design layers to the corresponding Structure layers.
