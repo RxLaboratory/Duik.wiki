@@ -1,3 +1,5 @@
+![Bassel's signature](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Signed-by-Bassel.svg/320px-Signed-by-Bassel.svg.png)
+
 ## Duik 16 will be called Bassel
 
 16 will stay the version number of Duik, but, at [Rainbox}(https://rainboxprod.coop), we wanted to drop this number and give it a name, because this is not just an incrementation of Duik, it’s been a complete re-writing of the code, everything has been re-thought and re-built for this version.
