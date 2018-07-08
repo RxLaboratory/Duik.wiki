@@ -10,6 +10,8 @@ As a smart tool, it will guess what you are trying to do, depending on the layer
 
 > The Auto-rig is a tool in constant evolution. In each future version of Duik, it is going to work better and better, handling more different situations.
 
+![Rigging GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/smart-ux-2.gif)
+
 ## Using the Auto-rig
 
 1. Select some layers in the composition .
@@ -22,6 +24,8 @@ As a smart tool, it will guess what you are trying to do, depending on the layer
   - If the Structures are custom Structures, the Auto-rig will add IKs to rig them, determining which type of IK would be the best according to the number and location of the layers.
 
 - If the selection is made of standard layers, the Auto-rig will add IKs to rig them, trying to guess how they need to be rigged using their parenting and the location of their anchor points. If the layers are not parented yet, the Auto-rig is able to parent them automatically, but it's better in this case to select the layers in the right order: from the tip to the root of the limb (from hand to shoulder, or from foot to hip...).
+
+![Autorig GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/autorig.gif)
 
 ## IK and FK
 
