@@ -39,4 +39,6 @@ To see what your translation looks like in Duik, you just have to:
 
 ## Submitting
 
-If you want to share your translation with the rest of the world (thanks!), just send your new or updated translation file to `contact_at_rainboxprod_dot_coop`. (replace `_at_` by `@` and `_dot_` by `.`)
+If you want to share your translation with the rest of the world (thanks!), just send your new or updated translation file to `contact_at_rainboxprod_dot_coop`. (replace `_at_` by `@` and `_dot_` by `.`).
+
+You can also create a Pull Request if you know how to use Git and Github.
