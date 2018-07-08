@@ -2,6 +2,8 @@
 
 **Duframe is a very simple tool which creates different types of grids and guides on a Shape Layer, which you can extensively configure, to help the composition of the image.**
 
+![DuFrame GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/frame.gif)
+
 It is available as a preset (_*.ffx_) which you can apply to an empty Shape Layer via the menu "Animation/Apply Preset..." in After Effects.  
 It is also available in the camera panel of [Duik Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik).
 
