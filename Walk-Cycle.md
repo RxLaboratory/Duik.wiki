@@ -10,6 +10,8 @@ To use the walk cycle, you must have a rigged character.
 
 >This walk cycle was made for bipeds, but you can achieve a quadruped walkcycle using two walk cycles: one for the front legs, shoulders, neck and head, and another one for the back legs and hips. You only have to animate the tail by yourself.
 
+![Zombie Dance GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/zombiedancerig.gif)
+
 ## Setup
 
 Before creating the walk cycle, make sure the character is standing straight, with the arms along the body, in a natural pose.
