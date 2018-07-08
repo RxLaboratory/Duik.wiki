@@ -34,7 +34,7 @@ There is also a whole new set of constraints to automate even more movements and
 
 ## [Automations](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations)
 
-As soon as your character is rigged, you can begin the animation, being helped by a lot of *Automations*. **[_Automations _](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations) are procedural animations** and dynamics to quickly set the most common animations up and then focus on the characterization of your character. You can automate wiggles, springs, wheels, etc. with customizable and advanced controls for example to loop the effects, and access each and every detail quickly and easily.
+As soon as your character is rigged, you can begin the animation, being helped by a lot of *Automations*. **[*Automations*](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Automations) are procedural animations** and dynamics to quickly set the most common animations up and then focus on the characterization of your character. You can automate wiggles, springs, wheels, etc. with customizable and advanced controls for example to loop the effects, and access each and every detail quickly and easily.
 
 # The rigging panel
 
