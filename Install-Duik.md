@@ -1,3 +1,5 @@
+#### First, download Duik from the [official website](https://rainboxprod.coop/en/tools/duik/).
+
 #### There are two ways to install Duik very simply:
 
 1. Unzip the files you have downloaded from the [official site](https://rainboxprod.coop/en/tools/duik/), and copy them to: 
