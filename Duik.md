@@ -10,6 +10,10 @@ A [comprehensite user guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik
 
 If you run into a specific issue, read the [F.A.Q.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ) to see if a solution already exists.
 
+## Tutorials
+
+As Duik Bassel has just been released, we did not have time to make official tutorials yet. But we will! Keep in touch.
+
 ## What's new?
 
 #### If you want to discover what's new between the previous versions of Duik and the current Duik 16, see:
