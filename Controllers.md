@@ -8,7 +8,7 @@ As the controllers are going to be the interface between the animator and the ch
 
 # The Controllers Panel
 
-![](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/controllers_normal.PNG)
+![](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/controllers_normal.PNG)  
 This is the Controllers panel in *Normal* mode.
 
 The controller panel consists of the list of controllers shapes you can use in your rigs (or which are created with the tools like the Auto-rig), and some useful tools related to controllers.
