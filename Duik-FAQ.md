@@ -2,6 +2,18 @@ If you don't find the answer to your question here, come and ask for help on [th
 
 ## General
 
+#### Can I use Duik Bassel on After Effects XX? (replace XX by any version name)
+
+Duik Bassel has been tested and works on all versions since CS6. That means CS6, CC, CC2014, CC2015, CC2017 and CC2018 support Duik.
+
+We do not test Duik on versions older than CS6, so it may or may not work properly, we don't know ;) But you can test it yourself, it won't break anything!
+
+> Although Duik works well on older versions of After effects, some features may be deactivated, like some tools working with Bézier paths only on CC2018 and newer.
+
+If you need older versions of Duik wich work with earlier versions of After Effects, you can get them there: https://github.com/Rainbox-dev/DuAEF_Duik/tree/master/Release/Duik
+
+The 10th version even works with After Effects 7.0!
+
 #### How can I disable the "News" panel which opens at startup?
 
 Go to the [settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings) of Duik and first set the mode to *Standard* or *Expert* and apply changes.  
