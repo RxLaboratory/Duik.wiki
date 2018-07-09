@@ -1,8 +1,8 @@
 If you don't find the answer to your question here, come and ask for help on [the official forum](https://forum.rainboxprod.coop)!
 
-## General
+# General
 
-#### Can I use Duik Bassel on After Effects XX? (replace XX by any version name)
+### Can I use Duik Bassel on After Effects XX? (replace XX by any version name)
 
 Duik Bassel has been tested and works on all versions since CS6. That means CS6, CC, CC2014, CC2015, CC2017 and CC2018 support Duik.
 
@@ -14,7 +14,7 @@ If you need older versions of Duik wich work with earlier versions of After Effe
 
 The 10th version even works with After Effects 7.0!
 
-#### How can I disable the "News" panel which opens at startup?
+### How can I disable the "News" panel which opens at startup?
 
 Go to the [settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings) of Duik and first set the mode to *Standard* or *Expert* and apply changes.  
 Once Duik has reloaded, uncheck "Display latest news at startup".  
