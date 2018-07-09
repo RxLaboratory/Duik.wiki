@@ -11,6 +11,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 - Changed controllers' label
 - Changed structures' label
 - Structures are selected after duplication
+- The scale of Structures is now locked
 - The *Connector* now detects the same pre-existing effects and uses them instead of creating new ones
 - *Parent Accross Comps* now creates a single locator instead of one locator per child.
 - Completed French translation
