@@ -10,7 +10,7 @@ We do not test Duik on versions older than CS6, so it may or may not work proper
 
 > Although Duik works well on older versions of After effects, some features may be deactivated, like some tools working with Bézier paths only on CC2018 and newer.
 
-If you need older versions of Duik wich work with earlier versions of After Effects, you can get them there: https://github.com/Rainbox-dev/DuAEF_Duik/tree/master/Release/Duik
+If you need older versions of Duik which work with earlier versions of After Effects, you can get them there: https://github.com/Rainbox-dev/DuAEF_Duik/tree/master/Release/Duik
 
 The 10th version even works with After Effects 7.0!
 
