@@ -20,8 +20,6 @@ Duik Bassel can be installed along with Duik 15 or any other older version, it w
 
 However, if you don't need Duik 15 anymore, you can safely remove it: just delete all files with "duik" in their names in the `ScriptUI Panels` folder of After Effects, _except_ `Duik Bassel.jsx` which is the only one needed by Duik Bassel.
 
-### How can I disable the "News" panel which opens at startup?
+### What is this ffmpeg file provided with Duik Bassel?
 
-Go to the [settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings) of Duik and first set the mode to *Standard* or *Expert* and apply changes.  
-Once Duik has reloaded, uncheck "Display latest news at startup".  
-You can then go back to the *Rookie* mode if you prefer.
+[ffmpeg](http://ffmpeg.org/) is another free software for decoding, encoding and transcoding media files. It is needed by Duik Bassel for some specific features, especially the [*Export to Audition*](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Audition) function which is able to transcode audio files, thanks to ffmpeg.
