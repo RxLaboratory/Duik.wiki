@@ -9,7 +9,7 @@ This is the *Audition* options panel shown in *Normal* mode:
 ![Audition Panel](https://raw.githubusercontent.com/Rainbox-dev/DuAEF_Duik/master/docs/media/wiki/screenshots/panels/audition_normal.PNG)
 
 - Audio Active Only: check this to export only the layers with audio enabled. If it is unchecked, muted layers will be exported too.
-- Transcode and conform media: if this button is checked, Duik will use ffmpeg to extract audio from videos and conform the files before importing them in Audition. This is the best way to import any format, but the media files used in Audition will not be the same than the media files used in After Effects. There is no loss of quality, as Duik will create uncompressed PCM audio (*.wav) matchnig your settings.
+- Transcode and conform media: if this button is checked, Duik will use ffmpeg to extract audio from videos and conform the files before importing them in Audition. This is the best way to import any format, but the media files used in Audition will not be the same than the media files used in After Effects. There is no loss of quality, as Duik will create uncompressed PCM audio (*.wav) matching your settings.
 - Open session in Audition will automatically launch Audition and open the file after the export is complete.
 
 When you click the 'Export' button, you will be asked to save the Audition session file (*.sesx). The transcoded media files will be stored in a folder called 'Imported Files' next to it.
