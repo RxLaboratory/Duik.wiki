@@ -23,3 +23,17 @@ However, if you don't need Duik 15 anymore, you can safely remove it: just delet
 ### What is this ffmpeg file provided with Duik Bassel?
 
 [ffmpeg](http://ffmpeg.org/) is another free software for decoding, encoding and transcoding media files. It is needed by Duik Bassel for some specific features, especially the [*Export to Audition*](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Audition) function which is able to transcode audio files, thanks to ffmpeg.
+
+# Rigging
+
+### How can I scale a rigged character in Duik Bassel?
+
+It is not possible to scale the rig itself yet without adjusting some expressions, **but**:
+
+- We're still working on this, and still have hope that in a future version of Duik you'll just have to scale the controllers.
+
+- With the new "Extract Controllers" feature, you can already scale a rigged character:
+  1. Add the rigged comp into another comp.
+  2. Select the precomposition layer and, in the controllers panel of Duik, click on "Extract controllers"  
+You can then animate from outside of the precomp, with the extracted controllers, AND you can scale the precomposition layer to scale the rig (the controllers will follow).  
+WeI think this is a good workaround, you just have to take care of the resolution as it's a precompositon (and rasterization may not work properly with the rig), scaling up will damage it a bit, but scaling it down is ok.
