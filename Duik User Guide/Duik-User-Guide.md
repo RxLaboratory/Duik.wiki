@@ -71,7 +71,6 @@ Not all chapters are available yet, this user guide is still being written.
 - [Installation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Install-Duik)
 - [First look](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/First-look-at-Duik)
   - [Notes Editor](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Notes-Editor)
-  - [Layer Types](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-Layer-Types)
 - The [rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging) process in Duik Bassel
   - [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)
     - [Hominoid](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Hominoid)
