@@ -24,7 +24,7 @@ However, if you don't need Duik 15 anymore, you can safely remove it: just delet
 
 [ffmpeg](http://ffmpeg.org/) is another free software for decoding, encoding and transcoding media files. It is needed by Duik Bassel for some specific features, especially the [*Export to Audition*](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Audition) function which is able to transcode audio files, thanks to ffmpeg.
 
-### After Effects shows an expression error saying "Unterminated string constant" when renaming layers or puppet pins.
+### After Effects shows an expression error saying `Unterminated string constant` when renaming layers or puppet pins.
 
 This is a known isse when using After Effects versions older than CC2017 on Mac OSX Sierra or more recent. If you rename elements using the [Rename](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rename) tool of Duik it should work correctly.
 This has been fixed in After Effects CC2017.
