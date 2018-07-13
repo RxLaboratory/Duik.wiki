@@ -16,7 +16,7 @@ The process can be summarized in just a few words:
 
 ![Rigging](https://rainboxprod.coop/rainbox/wp-content/uploads/smart-ux-2.gif)
 
-[**To get started quickly with this process, just watch this jumpstart by Jake In Motion!**](https://www.youtube.com/watch?v=i63vPXJ00r0)
+**To get started quickly with this process, [just watch this jumpstart by Jake In Motion](https://www.youtube.com/watch?v=i63vPXJ00r0)!**
 
 ## [Structures](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Structures)
 
