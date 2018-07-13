@@ -29,7 +29,7 @@ However, if you don't need Duik 15 anymore, you can safely remove it: just delet
 This is a known isse when using After Effects versions older than CC2017 on Mac OSX Sierra or more recent. If you rename elements using the [Rename](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rename) tool of Duik it should work correctly.
 This has been fixed in After Effects CC2017.
 
-### Duik user interface does not display correctly (it's cropped), I can’t see all of it, what should I do?
+### Duik's user interface does not display correctly (it's cropped), I can’t see all of it, what should I do?
 
 This is a bug in After Effects CC and CC2014 with windows and HiDPI screens (bigger than FullHD, 1920*1080), Duik can not do anything about it.
 
