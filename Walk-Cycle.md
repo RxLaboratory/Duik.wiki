@@ -12,6 +12,8 @@ To use the walk cycle, you must have a rigged character.
 
 ![Zombie Dance GIF](https://rainboxprod.coop/rainbox/wp-content/uploads/zombiedancerig.gif)
 
+**To get started quickly with this process, [just watch this jumpstart by Jake In Motion](https://www.youtube.com/watch?v=i63vPXJ00r0)!**
+
 ## Setup
 
 Before creating the walk cycle, make sure the character is standing straight, with the arms along the body, in a natural pose.
