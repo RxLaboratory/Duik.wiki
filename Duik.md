@@ -14,6 +14,8 @@ If you run into a specific issue, read the [F.A.Q.](https://github.com/Rainbox-d
 
 As Duik Bassel has just been released, we did not have time to make official tutorials yet. But we will! Keep in touch.
 
+[In the meantime, just watch this jumpstart by Jake In Motion!](https://www.youtube.com/watch?v=i63vPXJ00r0)
+
 ## What's new?
 
 #### If you want to discover what's new between the previous versions of Duik and the current Duik 16, see:
