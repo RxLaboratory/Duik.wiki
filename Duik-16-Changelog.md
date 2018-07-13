@@ -2,6 +2,23 @@
 
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
+## 16.0.2
+
+### Improvements
+
+- Duik now checks for updates and reads the news only once a day.
+
+### Bugfixes
+
+- The *Framing guides* are now created as guide layers.
+- There is no longer any error when the serveur for news and updates is unavailable.
+
+## 16.0.1
+
+### Bugfixes
+
+- Fixed the *Connector* used with a master property which has one dimension only.
+
 ## 16.0.0 (Bassel public release)
 
 ### Improvements
