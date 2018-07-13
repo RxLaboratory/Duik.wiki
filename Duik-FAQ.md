@@ -24,6 +24,20 @@ However, if you don't need Duik 15 anymore, you can safely remove it: just delet
 
 [ffmpeg](http://ffmpeg.org/) is another free software for decoding, encoding and transcoding media files. It is needed by Duik Bassel for some specific features, especially the [*Export to Audition*](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Audition) function which is able to transcode audio files, thanks to ffmpeg.
 
+### After Effects shows an expression error saying "Unterminated string constant" when renaming layers or puppet pins.
+
+This is a known isse when using After Effects versions older than CC2017 on Mac OSX Sierra or more recent. If you rename elements using the [Rename](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rename) tool of Duik it should work correctly.
+This has been fixed in After Effects CC2017.
+
+### Duik user interface does not display correctly (it's cropped), I can’t see all of it, what should I do?
+
+This is a bug in After Effects CC and CC2014 with windows and HiDPI screens (bigger than FullHD, 1920*1080), Duik can not do anything about it.
+
+There are three workarounds:
+- Set the scaling of the display to 100% in the Microsoft Windows settings.
+- Run Duik from the menu “File/Scripts/Run script...” in After Effects, instead of the “Windows” menu. But in this case, Duik won’t be dockable.
+- Update After Effects
+
 # Rigging
 
 ### How can I scale a rigged character in Duik Bassel?
@@ -37,3 +51,16 @@ It is not possible to scale the rig itself yet without adjusting some expression
   2. Select the precomposition layer and, in the controllers panel of Duik, click on "Extract controllers"  
 You can then animate from outside of the precomp, with the extracted controllers, AND you can scale the precomposition layer to scale the rig (the controllers will follow).  
 WeI think this is a good workaround, you just have to take care of the resolution as it's a precompositon (and rasterization may not work properly with the rig), scaling up will damage it a bit, but scaling it down is ok.
+
+### What can I do to make Duik work better with imported vector layers (illustrator, SVG, flash...) with continuous rasterization activated?
+
+After Effects’ puppet tool (and Duik bones) is a pixel tool, but using continuous rasterization is using vector layers, so this raises some issues which are difficult to work around.
+
+IK have to work with coordinates of the layers, and continuous rasterization may mess up those coordinates too...
+
+However, the best you can do is converting those illustrator layers into shape layers (right click on the layer), which work better with the puppet tool and Duik.
+You can just precompose those layers too, while scaling them up in the precomposition to keep the quality of vectors.
+
+### When using some tools, this alert is shown: `Internal Verification Failure: Unexpected match name searched for in group" ( 29::0 )`, what can I do?
+
+This is a bug in After Effects CC2014 and CC2014.1, it is not an issue from Duik. Update After Effects to CC2014.2, or upgrade to a newer version.
