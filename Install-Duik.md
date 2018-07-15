@@ -14,4 +14,4 @@
      - *Windows*: Holding the [Alt] and [Shift] keys, drag and drop the file `Duik Bassel.jsx` onto the project panel.  
      - *Mac OS*: Holding the [Options] and [Shift] keys, drag and drop the file `Duik Bassel.jsx` onto the project panel.
 
-#### Restart After Effects and Duik will be available in the "Windows" menu.
+#### Restart After Effects and Duik will be available in the "Window" menu.
