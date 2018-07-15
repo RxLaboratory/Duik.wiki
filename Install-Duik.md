@@ -1,3 +1,5 @@
+[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide) > Installation
+
 #### First, download Duik from the [official website](https://rainboxprod.coop/en/tools/duik/).
 
 #### Then, unzip the files you have downloaded.
