@@ -54,14 +54,13 @@ Duik will be named after him.
 **Rigging - no matter what software you use - is a complicated subject** that requires advanced knowledge of both character animation, the software you are using to do the rigging, and, ideally a good undersanding of anatomy.
 
 Before using Duik to create character rigs, you should master:
-- **General basics of animation**, especially character animation (props animation, walk cycles, etc.), and basic anatomy.
-- **After Effects animation tools**: keyframe types, interpolations, curves…
-- **After Effects rigging tools**: parenting, expressions…
+- **General basics of animation**, including character animation (body mechanics, acting, walk cycles, etc.), and basic anatomy.
+- **After Effects animation tools**: keyframe types, interpolations, graph editor…
+- **After Effects rigging tools**: parenting, the basics about expressions, the puppet tool if you plan to use it…
+
+**Do NOT try to learn both After Effects and Duik together. For example, it is NOT a good idea to try to rig a character with a combination of Duik and the puppet tool if you do not perfectly understand how the puppet tool itself works.**
 
 > A complete book about all these subjects is being written by Duduf and will be available... One day or another.
-
-This user guide aims to help beginners learn animation and rigging in general, using the example of After Effects.
-Nevertheless, as Duik has a whole lot of tools, not only for rigging but for animation too, it can be useful for a beginner to install it and have the opportunity to use the numerous animation tools which could make one’s first steps in animation easier.
 
 ## Table of Contents
 
