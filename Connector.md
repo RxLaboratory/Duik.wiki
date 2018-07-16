@@ -4,9 +4,10 @@ The Connector is a way to control almost any property in After Effects with any 
 
 With the connector, a "master property" will drive one or several "slave properties" and automate their animation depending on the master property value.
 
-It is very useful in two cases:
+It is very useful in three cases:
 - Every time you need a causal link between a property and some other properties. For example "when the arm bends, the cloth has to adapt": this means you can use the connector to drive the shape of the cloth with the rotation of the forearm.
 - It is very powerful to quickly connect sliders and other controllers to any properties, and for example control a head turn from a single value like the X position of a controller or a slider.
+- You can use it to control opacities of layers with a single property, for example to control phonemes with the position of a controller.
 
 The child property has to be prepared with keyframes, and the master property will drive this animation a bit like if you were using time remapping on the slave property, in a similar way to the "set driven keys" in Autodesk Maya.
 When the master property value is at the predefined minimum, the child property value is the one at the start of its animation, and when the master property value is at the predefined maximum, the child property value is at the end of its animation.
@@ -44,7 +45,7 @@ With an arm already rigged, made of shapes (either shape layers or masks on soli
 1. Animate the rig so the arm is straight at the beginning of the comp, and bent at its maximum a couple seconds later. If it's possible, animate only the FK of the forearm so the animation is the most simple possible, and to isolate the effect of the forearm on the cloth only, as its just a reference to draw the shape of the cloth.
 2. Animate the shape(s) of the arm and forearm so the cloth looks nice during the whole animation. Feel free to add as many keyframes as needed and use eases!
 3. Select the rotation property of the structure of the forearm. This is the property which exposes how the arm is bent, no matter what, in FK as in IK.
-4. Clicl on the "Pick master property" button of the panel of the connector.
+4. Click on the "Pick master property" button of the panel of the connector.
 5. Set the minimum to the rotation value of the structure of the forearm at the beginning of the composition, when the arm is straight.
 6. Set the maximum value to the rotation value of the structure of the forearm at the end of the animation, when the arm is completely bent.
 7. Select the shape(s) used to draw the cloth (and now animated).
@@ -63,3 +64,19 @@ With a precomposed head:
 3. Select ALL the animated properties of the head turn in the precomposition of the head.
 4. Click on the "Connect to properties" button.
 5. That's it! Now when you move the slider from left to right, the head turns!
+
+### Controlling phonemes for a mouth
+
+You can connect the position of a controller to phonemes. You must have one layer for each phoneme:
+
+1. Select the controller's position?
+2. Click on the "Pick master property" button of the panel of the connector.
+3. Set the minimum value corresponding to the position of the controller where the first mouth must be displayed.
+4. Set the maximum value corresponding to the position of the controller where the last mouth must be displayed.
+5. Select the mouth/phonemes layers.
+6. Click on the "Connect to opacities" button of the connector.
+7. Et voilà! Move the controller to change which phoneme is displayed.
+
+> You can add a background behind the controller showing all the phonemes to know what you are selecting.
+
+> The order of the phonemes is based on their indices in the stack the moment you create the connector.
