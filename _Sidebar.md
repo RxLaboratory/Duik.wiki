@@ -10,6 +10,7 @@
 - [Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)
   - [Bassel](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Bassel)
   - [User Guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-User-Guide)
+    - [Install](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Install-Duik)
     - [First look](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/First-look-at-Duik)
     - [Rigging](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Rigging)
     - [Animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Animation)
