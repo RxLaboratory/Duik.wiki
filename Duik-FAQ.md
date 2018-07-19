@@ -44,6 +44,10 @@ There are three workarounds:
 
 Duik Bassel is so simple to install, it does not need an installer any more. Read the [installation instructions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Install-Duik).
 
+### The Duik 15 installer included *Dugr* too, where can I find it now?
+
+Dugr is available on the [Rainbox website](https://rainboxprod.coop/en/tools/dugr/).
+
 ### Where is the *Rotation Morph*?
 
 The *Rotation Morph* is replaced by the new ***Connector*** which is able to do exactly the same stuff, plus many more.
