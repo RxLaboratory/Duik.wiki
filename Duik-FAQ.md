@@ -2,6 +2,28 @@ If you don't find the answer to your question here, come and ask for help on [th
 
 # General
 
+#### [Can I use Duik Bassel on After Effects XX? (replace XX by any version name)](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#can-i-use-duik-bassel-on-after-effects-xx-replace-xx-by-any-version-name)
+#### [Can I keep (or safely remove) the older versions of Duik (15)?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#can-i-keep-or-safely-remove-the-older-versions-of-duik-15)
+#### [What is this ffmpeg file provided with Duik Bassel?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#what-is-this-ffmpeg-file-provided-with-duik-bassel)
+#### [After Effects shows an expression error saying `Unterminated string constant` when renaming layers or puppet pins.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#after-effects-shows-an-expression-error-saying-unterminated-string-constant-when-renaming-layers-or-puppet-pins)
+#### [Duik's user interface does not display correctly (it's cropped), I can’t see all of it, what should I do?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#duiks-user-interface-does-not-display-correctly-its-cropped-i-cant-see-all-of-it-what-should-i-do)
+
+# Changes between Duik Bassel, Duik 15 and older versions
+
+#### [Duik 15 came with an installer, Duik Bassel is just a zip, why?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#duik-15-came-with-an-installer-duik-bassel-is-just-a-zip-why)
+#### [The Duik 15 installer included Dugr too, where can I find it now?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#the-duik-15-installer-included-dugr-too-where-can-i-find-it-now)
+#### [Where is the Rotation Morph?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-rotation-morph)
+#### [Where is the IK Goal?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-ik-goal)
+#### [Where is the hand goal checkbox?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-hand-goal-checkbox)
+
+# Rigging
+
+#### [How can I scale a rigged character in Duik Bassel?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#how-can-i-scale-a-rigged-character-in-duik-bassel)
+#### [What can I do to make Duik work better with imported vector layers (illustrator, SVG, flash...) with continuous rasterization activated?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#what-can-i-do-to-make-duik-work-better-with-imported-vector-layers-illustrator-svg-flash-with-continuous-rasterization-activated)
+#### [When using some tools, this alert is shown: `Internal Verification Failure: Unexpected match name searched for in group" ( 29::0 )`, what can I do?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#when-using-some-tools-this-alert-is-shown-internal-verification-failure-unexpected-match-name-searched-for-in-group--290--what-can-i-do)
+
+# General
+
 ### Can I use Duik Bassel on After Effects XX? (replace XX by any version name)
 
 Duik Bassel has been tested and works on all versions since CS6. That means CS6, CC, CC2014, CC2015, CC2017 and CC2018 support Duik.
