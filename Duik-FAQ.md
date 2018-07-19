@@ -114,3 +114,13 @@ You can just precompose those layers too, while scaling them up in the precompos
 ### When using some tools, this alert is shown: `Internal Verification Failure: Unexpected match name searched for in group" ( 29::0 )`, what can I do?
 
 This is a bug in After Effects CC2014 and CC2014.1, it is not an issue from Duik. Update After Effects to CC2014.2, or upgrade to a newer version.
+
+# Animation
+
+### When applying the walk cycle, the controllers of the hands seem to be deactivated, why's that?
+
+The procedural walk cycle animates the arms with Forward Kinematics (FK) and thus deactivates the Inverse Kinematics (IK). They do not need to translate anymore as the animation is on the *angles* of the individual FK controls.
+
+If you want to animate/adjust the arms, you can either adjust the values in the *Individual FK* controls in the effects of the controllers, or you can re-enable the IK, but this will deactivate the procedural animation on the arms.
+
+> Note that you can animate the switch between IK and FK, and Duik provides a tool to ease this *[IK/FK switch](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/IK-FK-Switch)* process.
