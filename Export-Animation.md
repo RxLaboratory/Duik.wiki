@@ -2,6 +2,9 @@
 
 You can export After Effects animations with Duik.
 
+1. Select the layers and/or the keyframes to export
+2. Click on the *Export Animation* button
+
 The exported data will be stored in a standard and open JSON (text) file.
 You can then [re-import the animation](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/import-animation) to other projects/layers in After Effects, or use it in another software.
 
