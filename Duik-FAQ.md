@@ -22,6 +22,10 @@ If you don't find the answer to your question here, come and ask for help on [th
 #### [What can I do to make Duik work better with imported vector layers (illustrator, SVG, flash...) with continuous rasterization activated?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#what-can-i-do-to-make-duik-work-better-with-imported-vector-layers-illustrator-svg-flash-with-continuous-rasterization-activated-1)
 #### [When using some tools, this alert is shown: `Internal Verification Failure: Unexpected match name searched for in group" ( 29::0 )`, what can I do?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#when-using-some-tools-this-alert-is-shown-internal-verification-failure-unexpected-match-name-searched-for-in-group--290--what-can-i-do-1)
 
+# Animation
+
+#### [When applying the walk cycle, the controllers of the hands seem to be deactivated, why's that?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#when-applying-the-walk-cycle-the-controllers-of-the-hands-seem-to-be-deactivated-whys-that-1)
+
 # General
 
 ### Can I use Duik Bassel on After Effects XX? (replace XX by any version name)
