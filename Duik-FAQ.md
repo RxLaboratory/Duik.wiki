@@ -38,6 +38,26 @@ There are three workarounds:
 - Run Duik from the menu “File/Scripts/Run script...” in After Effects, instead of the “Windows” menu. But in this case, Duik won’t be dockable.
 - Update After Effects
 
+# Changes between Duik Bassel, Duik 15 and older versions
+
+### Where is the *Rotation Morph*?
+
+The *Rotation Morph* is replaced by the new ***Connector*** which is able to do exactly the same stuff, plus many more.
+
+### Where is the *IK Goal*?
+
+The *IK Goal* is replaced by the new ***Orientation Constraint*** which is able to do exactly the same stuff, plus many more.  
+To create what was the *IK Goal*, simply add an empty orientation constraint to the layer. To connect its rotation to a controller like what the *IK Goal* did when you had a controller selected, modify the constraint on the layer to constrain it to the controller you want.
+
+### Where is the hand *goal* checkbox?
+
+This checkbox was removed, as the "Enable IK" option in the effect of the IK is already connected to the "goal" behaviour of the hand.
+
+After a lot of tests, we came to the conclusion that the goal was needed only in IK and not needed in FK, so the easier way to (de)activate it was to link it to the IK button too.
+
+Anyway, if you need to disable it but keep the IK active, you just have to add a Null object onto the end of the structure and link it to the forearm. Then, link the hand to this null object.
+To control the rotation with the controller, you can also add an small expression in the null's rotation: `value + pickWhipToTheControllerRotation`
+
 # Rigging
 
 ### How can I scale a rigged character in Duik Bassel?
