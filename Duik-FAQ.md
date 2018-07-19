@@ -40,6 +40,10 @@ There are three workarounds:
 
 # Changes between Duik Bassel, Duik 15 and older versions
 
+### Duik 15 came with an installer, Duik Bassel is just a zip, why?
+
+Duik Bassel is so simple to install, it does not need an installer any more. Read the [installation instructions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Install-Duik).
+
 ### Where is the *Rotation Morph*?
 
 The *Rotation Morph* is replaced by the new ***Connector*** which is able to do exactly the same stuff, plus many more.
