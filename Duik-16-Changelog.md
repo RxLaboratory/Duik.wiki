@@ -2,6 +2,12 @@
 
 If you want to know what's new since Duik 15 and older versions, you can read the list of [new features here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-New-features), and [improvements here](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-16-Improvements).
 
+## 16.1.0 (in development)
+
+### New
+
+- A tool to ***Align Layers*** in the rigging tools panel.
+
 ## 16.0.2
 
 ### Improvements
