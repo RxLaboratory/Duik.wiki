@@ -8,6 +8,10 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 - A tool to ***Align Layers*** in the rigging tools panel.
 
+### Improvements
+
+- The *Connector* can now be used in a single click (creates a controller layer automatically)
+
 ## 16.0.2
 
 ### Improvements
