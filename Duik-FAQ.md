@@ -7,6 +7,7 @@ If you don't find the answer to your question here, come and ask for help on [th
 #### [What is this ffmpeg file provided with Duik Bassel?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#what-is-this-ffmpeg-file-provided-with-duik-bassel-1)
 #### [After Effects shows an expression error saying `Unterminated string constant` when renaming layers or puppet pins.](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#after-effects-shows-an-expression-error-saying-unterminated-string-constant-when-renaming-layers-or-puppet-pins-1)
 #### [Duik's user interface does not display correctly (it's cropped), I can’t see all of it, what should I do?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#duiks-user-interface-does-not-display-correctly-its-cropped-i-cant-see-all-of-it-what-should-i-do-1)
+#### [It seems I have missing buttons and tools in Duik, compared to what I can see in tutorials, screenshots, etc. Where are they?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#it-seems-i-have-missing-buttons-and-tools-in-duik-compared-to-what-i-can-see-in-tutorials-screenshots-etc-where-are-they-1)
 
 # Changes between Duik Bassel, Duik 15 and older versions
 
