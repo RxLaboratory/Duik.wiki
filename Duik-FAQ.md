@@ -64,6 +64,12 @@ There are three workarounds:
 - Run Duik from the menu “File/Scripts/Run script...” in After Effects, instead of the “Windows” menu. But in this case, Duik won’t be dockable.
 - Update After Effects
 
+### It seems I have missing buttons and tools in Duik, compared to what I can see in tutorials, screenshots, etc. Where are they?
+
+Duik Bassel has three user interface modes, and the default one, the _Rookie_ mode does not include the most advanced tools; it is designed to be easy-to-use but powerful enough to rig and animate any kind of characters. If you're a beginner with Duik, you should not need the most advanced tools.
+
+To change the mode of the user interface and switch to _Normal_ or _Expert_ mode, go to the [settings](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Settings) panel.
+
 # Changes between Duik Bassel, Duik 15 and older versions
 
 ### Duik 15 came with an installer, Duik Bassel is just a zip, why?
