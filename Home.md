@@ -10,8 +10,7 @@ Welcome to the DuAEF & Duik wiki!
 
 The Duduf After Effects Framework is free software released under the [GNU-General Public License v3](https://github.com/Rainbox-dev/DuAEF_Duik/blob/master/LICENSE). This license guarantees you four freedoms:
 - The freedom to run the program as you wish, for any purpose,
-- The freedom to study how the program works, and change it so it does your
-computing as you wish,
+- The freedom to study how the program works, and change it, so it does your computing as you wish,
 - The freedom to redistribute copies so you can help your fellow animator
 - The freedom to distribute copies of your modified versions to others.
 
@@ -26,7 +25,7 @@ All the contributors of Duik, friends, and all the people who helped the creatio
 *Alphabetical order*
 
 - ***[Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben)*** - A tool to benchmark the performance of an installation of After Effects against other versions and hardware.
-- ***[Dugr](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Dugr)*** - A tool to manage and group layers in After Effects, which works hand in hand with Duik or as a stand alone tool.
+- ***[Dugr](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Dugr)*** - A tool to manage and group layers in After Effects, which works hand in hand with Duik or as a stand-alone tool.
 - ***[Duframe](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe)*** - Framing guides to help your compositions.
 - ***[Duik](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik)*** - A comprehensive rigging and animation toolset.
 - ***Krita*** - A simple script to import [Krita](https://krita.org) animations into After Effects.
@@ -40,7 +39,7 @@ All the contributors of Duik, friends, and all the people who helped the creatio
 
 Any help to develop *DuAEF*, *Duik* and all the tools is very appreciated!
 
-We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Wether you're a developper or not, anyone can contribute! 
+We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Whether you're a developer or not, anyone can contribute! 
 
 Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
 
