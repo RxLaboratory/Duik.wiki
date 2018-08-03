@@ -12,6 +12,12 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 - The *Connector* can now be used in a single click (creates a controller layer automatically).
 
+## 16.0.5 (in development)
+
+### New
+
+- Chinese translation, thanks to eZioPan.
+
 ## 16.0.4
 
 ### Bugfixes
