@@ -18,6 +18,9 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 
 - Chinese translation, thanks to eZioPan.
 
+### Improvements
+
+- The "Effector" layer is now created as a guide layer.
 ## 16.0.4
 
 ### Bugfixes
