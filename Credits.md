@@ -82,3 +82,4 @@ Copyright (c) David Bau
 Licensed under the MIT license
 - FFMpeg  
 See http://ffmpeg.org
+Licensed under the GNU General Public License version 2 or later
