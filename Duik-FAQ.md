@@ -14,6 +14,7 @@ If you don't find the answer to your question here, come and ask for help on [th
 #### [Duik 15 came with an installer, Duik Bassel is just a zip, why?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#duik-15-came-with-an-installer-duik-bassel-is-just-a-zip-why-1)
 #### [The Duik 15 installer included Dugr too, where can I find it now?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#the-duik-15-installer-included-dugr-too-where-can-i-find-it-now-1)
 #### [Where is the Rotation Morph?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-rotation-morph-1)
+####[Where is the Orient to path tool?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-orient-to-path-tool)
 #### [Where is the IK Goal?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-ik-goal-1)
 #### [Where is the hand goal checkbox?](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik-FAQ#where-is-the-hand-goal-checkbox-1)
 
@@ -85,9 +86,9 @@ Dugr is available on the [Rainbox website](https://rainboxprod.coop/en/tools/dug
 
 The *Rotation Morph* is replaced by the new ***Connector*** which is able to do exactly the same stuff, plus many more.
 
-### Where is the *Orient to path*?
+### Where is the *Orient to path* tool?
 
-This tool has been removed as you can achieve the same thing natively, in the "Geometry/orientation" options of the layers.
+This tool has been removed as you can achieve the same thing natively in After Effects, in the "Geometry/orientation" options of the layers.
 
 ### Where is the *IK Goal*?
 
