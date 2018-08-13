@@ -85,6 +85,10 @@ Dugr is available on the [Rainbox website](https://rainboxprod.coop/en/tools/dug
 
 The *Rotation Morph* is replaced by the new ***Connector*** which is able to do exactly the same stuff, plus many more.
 
+### Where is the *Orient to path*?
+
+This tool has been removed as you can achieve the same thing natively, in the "Geometry/orientation" options of the layers.
+
 ### Where is the *IK Goal*?
 
 The *IK Goal* is replaced by the new ***Orientation Constraint*** which is able to do exactly the same stuff, plus many more.  
