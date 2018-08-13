@@ -20,7 +20,7 @@ For example: Let's say we want to create the illusion of three dimensional space
 ## Effect
 
 - Horizontal or Vertical Pan: simulates a rotation of the camera, animates the position of the layers without parallax.
-- Zoom;: simulates zooming, animates the scale of the layers without parallax
+- Zoom: simulates zooming, animates the scale of the layers without parallax
 - Truck In Out: simulates truck in or out, animates the scale of the layers with parallax
 - Tilt: animates layer rotations
 - In the "Advanced behaviors" section, you can automatically animate shoulder cameras, camera shakes...
