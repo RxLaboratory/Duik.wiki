@@ -69,7 +69,7 @@ With a precomposed head:
 
 You can connect the position of a controller to phonemes. You must have one layer for each phoneme:
 
-1. Select the controller's position?
+1. Select the controller's position
 2. Click on the "Pick master property" button of the panel of the connector.
 3. Set the minimum value corresponding to the position of the controller where the first mouth must be displayed.
 4. Set the maximum value corresponding to the position of the controller where the last mouth must be displayed.
