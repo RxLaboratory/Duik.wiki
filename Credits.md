@@ -20,8 +20,9 @@ eZioPan – Simplified Chinese
 Ana Arce – Spanish  
 Adam Szczepański – Polish
 
-### User Guide
+### User Guide and Wiki
 
+[Pixelbakery](https://github.com/pixelbakery)  
 Assia Chioukh  
 Quentin Saint-Georges
 
