@@ -1,4 +1,4 @@
-# DuAEF - Duduf After Effects Framework
+# About
 
 *DuAEF* is a toolset for After Effects which includes (most of) the tools [Duduf](http://duduf.com) & [Rainbox](https://rainboxprod.coop) develop for their productions.
 
@@ -39,5 +39,3 @@ Any help to develop *DuAEF*, *Duik* and all the tools is very appreciated!
 We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Whether you're a developer or not, anyone can contribute!
 
 Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
-
-## [Credits](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Credits)

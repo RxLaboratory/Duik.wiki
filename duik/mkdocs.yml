@@ -1,0 +1,20 @@
+site_name: DuAEF - the Duduf After Effects Framework
+theme: readthedocs
+nav:
+    - About: index.md
+    - Credits: Credits.md
+    - Tools:
+        - Duben:
+            - Introduction: Duben.md
+            - How to Use: Duben-How-to.md
+            - Expressions: Duben-Expressions.md
+            - Shapes: Duben-Shapes.md
+            - Effects: Duben-Effects.md
+            - Scripts: Duben-Script.md
+            - User Interface: Duben-UI.md
+            - Total: Duben-Total.md
+        - Duframe: Duframe.md
+        - Dugr: Dugr.md
+        - Duik: Duik.md
+        - Krita: Krita-stand-alone.md
+        - WUStoryboarder: WUStoryboarder-stand-alone.md
