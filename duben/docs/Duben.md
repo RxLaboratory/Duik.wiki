@@ -1,3 +1,5 @@
+[TOC]
+
 # Duduf Benchmark: compare performances of After Effects.
 
 !!! note  
@@ -35,7 +37,7 @@ We will be compiling all the results you send us, and post the details in an *.o
 
 Here's an abstract of the results we've got so far:
 
-### Versions of After Effects:
+### Versions of After Effects
 
 From all our tests so far, there are two choices that seems better than the others:
 
@@ -69,9 +71,10 @@ Best Shapes score | CC | CC2017
 Best Scripts score | CC2018
 Best UI Score | CC | CC2014
 
-### Hardware notes:
+### Hardware notes
 
-
+!!! error  
+    This section still has to be written.
 
 ## Documentation
 
