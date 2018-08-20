@@ -1,20 +1,17 @@
-Welcome to the DuAEF & Duik wiki!
-
 # DuAEF - Duduf After Effects Framework
 
 *DuAEF* is a toolset for After Effects which includes (most of) the tools [Duduf](http://duduf.com) & [Rainbox](https://rainboxprod.coop) develop for their productions.
 
 ## User Licence
 
-### User license
-
 The Duduf After Effects Framework is free software released under the [GNU-General Public License v3](https://github.com/Rainbox-dev/DuAEF_Duik/blob/master/LICENSE). This license guarantees you four freedoms:
-- The freedom to run the program as you wish, for any purpose,
-- The freedom to study how the program works, and change it, so it does your computing as you wish,
-- The freedom to redistribute copies so you can help your fellow animator
+
+- The freedom to run the program as you wish, for any purpose,  
+- The freedom to study how the program works, and change it, so it does your computing as you wish,  
+- The freedom to redistribute copies so you can help your fellow animator  
 - The freedom to distribute copies of your modified versions to others.
 
-The complete source code of DuAEF is freely available here.
+The complete source code of DuAEF is freely available on [github]().
 
 The only condition is to always credit the authors and share the software under another free software license, compatible with GNU-GPL v3.
 More info is available at the [Free Software Foundation](http://www.fsf.org).
@@ -39,7 +36,7 @@ All the contributors of Duik, friends, and all the people who helped the creatio
 
 Any help to develop *DuAEF*, *Duik* and all the tools is very appreciated!
 
-We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Whether you're a developer or not, anyone can contribute! 
+We need **feedback**, **feature requests**, **bug reports**, **translations**, **code contribution**... Anything, really! Whether you're a developer or not, anyone can contribute!
 
 Read the [contributing guide](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Contributing-Guide) to get started.
 
