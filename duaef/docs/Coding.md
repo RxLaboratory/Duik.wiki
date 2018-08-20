@@ -1,10 +1,10 @@
-Developpers are always welcome to help us implementing new features, fixing bugs, improving the existing code...
+# Contribution
 
-## Code
+Developpers are always welcome to help us implement new features, fixing bugs, improving the existing code...
 
 This part is dedicated to help anyone who wants to contribute on the code of the tools or the library.
 
-### Setup
+## Setup
 
 You can skip this part if you are familiar with *git* and developing adobe scripts.
 First of all, be sure to **fork** this repository. Then, clone it somewhere else than in the Adoble application folder. It will be easier because of the rights required to work in those folders.
@@ -35,11 +35,11 @@ If you want to link Duik, you need to link every file of Duik.
 You will now be able to run your developement version inside After Effects.
 **Alternatively**, you could use [linkshellextension](http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) on Windows if you are not familiar with the command line.
 
-### Pick a ticket
+## Pick a ticket
 
 Generally, [all tickets labeled **Good First Issue**](https://github.com/Rainbox-dev/DuAEF_Duik/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) are a good place to start. But feel free to implement whatever you want, and if you don't know, ask us.
 
-### Coding
+## Coding
 
 Be sure to read the [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines).
 
@@ -49,15 +49,15 @@ Once you have chosen what to do, you can start to work ! You should work on a **
 git checkout master # Go back on master if you are not
 git pull duik master # Retrieve the last version of the code
 git checkout -b what-my-code-does # Create a new branch
-# Code 
-# Test 
 # Code
-# Test again 
+# Test
+# Code
+# Test again
 git add [files_you_modified]
 git commit -m "What you do, with the id of the issue if possible (#1815)"
 ```
 
-### Submit your code
+## Submit your code
 
 Once you have committed your code, you can upload your branch on your fork.
 ```
@@ -65,9 +65,10 @@ git push origin what-my-code-does  # Send your branch on your fork
 ```
 Then, you can [submit a pull request](https://github.com/Rainbox-dev/DuAEF_Duik/compare) with master/your-branch. We will then review your code and merge it or help you to improve it !
 
-### Getting help
+## Getting help
 
 Here are some links that can help you:
-- Web documentation of DuAEF: [rainbox-dev.github.io/DuAEF_Duik/](https://rainbox-dev.github.io/DuAEF_Duik/)
-- JavaScript Tools Guide for Adobe CC: [estk.aenhancers.com](estk.aenhancers.com)
+
+- Web documentation of DuAEF: [rainbox-dev.github.io/DuAEF_Duik/](https://rainbox-dev.github.io/DuAEF_Duik/)  
+- JavaScript Tools Guide for Adobe CC: [estk.aenhancers.com](http://estk.aenhancers.com)  
 - After Effects Scripting Guide: [docs.aenhancers.com](http://docs.aenhancers.com/)

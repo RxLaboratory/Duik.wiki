@@ -1,3 +1,5 @@
+# Code guidelines
+
 We try to follow as closely as possible following conventions, this make our code easily maintainable and readable. Some of our code still needs to be updated to follow these convention, but we do our best to respect them when adding new code.
 
 ## Language
@@ -14,7 +16,7 @@ We use [JSDoc](http://usejsdoc.org/) to write all the code documentation. The ht
 
 ## Naming Conventions
 
-- **Class names** and **Namespace names**: 
+- **Class names** and **Namespace names**:
     - Starting with an uppercase
     - Seperate words with an uppercase
     - Example: `function PropertyInfo()`, `DuAEF.DuAE.App = {}`
@@ -29,18 +31,21 @@ We use [JSDoc](http://usejsdoc.org/) to write all the code documentation. The ht
 - **Indentation**:
     - Indentation is made with **Tab characters** and **not** spaces characters.
     - Curly braces on their own line:
-       ```js
-       function Something()
-       {
-       ...
-       }
-       ```
-       And not:
-        ```js
-       function Something() {
-       ...
-       }
-       ```
+
+```js
+function Something()
+{
+...
+}
+```  
+
+And not:  
+
+```js
+function Something() {
+...
+}
+```
 - But also:
     - Separate functions with one blank line
     - Terminate files with one blank line
@@ -52,28 +57,30 @@ The implementation of [ExtendScript](https://en.wikipedia.org/wiki/ExtendScript)
 
 - Declaring **optionnal arguments** and their default values for the functions:
 The first lines of the functions must take care of optionnal arguments. Here is the best way to handle them:  
-   ```js
-   function doSomething(boolArgument, intArgument)
-   {
-       //Set default to true
-       if (typeof boolArgument === 'undefined') boolArgument = true;
-       //Set default to 10
-       if (typeof intArgument === 'undefined') intArgument = 12;
-   }
-   ```
+
+```js
+function doSomething(boolArgument, intArgument)
+{
+   //Set default to true
+   if (typeof boolArgument === 'undefined') boolArgument = true;
+   //Set default to 10
+   if (typeof intArgument === 'undefined') intArgument = 12;
+}
+```
 
 - Loops count must be assigned to a variable before the loop, in order to improve performance. There are two ways to do this:
-   ```js
-   var num = theArray.length;
-   for (var i = 0; i < num; i++)
-   {   
-       ...
-   }
-   ```  
-   Or the variable can be assigned directly inside the `for` statement:  
-   ```js
-   for (var i = 0, num = theArray.length; i < num; i++)
-   {   
-       ...
-   }
-   ```
+
+```js
+var num = theArray.length;
+for (var i = 0; i < num; i++)
+{   
+   ...
+}
+```  
+Or the variable can be assigned directly inside the `for` statement:  
+```js
+for (var i = 0, num = theArray.length; i < num; i++)
+{   
+   ...
+}
+```

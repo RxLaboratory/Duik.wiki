@@ -14,7 +14,7 @@ The Duduf After Effects Framework is free software released under the [GNU-Gener
 The complete source code of DuAEF is freely available on [github]().
 
 The only condition is to always credit the authors and share the software under another free software license, compatible with GNU-GPL v3.
-More info is available at the [Free Software Foundation](http://www.fsf.org).
+More info is available at the [Free Software Foundation](http://www.fsf.org).  
 All the contributors of Duik, friends, and all the people who helped the creation of Duik are listed at the end of this document. You may thank all of them for their commitment to greatly improving animation for everyone for free.
 
 ## End User Tools included in *DuAEF*

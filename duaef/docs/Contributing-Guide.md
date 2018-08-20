@@ -1,3 +1,5 @@
+# Contributing guide
+
 Don't be afraid to contribute and to make mistakes, you won't break anything nor lead to the end of the world. Any help is appreciated, even the smallest one.
 
 **You can help to improve *Duik* and the whole *Duduf After Effects Framework* by:**
@@ -13,4 +15,4 @@ Don't be afraid to contribute and to make mistakes, you won't break anything nor
 - **[making a donation](https://rainboxprod.coop/en/tools/#don)** to Rainbox, the cooperative which runs the development.
 - **[supporting Duduf](https://patreon.com/duduf)** for his continuous effort to develop, maintain and improve DuAEF and Duik.
 
- :rocket:  First of all, be sure to join us on our live chat [framateam](https://framateam.org/signup_user_complete/?id=scystqi16t8njnwhxbiuso94he), or on our [forum](http://forum.rainboxprod.coop/). We will be very happy to help you get started!
+First of all, be sure to join us on our live chat on [Discord](https://discord.gg/hNuKny8), or on our [forum](http://forum.rainboxprod.coop/). We will be very happy to help you get started!

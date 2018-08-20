@@ -1,20 +1,43 @@
-site_name: DuAEF - the Duduf After Effects Framework
+site_name: Duduf After Effects Framework
+site_url: https://rainboxprod.coop
+repo_url: https://github.com/Rainbox-dev/DuAEF_Duik/
+edit_uri: ''
+site_description: The Duduf After Effects Framework comprehensive documentation
+site_author: Nicolas Dufresne and contributors
+copyright: 'Copyright © 2018 Rainbox Productions and Nicolas Dufresne'
 theme: readthedocs
+markdown_extensions:
+    - smarty
+    - footnotes
+    - tables
+    - admonition
+    - codehilite
+    - fenced_code
+    - toc
+plugins:
+- search:
+    lang: en
+extra_css:
+    - style.css
 nav:
     - About: index.md
-    - Credits: Credits.md
     - Tools:
-        - Duben:
-            - Introduction: Duben.md
-            - How to Use: Duben-How-to.md
-            - Expressions: Duben-Expressions.md
-            - Shapes: Duben-Shapes.md
-            - Effects: Duben-Effects.md
-            - Scripts: Duben-Script.md
-            - User Interface: Duben-UI.md
-            - Total: Duben-Total.md
-        - Duframe: Duframe.md
-        - Dugr: Dugr.md
-        - Duik: Duik.md
-        - Krita: Krita-stand-alone.md
-        - WUStoryboarder: WUStoryboarder-stand-alone.md
+        - Duben - Benchmark: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben
+        - Dugr - Layer groups: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Dugr
+        - Duframe - Framing guides: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe
+        - Duik - Rigging & animation: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik
+        - Krita - Import Krita animations: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita
+        - WUStoryboarder - Import Storyboarder files: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/WUStoryboarder
+    - Contribution:
+        - Contributing guide: Contributing-Guide.md
+        - Documentation: Documentation.md
+        - Translation: Translation.md
+        - Bug Report & Feature Request: Bug-Report-&-Feature-Request.md
+        - Contribution: Coding.md
+        - Code guidelines: Code-Guidelines.md
+        - Donation: Donation.md
+        - Duduf on Patreon: https://patreon.com/duduf
+    - Developper guide:
+        - How to use DuAEF: How-to.md
+        - The Framework reference: https://rainbox-dev.github.io/DuAEF_Duik/
+    - Credits: Credits.md
