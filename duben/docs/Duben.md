@@ -3,7 +3,7 @@
 !!! note  
     With recent projects we worked on at [Rainbox](https://rainboxprod.coop), we had a lot of performance issues with After Effects, as the projects we've built were very heavy, both for animation with complex character rigs, and for compositing with lots of effects, and an extensive use of expressions, big resolutions, and theater quality...  
     We've made a lot of research to be sure to improve the performance the best we could, with questions like "what version of After Effects is the best for animation, and for rendering?", "is it better to draw a solid with masks, or shape layers?"...
-
+  
     In order to answer those questions, we've run some tests, and built some tools. Duben is one of them.
 
 Duben is a simple tool to benchmark the performance of an installation of After Effects against other versions and hardware.
