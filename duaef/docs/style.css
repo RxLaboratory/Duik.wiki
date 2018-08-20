@@ -18,5 +18,10 @@ a:hover {
 }
 .wy-side-nav-search input[type="text"] {
     border-color: #710132;
-
+}
+.wy-menu-vertical li a {
+    color: #ec1818;
+}
+.wy-menu-vertical span {
+    color: #ec1818;
 }
