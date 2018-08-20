@@ -78,7 +78,7 @@ Best UI Score | CC | CC2014
 
 ## Documentation
 
-1. [How Duben works, how to use it](../Duben-How-to).
+1. [How Duben works, how to use it](/Duben-How-to).
 2. [Expressions](Duben-Expressions).
 3. [Shapes](Duben-Shapes).
 4. [Effects](Duben-Effects).
