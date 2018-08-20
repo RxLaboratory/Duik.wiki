@@ -12,11 +12,11 @@ Duben has been tested with all versions of After Effects since CS6. Under CS6, i
 
 It measures:
 
-- [x] The performance of the [expressions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Expressions) evaluation
-- [x] The the performance when drawing [shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes)
-- [x] The performance when computing [effects](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Effects)
-- [x] The performance of the [script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script) evaluation and running  
-- [x] The performance of the [user interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-ui) of After Effects
+- [x] The performance of the [expressions](Duben-Expressions) evaluation
+- [x] The the performance when drawing [shapes](Duben-Shapes)
+- [x] The performance when computing [effects](Duben-Effects)
+- [x] The performance of the [script](Duben-Script) evaluation and running  
+- [x] The performance of the [user interface](Duben-ui) of After Effects
 
 Not implemented yet, but could be useful:
 
@@ -78,10 +78,10 @@ Best UI Score | CC | CC2014
 
 ## Documentation
 
-1. [How Duben works, how to use it](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-How-to).
-2. [Expressions](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Expressions).
-3. [Shapes](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Shapes).
-4. [Effects](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Effects).
-5. [Script](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Script).
-6. [User Interface](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-UI).
-7. [Total](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben-Total).
+1. [How Duben works, how to use it](../Duben-How-to).
+2. [Expressions](Duben-Expressions).
+3. [Shapes](Duben-Shapes).
+4. [Effects](Duben-Effects).
+5. [Script](Duben-Script).
+6. [User Interface](Duben-UI).
+7. [Total](Duben-Total).
