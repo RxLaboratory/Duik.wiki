@@ -1,4 +1,4 @@
-[Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben) > Shapes
+# Shapes
 
 To test shapes, Duben creates and renders shapes, and measure the time spent to render them.  
 Three ways of drawing shapes are compared:

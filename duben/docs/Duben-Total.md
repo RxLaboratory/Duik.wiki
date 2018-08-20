@@ -1,4 +1,4 @@
-[Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben) > Total
+# Total
 
 Duben compiles all the results in three scores:
 

@@ -22,12 +22,12 @@ extra_css:
 nav:
     - About: index.md
     - Tools:
-        - Duben - Benchmark: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben
-        - Dugr - Layer groups: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Dugr
-        - Duframe - Framing guides: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duframe
-        - Duik - Rigging & animation: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duik
-        - Krita - Import Krita animations: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Krita
-        - WUStoryboarder - Import Storyboarder files: https://github.com/Rainbox-dev/DuAEF_Duik/wiki/WUStoryboarder
+        - Duben - Benchmark: Duben
+        - Dugr - Layer groups: Dugr
+        - Duframe - Framing guides: Duframe
+        - Duik - Rigging & animation: Duik
+        - Krita - Import Krita animations: Krita
+        - WUStoryboarder - Import Storyboarder files: WUStoryboarder
     - Contribution:
         - Contributing guide: Contributing-Guide.md
         - Documentation: Documentation.md

@@ -46,6 +46,7 @@ function Something() {
 ...
 }
 ```
+
 - But also:
     - Separate functions with one blank line
     - Terminate files with one blank line

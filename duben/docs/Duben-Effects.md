@@ -1,4 +1,4 @@
-[Duben](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Duben) > Effects
+# Effects
 
 Several effects are tested, several times to take caching into account, which makes a great difference between versions of After Effects, especially for effects which are very long to compute.
 

@@ -1,6 +1,6 @@
-[TOC]
-
 # Duduf Benchmark: compare performances of After Effects.
+
+[TOC]
 
 !!! note  
     With recent projects we worked on at [Rainbox](https://rainboxprod.coop), we had a lot of performance issues with After Effects, as the projects we've built were very heavy, both for animation with complex character rigs, and for compositing with lots of effects, and an extensive use of expressions, big resolutions, and theater quality...  
@@ -12,11 +12,11 @@ Duben has been tested with all versions of After Effects since CS6. Under CS6, i
 
 It measures:
 
-- [x] The performance of the [expressions](Duben-Expressions) evaluation
-- [x] The the performance when drawing [shapes](Duben-Shapes)
-- [x] The performance when computing [effects](Duben-Effects)
-- [x] The performance of the [script](Duben-Script) evaluation and running  
-- [x] The performance of the [user interface](Duben-ui) of After Effects
+- [x] The performance of the [expressions](../Duben-Expressions) evaluation
+- [x] The the performance when drawing [shapes](../Duben-Shapes)
+- [x] The performance when computing [effects](../Duben-Effects)
+- [x] The performance of the [script](../Duben-Script) evaluation and running  
+- [x] The performance of the [user interface](../Duben-ui) of After Effects
 
 Not implemented yet, but could be useful:
 
@@ -45,7 +45,7 @@ From all our tests so far, there are two choices that seems better than the othe
 - If you're more into **compositing or VFX** and using a lot of effects, CC2018 (15.1) seems to be the best choice, as it is the fastest when rendering effects and is not too bad with other features, except for its (very) laggy User Interface. Try to avoid having too many layers in a composition if you're working with it, or hide the layer controls (in the *View* menu).  
 - Note that a good compromise if you don't know what is best for you is using CC2015.3 (13.8) which is just a little bit slower than CC2018 with rendering effects, but seems to have a way better User Interface responsiveness. It has indeed the best overall score.
 
-Best Main scores:
+#### Best Main scores
 
 Category             | Best | Second
 ---------------------|------|-------
@@ -53,7 +53,7 @@ Category             | Best | Second
 **Best Renderer Score** | CC 2018 | CC2017
 **Best UX/UI Score** | CC | CC2014
 
-Worst Main scores:
+#### Worst Main scores
 
 Category             | Versions
 ---------------------|--------
@@ -61,7 +61,7 @@ Category             | Versions
 **Worst Renderer Score** | CS4, CS6, CC2014
 **Worst UX/UI Score** | CC2017, CC2018
 
-Details:
+#### Details
 
 Category             | First | Second
 ---------------------|-------|-------
@@ -78,10 +78,10 @@ Best UI Score | CC | CC2014
 
 ## Documentation
 
-1. [How Duben works, how to use it](/Duben-How-to).
-2. [Expressions](Duben-Expressions).
-3. [Shapes](Duben-Shapes).
-4. [Effects](Duben-Effects).
-5. [Script](Duben-Script).
-6. [User Interface](Duben-UI).
-7. [Total](Duben-Total).
+1. [How Duben works, how to use it](../Duben-How-to).
+2. [Expressions](../Duben-Expressions).
+3. [Shapes](../Duben-Shapes).
+4. [Effects](../Duben-Effects).
+5. [Script](../Duben-Script).
+6. [User Interface](../Duben-UI).
+7. [Total](../Duben-Total).

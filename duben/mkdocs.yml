@@ -19,6 +19,7 @@ plugins:
     lang: en
 extra_css:
     - style.css
+use_directory_urls: true
 nav:
     - Duben: Duben.md
     - Guide:

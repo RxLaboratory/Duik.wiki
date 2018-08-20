@@ -41,7 +41,7 @@ Generally, [all tickets labeled **Good First Issue**](https://github.com/Rainbox
 
 ## Coding
 
-Be sure to read the [Code guidelines](https://github.com/Rainbox-dev/DuAEF_Duik/wiki/Code-Guidelines).
+Be sure to read the [Code guidelines](../Code-Guidelines).
 
 Once you have chosen what to do, you can start to work ! You should work on a **new branch** every-time you implement something else. Here is an example:
 
