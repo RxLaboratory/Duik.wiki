@@ -2,7 +2,7 @@ Welcome to the Duik wiki!
 
 ## Bassel
 
-[Learn why this version of Duik is called Bassel](Duik/Bassel).
+[Learn why this version of Duik is called Bassel](Duik/Bassel.md).
 
 ## Comprehensive User Guide
 
