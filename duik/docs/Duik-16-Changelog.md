@@ -25,6 +25,7 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### Bugfixes
 
 - *2D Camera* no longer crashes if there's no active composition.
+- *Extract controllers* no longer fails when launched from the additionnal panel of the tool.
 
 ## 16.0.4
 
