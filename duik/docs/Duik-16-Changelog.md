@@ -21,6 +21,11 @@ If you want to know what's new since Duik 15 and older versions, you can read th
 ### Improvements
 
 - The "Effector" layer is now created as a guide layer.
+
+### Bugfixes
+
+- *2D Camera* no longer crashes if there's no active composition.
+
 ## 16.0.4
 
 ### Bugfixes
