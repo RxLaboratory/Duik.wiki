@@ -45,4 +45,4 @@ Note that some of these shortcuts were not available in all versions of After Ef
 - [Ctrl + Click] on a marker removes it.  
 - [Shift + 1/2/3...9] adds a marker with the corresponding number as its comment.
 
-For more details, read the comprehensive user guide available at duik-docs.rainboxprod.coop
+## For more details, read the comprehensive user guide available at duik-docs.rainboxprod.coop
