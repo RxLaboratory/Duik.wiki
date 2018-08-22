@@ -1,3 +1,23 @@
+## Animation
+
+You can export After Effects animations with Duik.
+
+The exported data will be stored in a standard and open JSON (text) file.
+You can then re-import the animation to other projects/layers in After Effects, or use it in another software.
+
+- It can be useful in After Effects to store the motion data appart for the After Effects project file, to make it quicker and easier to re-use it or even build an animation library for any kind of animations.
+
+- This JSON data can be pretty easily parsed in any other software with only a little development work. It can be a game engine, another animation software, conversion to a web animation format... It's up to you, if you know a little bit about writing scripts.
+The format is not yet documented, but easy to understand just by reading the file. It is very close to how animations are stored in After Effects.
+
+## Rig
+
+Note: Still in development
+
+Exports rig descriptions to a JSON file, which is an open format very easy to work with. You can then re-import these rigs in After Effects using Duik, or develop your own tools quite easily to parse them in any other software. XML format may be added in a future version.
+
+## Audition
+
 If you have some layers with audio in After Effects, you can export the audio to Audition using this tool.
 
 Duik will build a multi-track session in Audition, creating one clip for each layer with audio in the composition. Audio in precomposition is not supported (yet).
