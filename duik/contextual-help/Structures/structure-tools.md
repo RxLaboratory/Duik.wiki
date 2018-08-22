@@ -18,6 +18,10 @@ NOTE: by default, the Auto-Rig automatically bakes the appearance of the Structu
 
 Click the "Select structures" button to select all the Structures in the composition.
 
+## Duplicate Structure
+
+Click the "Duplicate" button to duplicate the selected Structure.
+
 ## Show / Hide Structures
 
 Shows or hides all (or selected) 'Structures' found in the composition.
