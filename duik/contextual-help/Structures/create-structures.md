@@ -1,3 +1,5 @@
+WARNING: never duplicate nor copy and paste structures in After Effects, always use the "Duplicate" button in the Structures panel of Duik.
+
 ## Hominoid
 
 Hominoids (Hominoidea) are a branch of tailless anthropoid primates native to Africa and Southeast Asia.
