@@ -5,4 +5,4 @@ It is mostly made up of scripts and includes a few other tools like [FFmpeg](htt
 
 **A comprehensive user guide is available at [duaef-docs.rainboxprod.coop](http://duaef-docs.rainboxprod.coop)**
 
-There, you can read how to [**use the tools**](https://rainbox-dev.github.io/DuAEF_Duik/#about), [**contribute**](https://rainbox-dev.github.io/DuAEF_Duik/Contributing-Guide/), or [**use the framework in your own scripts**](https://rainbox-dev.github.io/DuAEF_Duik/How-to/).
+There, you can read how to [**use the tools**](https://rainbox-dev.github.io/DuAEF_Duik/#about), [**contribute**](https://rainbox-dev.github.io/DuAEF_Duik/contributing-guide/), or [**use the framework in your own scripts**](https://rainbox-dev.github.io/DuAEF_Duik/how-to/).
