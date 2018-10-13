@@ -1,6 +1,6 @@
-The Parent Link tool replaces the native parenting of After Effects and allows to animate those links.
+The Parent Constraint tool replaces the native parenting of After Effects and allows to animate those links.
 
-Its use is very simple: just select a layer and click on the "Parent Link" button.
+Its use is very simple: just select a layer and click on the "Parent Constraint" button.
 
 In the effects of the layer, you can set its parent, and animate a weight if needed. You can duplicate the effect to link the layer to other layers as well.
 
